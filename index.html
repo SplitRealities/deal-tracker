@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Electronics Deal Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: practical shopping tool, newspaper-graphics clarity, quick to scan on a phone
+   IDEA: a metro map — each store is a coloured line, deals are stops along it
+   PICTURE: the deal board itself; a thick store line with station dots as the filter, price cards with discount meters
+   COLOUR and TYPE: white / #0e1116 night, line colours red blue amber green, black ink; Figtree 800 + Figtree
+   LAYOUT: modest title, store line, search + filter panel, then card grid; stacks to one column under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111,#eef1f5);--mute:light-dark(#5b6370,#9aa3b0);--card:light-dark(#fff,#161a21);--line:light-dark(#e3e6ea,#262c36);--soft:light-dark(#f4f6f8,#1b2029);
+--amazon:#ffb400;--bestbuy:#0a5cff;--walmart:#00a05a;--target:#e6261f;--other:light-dark(#111,#eef1f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--mute);margin:0;max-width:62ch}
+.sub b{color:var(--ink)}
+.metro{position:relative;margin:26px 0 8px;padding:0 4px;overflow-x:auto}
+.track{display:flex;min-width:640px;position:relative;padding-top:6px}
+.track::before{content:"";position:absolute;left:22px;right:22px;top:22px;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--ink) 0 14%,var(--amazon) 14% 30%,var(--bestbuy) 30% 46%,var(--walmart) 46% 62%,var(--target) 62% 78%,var(--ink) 78%)}
+.stn{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;color:var(--ink);font:600 14px Figtree,sans-serif;cursor:pointer;padding:0 2px 6px;min-height:44px;position:relative}
+.dot{width:32px;height:32px;border-radius:50%;background:var(--bg);border:6px solid var(--c,var(--ink));transition:transform .15s}
+.stn[aria-pressed=true] .dot{background:var(--c,var(--ink));transform:scale(1.15)}
+.stn .n{font-size:13px;color:var(--mute);font-weight:400}
+.stn:focus-visible{outline:3px solid var(--bestbuy);outline-offset:2px;border-radius:8px}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+input,select{font:16px Figtree,sans-serif;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+input[type=search]{flex:1 1 220px}
+input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--bestbuy);outline-offset:1px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px}
+.chips.wrapr{flex-wrap:wrap;overflow:visible;padding-top:4px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;font:600 14px Figtree,sans-serif;cursor:pointer;white-space:nowrap}
+.chip .k{font-weight:400;color:var(--mute);margin-left:4px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true] .k{color:inherit;opacity:.7}
+.chip:disabled{opacity:.4;cursor:default}
+/* filter panel */
+.filters{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+.filters summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;min-height:48px;font-weight:600}
+.filters summary::-webkit-details-marker{display:none}
+.filters summary .chev{transition:transform .15s;font-size:14px;color:var(--mute)}
+.filters[open] summary .chev{transform:rotate(180deg)}
+.badge{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:var(--bestbuy);color:#fff;font-size:13px;margin-left:6px}
+.badge[hidden]{display:none}
+.fbody{padding:4px 16px 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 28px}
+.fgroup h3{font-size:14px;font-weight:600;margin:6px 0 2px;color:var(--mute)}
+.fgroup.wide{grid-column:1/-1}
+.active{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;background:var(--soft);border:1px solid var(--line);padding:4px 6px 4px 12px;font-size:14px;color:var(--ink)}
+.pill button{border:0;background:none;color:var(--mute);font-size:18px;width:30px;height:30px;border-radius:50%;cursor:pointer;line-height:1}
+.clear{border:0;background:none;color:var(--bestbuy);font:600 14px Figtree,sans-serif;cursor:pointer;min-height:36px;padding:0 6px}
+.views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:4px;margin-top:10px}
+.view{border:0;background:none;color:var(--ink);font:600 15px Figtree,sans-serif;min-height:44px;border-radius:9px;cursor:pointer;padding:4px 6px;line-height:1.2}
+.view .k{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.view[aria-selected=true]{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.view.x[aria-selected=true]{background:var(--target);color:#fff}.view.x[aria-selected=true] .k{color:#fff;opacity:.85}
+.xset{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:12px;padding:12px 14px;border-radius:12px;border:2px solid var(--target);font-size:15px}
+.xset[hidden]{display:none}
+.xset b{color:var(--target)}
+.xset select{min-height:40px;padding:6px 10px}
+.xbadge{display:inline-block;background:var(--target);color:#fff;font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;margin-right:6px;vertical-align:2px}
+.newb{display:inline-block;background:var(--amazon);color:#111;font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;vertical-align:2px}
+.card.ex{border:2px solid var(--target)}
+.count{color:var(--mute);font-size:14px;margin:14px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:8px;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.store{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14px}
+.store i{width:12px;height:12px;border-radius:50%;background:var(--c);flex:none}
+.cat{font-size:13px;color:var(--mute);text-align:right}
+.name{font-weight:600;font-size:17px;line-height:1.3;margin:2px 0 0}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.now{font-weight:800;font-size:30px;line-height:1;white-space:nowrap}
+.was{color:var(--mute);text-decoration:line-through;white-space:nowrap}
+.save{font-weight:600;font-size:14px;white-space:nowrap}
+.meter{height:8px;border-radius:4px;background:var(--soft);overflow:hidden}
+.meter span{display:block;height:100%;background:var(--c);border-radius:4px}
+.note{font-size:14px;color:var(--mute);margin:0}
+.note.hot{color:var(--target);font-weight:600}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:6px}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;font-size:15px}
+.star{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:20px;line-height:1}
+.star[aria-pressed=true]{background:var(--amazon);border-color:var(--amazon);color:#111}
+.src{font-size:13px;color:var(--mute)}
+.empty{padding:40px 16px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:14px;grid-column:1/-1}
+h2{font-size:24px;font-weight:800;margin:0 0 10px}
+.sales{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.sales li{border-left:6px solid var(--c);background:var(--soft);border-radius:0 10px 10px 0;padding:10px 14px}
+.sales b{display:block}
+.sales span{font-size:14px;color:var(--mute)}
+.alt{background:var(--soft)}
+.fine{font-size:14px;color:var(--mute);max-width:75ch}
+.fine p{margin:0 0 8px}
+@media(max-width:600px){.now{font-size:28px}.ctrl select{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){.dot,.filters summary .chev{transition:none}}
+</style></head><body>
+<header class="band"><div class="wrap">
+<h1>Electronics deals, every store, one list</h1>
+<p class="sub">Updated <b id="upd"></b><span id="live"></span> · Amazon, Best Buy, Walmart, Target, plus Newegg, Costco, Dell, HP and more. Pick a store on the line, switch to Extreme deals for the steepest cuts, or open Filters for brand, price and discount.</p>
+<nav class="metro" aria-label="Filter by store"><div class="track" id="track"></div></nav>
+<div class="views" id="views" role="tablist" aria-label="Lists"></div>
+<div class="xset" id="xset" hidden><span><b>Extreme deals</b> are</span>
+<label><select id="xpct" aria-label="Minimum discount for extreme deals"><option value="40">40%</option><option value="50">50%</option><option value="60">60%</option><option value="70">70%</option></select> off or more</label>
+<label style="display:flex;gap:8px;align-items:center;min-height:40px"><input type="checkbox" id="xlow" style="width:22px;height:22px;min-height:0;accent-color:var(--target)"> or a lowest-price-ever / all-time-low deal</label></div>
+<div class="ctrl">
+<input type="search" id="q" placeholder="Search deals, e.g. OLED, AirPods, laptop" aria-label="Search deals">
+<select id="sort" aria-label="Sort"><option value="pct">Biggest % off</option><option value="amt">Most $ saved</option><option value="low">Lowest price</option><option value="high">Highest price</option><option value="az">Name A–Z</option></select>
+</div>
+<div class="chips" id="cats" role="group" aria-label="Category"></div>
+<details class="filters" id="fp">
+<summary><span>Filters<span class="badge" id="fcount" hidden></span></span><span class="chev" aria-hidden="true">▼</span></summary>
+<div class="fbody">
+<div class="fgroup"><h3>Price</h3><div class="chips wrapr" id="price" role="group" aria-label="Price range"></div></div>
+<div class="fgroup"><h3>Discount</h3><div class="chips wrapr" id="disc" role="group" aria-label="Minimum discount"></div></div>
+<div class="fgroup"><h3>Show only</h3><div class="chips wrapr" id="tog" role="group" aria-label="Show only"></div></div>
+<div class="fgroup wide"><h3>Brand</h3><div class="chips wrapr" id="brands" role="group" aria-label="Brand"></div></div>
+</div>
+</details>
+<div class="active" id="active"></div>
+<p class="count" id="count" aria-live="polite"></p>
+<main class="grid" id="grid"></main>
+</div></header>
+<section class="band alt"><div class="wrap">
+<h2>Store-wide sales and when they end</h2>
+<ul class="sales" id="sales"></ul>
+</div></section>
+<footer class="band"><div class="wrap fine">
+<p>Prices come from retailer listings reported by deal editors (CNN Underscored, Tom's Guide, Tom's Hardware, 9to5Toys, NBC Select, Yahoo, Forbes and others) on Nov 30 – Dec 1, 2026. Deals sell out and prices change by the hour, so check the price at the store before you buy. "Shop" opens a search for that item at the store.</p>
+<p>Your watchlist and filter choices are saved in this browser only.</p>
+</div></footer>
+<script>
+{
+// Where the app looks for the latest list. Set to the repo's raw deals.json URL.
+const DATA_URL="https://raw.githubusercontent.com/SplitRealities/deal-tracker/main/deals.json";
+const SNAP_UPDATED="Dec 1, 2026";
+const STORES={
+ amazon:{n:"Amazon",c:"var(--amazon)",u:"https://www.amazon.com/s?k="},
+ bestbuy:{n:"Best Buy",c:"var(--bestbuy)",u:"https://www.bestbuy.com/site/searchpage.jsp?st="},
+ walmart:{n:"Walmart",c:"var(--walmart)",u:"https://www.walmart.com/search?q="},
+ target:{n:"Target",c:"var(--target)",u:"https://www.target.com/s?searchTerm="},
+ newegg:{n:"Newegg",c:"var(--other)",u:"https://www.newegg.com/p/pl?d="},
+ samsclub:{n:"Sam's Club",c:"var(--other)",u:"https://www.samsclub.com/s/"},
+ corsair:{n:"Corsair",c:"var(--other)",u:"https://www.corsair.com/us/en/"},
+ hp:{n:"HP",c:"var(--other)",u:"https://www.hp.com/us-en/shop/"}
+};
+const LINE=[["all","All stores"],["amazon"],["bestbuy"],["walmart"],["target"],["other","Others"]];
+const CATS=["TVs","Laptops","Desktops & mini PCs","Tablets","Headphones & earbuds","Speakers & soundbars","Wearables","Gaming","PC parts","Storage","Streaming","Smart home","Accessories"];
+// [store, category, brand, name, now, was, pctIfNoWas, note, source]
+const SNAP_ROWS=[
+["amazon","Laptops","Apple","Apple MacBook Air 13\" M5 (16GB/512GB)",999,1299,0,"Amazon's Cyber Monday event ends tonight, midnight PT","Tom's Hardware"],
+["amazon","Tablets","Apple","Apple iPad Air 11\" (M4, 2026)",599,0,0,"Amazon's Cyber Monday event ends tonight, midnight PT","Yahoo Tech"],
+["amazon","Laptops","HP","HP 2027 Everyday Laptop",320,539,0,"","Yahoo Tech"],
+["amazon","Accessories","Apple","Apple AirTag (2nd gen), 1-pack",18,29,0,"Lowest price yet","CNN Underscored"],
+["amazon","Accessories","Apple","Apple AirTag 4-pack",79,99,0,"","Yahoo Tech"],
+["amazon","Headphones & earbuds","Beats","Beats Solo 4 on-ear headphones",99,199.99,0,"","Yahoo Shopping"],
+["amazon","Gaming","Nintendo","Nintendo Switch 2 + Mario Kart World bundle",499,549,0,"Deal runs through Dec 5 while stock lasts","Tom's Guide"],
+["amazon","TVs","Insignia","Insignia 75\" QF Series 4K QLED Fire TV",380,0,42,"","Yahoo Shopping"],
+["amazon","PC parts","AMD","AMD Ryzen 7 7800X3D CPU",327.49,449,0,"","Tom's Hardware"],
+["amazon","Desktops & mini PCs","Acemagic","Acemagic F2A Mini PC (2026)",1039.99,1299.99,0,"","Tom's Hardware"],
+["amazon","Wearables","Oura","Oura Ring 5 smart ring",299,399,0,"Lowest price ever","NBC Select"],
+["amazon","Smart home","iRobot","iRobot Roomba 105 robot vacuum",139,299.99,0,"Lowest price ever","NBC Select"],
+["amazon","Streaming","Roku","Roku Streaming Stick",19,0,0,"","Yahoo Shopping"],
+["bestbuy","TVs","LG","LG 65\" B6 OLED 4K TV",1000,1900,0,"","Yahoo Tech"],
+["bestbuy","TVs","Samsung","Samsung 55\" The Frame 4K QLED TV",700,1100,0,"","Yahoo Tech"],
+["bestbuy","TVs","Insignia","Insignia 50\" F50 4K Fire TV",129.99,299.99,0,"Doorbuster","9to5Toys"],
+["bestbuy","Laptops","HP","HP Victus 15.6\" gaming laptop",649.99,1124.99,0,"Doorbuster","9to5Toys"],
+["bestbuy","Streaming","Amazon","Amazon Fire TV Stick 4K (newest)",20,60,0,"","Yahoo Tech"],
+["bestbuy","Tablets","Samsung","Samsung Galaxy Tab (select models)",199.99,0,0,"Starting price; several models on sale","9to5Toys"],
+["walmart","Laptops","Apple","Apple MacBook Air 13\" M5 (16GB/1TB)",1199,1599,0,"Walmart's sale runs 2 more days","9to5Toys"],
+["walmart","Laptops","Apple","Apple MacBook Pro 14\" M6 (16GB/1TB)",1749,1999,0,"All-time low","9to5Toys"],
+["walmart","Headphones & earbuds","Apple","Apple AirPods Pro 3",149,249,0,"Back in stock at this price","9to5Toys"],
+["walmart","Headphones & earbuds","Apple","Apple AirPods Max 2",399,549,0,"","9to5Toys"],
+["walmart","Headphones & earbuds","Beats","Beats 360 wireless over-ear headphones",249,349,0,"All-time low","9to5Toys"],
+["walmart","Speakers & soundbars","JBL","JBL Charge 6 Bluetooth speaker",139.95,199.95,0,"","NBC Select"],
+["walmart","Headphones & earbuds","Shokz","Shokz OpenDots2 open-ear earbuds",139.95,199.95,0,"","WLWT"],
+["walmart","Headphones & earbuds","Soundcore","Soundcore Q20i noise-cancelling headphones",39.99,70.94,0,"","KOCO"],
+["walmart","Speakers & soundbars","Ultimea","Ultimea 7.1ch surround sound bar",98.99,199.99,0,"","WLWT"],
+["walmart","Wearables","Ray-Ban Meta","Ray-Ban Meta (Gen 2) Wayfarer",306,409,0,"","WLWT"],
+["walmart","Accessories","Anker","Anker Prime 160W 3-port GaN charger",100,150,0,"","9to5Toys"],
+["walmart","Gaming","Sony","PS5 DualSense controller (Chroma Indigo)",59,80,0,"","9to5Toys"],
+["target","Headphones & earbuds","Beats","Beats Studio Pro headphones",139.99,349.99,0,"Select colours","Washington Times"],
+["target","Headphones & earbuds","Beats","Beats Solo 4 on-ear headphones",99.99,199.99,0,"Target 2-day Cyber deal","TODAY"],
+["target","Headphones & earbuds","Apple","Apple AirPods Pro 3",180,250,0,"Some reports show $150; check the listing","dealnews"],
+["target","Tablets","Apple","Apple iPad 11\"",380,450,0,"","Bring Me The News"],
+["target","Wearables","Apple","Apple Watch Series 12",300,400,0,"","Bring Me The News"],
+["target","TVs","Hiro","Hiro 43\" 1080p Roku TV",79.99,179.99,0,"","Hip2Save"],
+["target","Streaming","Amazon","Amazon Fire TV Stick 4K",19.99,59.99,0,"","Washington Times"],
+["newegg","PC parts","Gigabyte","Gigabyte X870 Aorus Elite WiFi7 motherboard",229.99,319.99,0,"","Rakuten"],
+["newegg","Storage","Synology","Synology DS223 2-bay NAS (diskless)",275,0,0,"Code MMSF69; ends Dec 31","dealnews"],
+["newegg","Storage","Patriot","Patriot 2TB PCIe Gen4 NVMe SSD",245,0,0,"Code PATRTMEMDCT37; ends Dec 31","dealnews"],
+["samsclub","TVs","Samsung","Samsung 75\" U7900 Crystal UHD 4K TV",399,449,0,"Members","dealnews"],
+["corsair","Accessories","Corsair","Corsair Xeneon Edge touchscreen display",199.99,249.99,0,"","Tom's Hardware"],
+["hp","Desktops & mini PCs","HP","HyperX OMEN 35L gaming desktop",2699.99,4399.99,0,"","Tom's Hardware"]
+];
+const mk=r=>{if(!Array.isArray(r))r=[r.store,r.category,r.brand,r.name,r.price,r.was,r.pct,r.note,r.source];
+ let [s,cat,brand,name,now,was,p0,note,src]=r;now=+now;was=+was||0;p0=+p0||0;note=String(note||"");src=String(src||"");cat=String(cat||"Accessories");brand=String(brand||"Other");name=String(name||"");const pct=was?Math.round((was-now)/was*100):p0;const amt=was?was-now:(p0?now/(1-p0/100)-now:0);
+ return{id:s+"-"+name.replace(/\W+/g,"").slice(0,28),s,cat,brand,name,now,was,pct,amt,note,src,
+  soon:/ends tonight|Doorbuster|2 more days|2-day|Dec 5/i.test(note),low:/lowest|all-time low/i.test(note),code:/code /i.test(note)}};
+let D=[],SALES=[],UPDATED="";
+function setData(data){
+ const rows=(Array.isArray(data.deals)?data.deals:[]).slice(0,600);
+ const out=[];for(const r of rows){try{const d=mk(r);if(STORES[d.s]&&d.name&&d.now>0)out.push(d)}catch(e){}}
+ if(!out.length)return false;
+ D=out;UPDATED=String(data.updated||"");
+ SALES=(Array.isArray(data.sales)?data.sales:[]).slice(0,30).map(x=>Array.isArray(x)?x:[x.store,x.title,x.detail]).filter(x=>x&&x[1]).map(x=>[["amazon","bestbuy","walmart","target"].includes(x[0])?x[0]:"other",String(x[1]),String(x[2]||"")]);
+ return true;
+}
+const PRICES=[["any","Any",0,1e9],["u50","Under $50",0,50],["50","$50–150",50,150],["150","$150–500",150,500],["500","$500–1,000",500,1000],["1000","$1,000+",1000,1e9]];
+const DISC=[[0,"Any"],[20,"20%+ off"],[30,"30%+ off"],[40,"40%+ off"],[50,"50%+ off"]];
+const TOG=[["soon","Ending soon"],["low","Lowest price ever"],["code","Needs promo code"]];
+const SNAP_SALES=[
+["amazon","Amazon Cyber Monday","Ends Dec 1 at midnight PT; many deals linger into Cyber Week"],
+["bestbuy","Best Buy Cyber Monday","Up to 50% off select laptops and 65\"+ TVs; up to $600 off Android phones"],
+["walmart","Walmart Cyber Monday","Extended — about 2 more days of deals"],
+["target","Target Cyber deals","2-day deals for Target Circle members, Dec 1–2"],
+["other","Newegg Cyber Week","Up to 69% off PC hardware; promo codes through Dec 31"],
+["other","Dell","Up to $1,000 off PCs; 2X Dell Rewards through Dec 6"],
+["other","Costco","$100–$350 off Snapdragon PCs (Lenovo IdeaPad Slim 3x, Surface)"],
+["other","HP","Up to 73% off laptops and PCs"]
+];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=n=>"$"+n.toLocaleString("en-US",{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});
+const isMain=s=>["amazon","bestbuy","walmart","target"].includes(s);
+const colorOf=k=>k==="all"||k==="other"?"var(--other)":STORES[k].c;
+const nameOf=k=>LINE.find(l=>l[0]===k)?.[1]||STORES[k].n;
+const inStore=(d,k)=>k==="all"||(k==="other"?!isMain(d.s):d.s===k);
+const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||"null");localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+let watch=new Set(ls("dealWatch")||[]);
+const fresh=()=>({view:"all",xpct:50,xlow:true,store:"all",cats:[],brands:[],price:"any",disc:0,tog:[],q:"",sort:"pct"});
+let st=Object.assign(fresh(),ls("dealPrefs2")||{});st.q="";
+const save=()=>ls("dealPrefs2",st);
+const isX=d=>d.pct>=st.xpct||(st.xlow&&d.low);
+const seenX=new Set(ls("dealSeenX")||[]);const firstVisit=!ls("dealSeenX");
+const isNew=d=>!firstVisit&&isX(d)&&!seenX.has(d.id);
+const inView=d=>st.view==="all"||(st.view==="extreme"?isX(d):watch.has(d.id));
+const tg=(arr,v)=>arr.includes(v)?arr.filter(x=>x!==v):[...arr,v];
+// match all filters, optionally skipping one group (for live counts)
+function match(d,skip){
+ const p=PRICES.find(x=>x[0]===st.price)||PRICES[0];const q=st.q.trim().toLowerCase();
+ return inView(d)&&(skip==="store"||inStore(d,st.store))
+  &&(skip==="cat"||!st.cats.length||st.cats.includes(d.cat))
+  &&(skip==="brand"||!st.brands.length||st.brands.includes(d.brand))
+  &&(skip==="price"||(d.now>=p[2]&&d.now<p[3]))
+  &&(skip==="disc"||d.pct>=st.disc)
+  &&(skip==="tog"||st.tog.every(t=>d[t]))
+  &&(!q||(d.name+" "+d.cat+" "+d.brand+" "+STORES[d.s].n).toLowerCase().includes(q));
+}
+const cnt=(skip,f)=>D.filter(d=>match(d,skip)&&f(d)).length;
+function chip(attr,val,label,on,n){return `<button class="chip" data-${attr}="${esc(val)}" aria-pressed="${on}"${n===0&&!on?" disabled":""}>${esc(label)}${n!=null?`<span class="k">${n}</span>`:""}</button>`}
+function renderControls(){
+ $("#track").innerHTML=LINE.map(([k])=>`<button class="stn" data-k="${k}" aria-pressed="${st.store===k}" style="--c:${colorOf(k)}"><span class="dot"></span>${esc(nameOf(k))}<span class="n">${(n=>n+(n===1?" deal":" deals"))(cnt("store",d=>inStore(d,k)))}</span></button>`).join("");
+ $("#cats").innerHTML=chip("c","","All categories",!st.cats.length,cnt("cat",()=>true))+[...CATS,...[...new Set(D.map(d=>d.cat))].filter(c=>!CATS.includes(c))].map(c=>chip("c",c,c,st.cats.includes(c),cnt("cat",d=>d.cat===c))).join("");
+ $("#price").innerHTML=PRICES.map(([k,l,a,b])=>chip("p",k,l,st.price===k,k==="any"?null:cnt("price",d=>d.now>=a&&d.now<b))).join("");
+ $("#disc").innerHTML=DISC.map(([v,l])=>chip("d",v,l,st.disc===v,v?cnt("disc",d=>d.pct>=v):null)).join("");
+ $("#tog").innerHTML=TOG.map(([k,l])=>chip("t",k,l,st.tog.includes(k),cnt("tog",d=>d[k]))).join("");
+ const nx=D.filter(isX).length,nn=D.filter(isNew).length;
+ $("#views").innerHTML=[["all","All deals",D.length+" deals"],["extreme","Extreme",nx+(nn?" · "+nn+" new":" deals")],["watch","My watchlist",watch.size+" saved"]].map(([k,l,s])=>`<button class="view${k==="extreme"?" x":""}" role="tab" data-v2="${k}" aria-selected="${st.view===k}">${l}<span class="k">${s}</span></button>`).join("");
+ $("#xset").hidden=st.view!=="extreme";
+ const brands=[...new Set(D.map(d=>d.brand))].sort((a,b)=>a.localeCompare(b));
+ $("#brands").innerHTML=brands.map(b=>chip("b",b,b,st.brands.includes(b),cnt("brand",d=>d.brand===b))).join("");
+ // active pills
+ const P=[];
+ if(st.store!=="all")P.push(["store","",nameOf(st.store)]);
+ st.cats.forEach(c=>P.push(["cat",c,c]));
+ st.brands.forEach(b=>P.push(["brand",b,b]));
+ if(st.price!=="any")P.push(["price","",PRICES.find(x=>x[0]===st.price)[1]]);
+ if(st.disc)P.push(["disc","",st.disc+"%+ off"]);
+ st.tog.forEach(t=>P.push(["tog",t,TOG.find(x=>x[0]===t)[1]]));
+ const nf=P.length-(st.store!=="all"?1:0)-st.cats.length;
+ $("#fcount").hidden=!nf;$("#fcount").textContent=nf;
+ $("#active").innerHTML=P.length?P.map(([g,v,l])=>`<span class="pill">${esc(l)}<button data-g="${g}" data-v="${esc(v)}" aria-label="Remove ${esc(l)}">×</button></span>`).join("")+`<button class="clear" id="clr">Clear all</button>`:"";
+}
+const SORTS={pct:(a,b)=>b.pct-a.pct,amt:(a,b)=>b.amt-a.amt,low:(a,b)=>a.now-b.now,high:(a,b)=>b.now-a.now,az:(a,b)=>a.name.localeCompare(b.name)};
+function renderGrid(){
+ const L=D.filter(d=>match(d)).sort(SORTS[st.sort]||SORTS.pct);
+ $("#count").textContent=L.length+(L.length===1?" deal":" deals")+" shown"+(st.view==="extreme"?" · extreme deals":st.view==="watch"?" · your watchlist":"");
+ $("#grid").innerHTML=L.length?L.map(d=>{const S=STORES[d.s];const on=watch.has(d.id);
+  const href=S.u+(/[=\/]s\/?$|=$/.test(S.u)?encodeURIComponent(d.name.replace(/\(.*?\)/g,"").trim()):"");
+  const X=isX(d);return `<article class="card${X?" ex":""}" style="--c:${S.c}"><div class="top"><span class="store"><i></i>${esc(S.n)}</span><span class="cat">${esc(d.cat)}</span></div>
+  <h3 class="name">${X?`<span class="xbadge">Extreme</span>`:""}${isNew(d)?`<span class="newb">New</span> `:""}${esc(d.name)}</h3>
+  <div class="price"><span class="now">${money(d.now)}</span>${d.was?`<span class="was">${money(d.was)}</span>`:""}${d.pct?`<span class="save">${d.pct}% off${d.was?" · save "+money(Math.round(d.amt)):""}</span>`:`<span class="save">Sale price</span>`}</div>
+  ${d.pct?`<div class="meter" aria-hidden="true"><span style="width:${Math.min(d.pct,100)}%"></span></div>`:""}
+  ${d.note?`<p class="note${d.soon?" hot":""}">${esc(d.note)}</p>`:""}
+  <div class="foot"><span class="src">via ${esc(d.src)}</span><span style="display:flex;gap:8px"><button class="star" data-id="${esc(d.id)}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} watchlist">${on?"★":"☆"}</button><a class="go" href="${esc(href)}" target="_blank" rel="noopener">Shop</a></span></div></article>`}).join("")
+  :`<div class="empty">${st.view==="watch"&&!watch.size?"Your watchlist is empty. Tap ☆ on any deal to save it.":"No deals match these filters. Remove one above or clear all."}</div>`;
+}
+function all(){save();renderControls();renderGrid();if(st.view==="extreme"||firstVisit)ls("dealSeenX",[...new Set([...seenX,...D.filter(isX).map(d=>d.id)])])}
+function renderStatic(){$("#upd").textContent=UPDATED;$("#sales").innerHTML=SALES.map(([k,t,d])=>`<li style="--c:${colorOf(k)}"><b>${esc(t)}</b><span>${esc(d)}</span></li>`).join("");}
+$("#sort").value=st.sort;$("#xpct").value=String(st.xpct);$("#xlow").checked=st.xlow;
+$("#xpct").addEventListener("change",e=>{st.xpct=+e.target.value;all()});
+$("#xlow").addEventListener("change",e=>{st.xlow=e.target.checked;all()});
+if(window.innerWidth>=900)$("#fp").open=true;
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;const x=b.dataset;
+ if("v2" in x)st.view=x.v2;
+ else if(b.classList.contains("stn"))st.store=x.k;
+ else if("c" in x)st.cats=x.c?tg(st.cats,x.c):[];
+ else if("p" in x)st.price=x.p;
+ else if("d" in x)st.disc=+x.d;
+ else if("t" in x)st.tog=tg(st.tog,x.t);
+ else if("b" in x)st.brands=tg(st.brands,x.b);
+ else if("g" in x){const g=x.g,v=x.v;if(g==="store")st.store="all";else if(g==="cat")st.cats=tg(st.cats,v);else if(g==="brand")st.brands=tg(st.brands,v);else if(g==="price")st.price="any";else if(g==="disc")st.disc=0;else if(g==="tog")st.tog=tg(st.tog,v)}
+ else if(b.id==="clr"){const k={sort:st.sort,view:st.view,xpct:st.xpct,xlow:st.xlow};st=Object.assign(fresh(),k);$("#q").value=""}
+ else if(b.classList.contains("star")){watch.has(x.id)?watch.delete(x.id):watch.add(x.id);ls("dealWatch",[...watch])}
+ else return;
+ all();
+});
+$("#q").addEventListener("input",e=>{st.q=e.target.value;renderControls();renderGrid()});
+$("#sort").addEventListener("change",e=>{st.sort=e.target.value;all()});
+const status=t=>{$("#live").textContent=t?" · "+t:""};
+setData({updated:SNAP_UPDATED,deals:SNAP_ROWS,sales:SNAP_SALES});
+const cached=ls("dealData");if(cached&&cached.fetchedAt)setData(cached);
+renderStatic();all();
+if(DATA_URL){
+ status("checking for new deals…");
+ fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(data=>{
+  const prev=UPDATED;
+  if(setData(data)){data.fetchedAt=Date.now();ls("dealData",data);renderStatic();all();status(UPDATED===prev&&cached?"up to date":"latest list loaded")}
+  else status(cached?"showing saved list":"")
+ }).catch(()=>status(cached?"couldn't check for updates · showing saved list":"couldn't check for updates · showing built-in list"));
+}
+}
+</script>
+</body></html>

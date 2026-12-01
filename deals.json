@@ -1,0 +1,531 @@
+{
+ "updated": "Dec 1, 2026",
+ "deals": [
+  {
+   "store": "amazon",
+   "category": "Laptops",
+   "brand": "Apple",
+   "name": "Apple MacBook Air 13\" M5 (16GB/512GB)",
+   "price": 999,
+   "was": 1299,
+   "pct": 0,
+   "note": "Amazon's Cyber Monday event ends tonight, midnight PT",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Tablets",
+   "brand": "Apple",
+   "name": "Apple iPad Air 11\" (M4, 2026)",
+   "price": 599,
+   "was": 0,
+   "pct": 0,
+   "note": "Amazon's Cyber Monday event ends tonight, midnight PT",
+   "source": "Yahoo Tech"
+  },
+  {
+   "store": "amazon",
+   "category": "Laptops",
+   "brand": "HP",
+   "name": "HP 2027 Everyday Laptop",
+   "price": 320,
+   "was": 539,
+   "pct": 0,
+   "note": "",
+   "source": "Yahoo Tech"
+  },
+  {
+   "store": "amazon",
+   "category": "Accessories",
+   "brand": "Apple",
+   "name": "Apple AirTag (2nd gen), 1-pack",
+   "price": 18,
+   "was": 29,
+   "pct": 0,
+   "note": "Lowest price yet",
+   "source": "CNN Underscored"
+  },
+  {
+   "store": "amazon",
+   "category": "Accessories",
+   "brand": "Apple",
+   "name": "Apple AirTag 4-pack",
+   "price": 79,
+   "was": 99,
+   "pct": 0,
+   "note": "",
+   "source": "Yahoo Tech"
+  },
+  {
+   "store": "amazon",
+   "category": "Headphones & earbuds",
+   "brand": "Beats",
+   "name": "Beats Solo 4 on-ear headphones",
+   "price": 99,
+   "was": 199.99,
+   "pct": 0,
+   "note": "",
+   "source": "Yahoo Shopping"
+  },
+  {
+   "store": "amazon",
+   "category": "Gaming",
+   "brand": "Nintendo",
+   "name": "Nintendo Switch 2 + Mario Kart World bundle",
+   "price": 499,
+   "was": 549,
+   "pct": 0,
+   "note": "Deal runs through Dec 5 while stock lasts",
+   "source": "Tom's Guide"
+  },
+  {
+   "store": "amazon",
+   "category": "TVs",
+   "brand": "Insignia",
+   "name": "Insignia 75\" QF Series 4K QLED Fire TV",
+   "price": 380,
+   "was": 0,
+   "pct": 42,
+   "note": "",
+   "source": "Yahoo Shopping"
+  },
+  {
+   "store": "amazon",
+   "category": "PC parts",
+   "brand": "AMD",
+   "name": "AMD Ryzen 7 7800X3D CPU",
+   "price": 327.49,
+   "was": 449,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Desktops & mini PCs",
+   "brand": "Acemagic",
+   "name": "Acemagic F2A Mini PC (2026)",
+   "price": 1039.99,
+   "was": 1299.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Wearables",
+   "brand": "Oura",
+   "name": "Oura Ring 5 smart ring",
+   "price": 299,
+   "was": 399,
+   "pct": 0,
+   "note": "Lowest price ever",
+   "source": "NBC Select"
+  },
+  {
+   "store": "amazon",
+   "category": "Smart home",
+   "brand": "iRobot",
+   "name": "iRobot Roomba 105 robot vacuum",
+   "price": 139,
+   "was": 299.99,
+   "pct": 0,
+   "note": "Lowest price ever",
+   "source": "NBC Select"
+  },
+  {
+   "store": "amazon",
+   "category": "Streaming",
+   "brand": "Roku",
+   "name": "Roku Streaming Stick",
+   "price": 19,
+   "was": 0,
+   "pct": 0,
+   "note": "",
+   "source": "Yahoo Shopping"
+  },
+  {
+   "store": "bestbuy",
+   "category": "TVs",
+   "brand": "LG",
+   "name": "LG 65\" B6 OLED 4K TV",
+   "price": 1000,
+   "was": 1900,
+   "pct": 0,
+   "note": "",
+   "source": "Yahoo Tech"
+  },
+  {
+   "store": "bestbuy",
+   "category": "TVs",
+   "brand": "Samsung",
+   "name": "Samsung 55\" The Frame 4K QLED TV",
+   "price": 700,
+   "was": 1100,
+   "pct": 0,
+   "note": "",
+   "source": "Yahoo Tech"
+  },
+  {
+   "store": "bestbuy",
+   "category": "TVs",
+   "brand": "Insignia",
+   "name": "Insignia 50\" F50 4K Fire TV",
+   "price": 129.99,
+   "was": 299.99,
+   "pct": 0,
+   "note": "Doorbuster",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Laptops",
+   "brand": "HP",
+   "name": "HP Victus 15.6\" gaming laptop",
+   "price": 649.99,
+   "was": 1124.99,
+   "pct": 0,
+   "note": "Doorbuster",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Streaming",
+   "brand": "Amazon",
+   "name": "Amazon Fire TV Stick 4K (newest)",
+   "price": 20,
+   "was": 60,
+   "pct": 0,
+   "note": "",
+   "source": "Yahoo Tech"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Tablets",
+   "brand": "Samsung",
+   "name": "Samsung Galaxy Tab (select models)",
+   "price": 199.99,
+   "was": 0,
+   "pct": 0,
+   "note": "Starting price; several models on sale",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "walmart",
+   "category": "Laptops",
+   "brand": "Apple",
+   "name": "Apple MacBook Air 13\" M5 (16GB/1TB)",
+   "price": 1199,
+   "was": 1599,
+   "pct": 0,
+   "note": "Walmart's sale runs 2 more days",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "walmart",
+   "category": "Laptops",
+   "brand": "Apple",
+   "name": "Apple MacBook Pro 14\" M6 (16GB/1TB)",
+   "price": 1749,
+   "was": 1999,
+   "pct": 0,
+   "note": "All-time low",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "walmart",
+   "category": "Headphones & earbuds",
+   "brand": "Apple",
+   "name": "Apple AirPods Pro 3",
+   "price": 149,
+   "was": 249,
+   "pct": 0,
+   "note": "Back in stock at this price",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "walmart",
+   "category": "Headphones & earbuds",
+   "brand": "Apple",
+   "name": "Apple AirPods Max 2",
+   "price": 399,
+   "was": 549,
+   "pct": 0,
+   "note": "",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "walmart",
+   "category": "Headphones & earbuds",
+   "brand": "Beats",
+   "name": "Beats 360 wireless over-ear headphones",
+   "price": 249,
+   "was": 349,
+   "pct": 0,
+   "note": "All-time low",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "walmart",
+   "category": "Speakers & soundbars",
+   "brand": "JBL",
+   "name": "JBL Charge 6 Bluetooth speaker",
+   "price": 139.95,
+   "was": 199.95,
+   "pct": 0,
+   "note": "",
+   "source": "NBC Select"
+  },
+  {
+   "store": "walmart",
+   "category": "Headphones & earbuds",
+   "brand": "Shokz",
+   "name": "Shokz OpenDots2 open-ear earbuds",
+   "price": 139.95,
+   "was": 199.95,
+   "pct": 0,
+   "note": "",
+   "source": "WLWT"
+  },
+  {
+   "store": "walmart",
+   "category": "Headphones & earbuds",
+   "brand": "Soundcore",
+   "name": "Soundcore Q20i noise-cancelling headphones",
+   "price": 39.99,
+   "was": 70.94,
+   "pct": 0,
+   "note": "",
+   "source": "KOCO"
+  },
+  {
+   "store": "walmart",
+   "category": "Speakers & soundbars",
+   "brand": "Ultimea",
+   "name": "Ultimea 7.1ch surround sound bar",
+   "price": 98.99,
+   "was": 199.99,
+   "pct": 0,
+   "note": "",
+   "source": "WLWT"
+  },
+  {
+   "store": "walmart",
+   "category": "Wearables",
+   "brand": "Ray-Ban Meta",
+   "name": "Ray-Ban Meta (Gen 2) Wayfarer",
+   "price": 306,
+   "was": 409,
+   "pct": 0,
+   "note": "",
+   "source": "WLWT"
+  },
+  {
+   "store": "walmart",
+   "category": "Accessories",
+   "brand": "Anker",
+   "name": "Anker Prime 160W 3-port GaN charger",
+   "price": 100,
+   "was": 150,
+   "pct": 0,
+   "note": "",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "walmart",
+   "category": "Gaming",
+   "brand": "Sony",
+   "name": "PS5 DualSense controller (Chroma Indigo)",
+   "price": 59,
+   "was": 80,
+   "pct": 0,
+   "note": "",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "target",
+   "category": "Headphones & earbuds",
+   "brand": "Beats",
+   "name": "Beats Studio Pro headphones",
+   "price": 139.99,
+   "was": 349.99,
+   "pct": 0,
+   "note": "Select colours",
+   "source": "Washington Times"
+  },
+  {
+   "store": "target",
+   "category": "Headphones & earbuds",
+   "brand": "Beats",
+   "name": "Beats Solo 4 on-ear headphones",
+   "price": 99.99,
+   "was": 199.99,
+   "pct": 0,
+   "note": "Target 2-day Cyber deal",
+   "source": "TODAY"
+  },
+  {
+   "store": "target",
+   "category": "Headphones & earbuds",
+   "brand": "Apple",
+   "name": "Apple AirPods Pro 3",
+   "price": 180,
+   "was": 250,
+   "pct": 0,
+   "note": "Some reports show $150; check the listing",
+   "source": "dealnews"
+  },
+  {
+   "store": "target",
+   "category": "Tablets",
+   "brand": "Apple",
+   "name": "Apple iPad 11\"",
+   "price": 380,
+   "was": 450,
+   "pct": 0,
+   "note": "",
+   "source": "Bring Me The News"
+  },
+  {
+   "store": "target",
+   "category": "Wearables",
+   "brand": "Apple",
+   "name": "Apple Watch Series 12",
+   "price": 300,
+   "was": 400,
+   "pct": 0,
+   "note": "",
+   "source": "Bring Me The News"
+  },
+  {
+   "store": "target",
+   "category": "TVs",
+   "brand": "Hiro",
+   "name": "Hiro 43\" 1080p Roku TV",
+   "price": 79.99,
+   "was": 179.99,
+   "pct": 0,
+   "note": "",
+   "source": "Hip2Save"
+  },
+  {
+   "store": "target",
+   "category": "Streaming",
+   "brand": "Amazon",
+   "name": "Amazon Fire TV Stick 4K",
+   "price": 19.99,
+   "was": 59.99,
+   "pct": 0,
+   "note": "",
+   "source": "Washington Times"
+  },
+  {
+   "store": "newegg",
+   "category": "PC parts",
+   "brand": "Gigabyte",
+   "name": "Gigabyte X870 Aorus Elite WiFi7 motherboard",
+   "price": 229.99,
+   "was": 319.99,
+   "pct": 0,
+   "note": "",
+   "source": "Rakuten"
+  },
+  {
+   "store": "newegg",
+   "category": "Storage",
+   "brand": "Synology",
+   "name": "Synology DS223 2-bay NAS (diskless)",
+   "price": 275,
+   "was": 0,
+   "pct": 0,
+   "note": "Code MMSF69; ends Dec 31",
+   "source": "dealnews"
+  },
+  {
+   "store": "newegg",
+   "category": "Storage",
+   "brand": "Patriot",
+   "name": "Patriot 2TB PCIe Gen4 NVMe SSD",
+   "price": 245,
+   "was": 0,
+   "pct": 0,
+   "note": "Code PATRTMEMDCT37; ends Dec 31",
+   "source": "dealnews"
+  },
+  {
+   "store": "samsclub",
+   "category": "TVs",
+   "brand": "Samsung",
+   "name": "Samsung 75\" U7900 Crystal UHD 4K TV",
+   "price": 399,
+   "was": 449,
+   "pct": 0,
+   "note": "Members",
+   "source": "dealnews"
+  },
+  {
+   "store": "corsair",
+   "category": "Accessories",
+   "brand": "Corsair",
+   "name": "Corsair Xeneon Edge touchscreen display",
+   "price": 199.99,
+   "was": 249.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "hp",
+   "category": "Desktops & mini PCs",
+   "brand": "HP",
+   "name": "HyperX OMEN 35L gaming desktop",
+   "price": 2699.99,
+   "was": 4399.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  }
+ ],
+ "sales": [
+  {
+   "store": "amazon",
+   "title": "Amazon Cyber Monday",
+   "detail": "Ends Dec 1 at midnight PT; many deals linger into Cyber Week"
+  },
+  {
+   "store": "bestbuy",
+   "title": "Best Buy Cyber Monday",
+   "detail": "Up to 50% off select laptops and 65\"+ TVs; up to $600 off Android phones"
+  },
+  {
+   "store": "walmart",
+   "title": "Walmart Cyber Monday",
+   "detail": "Extended — about 2 more days of deals"
+  },
+  {
+   "store": "target",
+   "title": "Target Cyber deals",
+   "detail": "2-day deals for Target Circle members, Dec 1–2"
+  },
+  {
+   "store": "other",
+   "title": "Newegg Cyber Week",
+   "detail": "Up to 69% off PC hardware; promo codes through Dec 31"
+  },
+  {
+   "store": "other",
+   "title": "Dell",
+   "detail": "Up to $1,000 off PCs; 2X Dell Rewards through Dec 6"
+  },
+  {
+   "store": "other",
+   "title": "Costco",
+   "detail": "$100–$350 off Snapdragon PCs (Lenovo IdeaPad Slim 3x, Surface)"
+  },
+  {
+   "store": "other",
+   "title": "HP",
+   "detail": "Up to 73% off laptops and PCs"
+  }
+ ]
+}
