@@ -3,6 +3,270 @@
  "deals": [
   {
    "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey OLED G6 27\" QD-OLED",
+   "price": 375.23,
+   "was": 599.99,
+   "pct": 0,
+   "note": "",
+   "source": "TechRadar"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey OLED G6 27\" 500Hz QD-OLED (G60SF)",
+   "price": 599.99,
+   "was": 999.99,
+   "pct": 0,
+   "note": "",
+   "source": "PC Guide"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Acer",
+   "name": "Acer Predator X27U W1 27\" QD-OLED 240Hz",
+   "price": 269.99,
+   "was": 314.99,
+   "pct": 0,
+   "note": "Cyber Monday only — ends tonight",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Acer",
+   "name": "Acer Predator X27U F5 27\" QD-OLED 500Hz",
+   "price": 500,
+   "was": 800,
+   "pct": 0,
+   "note": "",
+   "source": "TFTCentral"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Acer",
+   "name": "Acer Predator X32 X 32\" 4K QD-OLED 240Hz",
+   "price": 649.99,
+   "was": 999.99,
+   "pct": 0,
+   "note": "",
+   "source": "PC Guide"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Gigabyte",
+   "name": "Gigabyte GO27Q24G 27\" WOLED 240Hz",
+   "price": 297.49,
+   "was": 349.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "AOC",
+   "name": "AOC Agon Pro 27\" QD-OLED 240Hz",
+   "price": 297.49,
+   "was": 499.99,
+   "pct": 0,
+   "note": "",
+   "source": "PC Guide"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Alienware",
+   "name": "Alienware AW3426DW 34\" QD-OLED ultrawide 280Hz",
+   "price": 649.99,
+   "was": 799.99,
+   "pct": 0,
+   "note": "Lowest price yet",
+   "source": "PCWorld"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Alienware",
+   "name": "Alienware AW2725DF 27\" QD-OLED 360Hz",
+   "price": 600,
+   "was": 649.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Asus",
+   "name": "Asus ROG Swift PG32UCDMR 32\" 4K QD-OLED",
+   "price": 899,
+   "was": 1299.99,
+   "pct": 0,
+   "note": "Extra $20 coupon at checkout",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "MSI",
+   "name": "MSI MAG 341CQP 34\" QD-OLED ultrawide 240Hz",
+   "price": 619.99,
+   "was": 727.55,
+   "pct": 0,
+   "note": "",
+   "source": "PC Gamer"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey OLED G9 49\" super-ultrawide (G91SD)",
+   "price": 790.27,
+   "was": 0,
+   "pct": 0,
+   "note": "",
+   "source": "PCWorld"
+  },
+  {
+   "store": "bestbuy",
+   "category": "OLED monitors",
+   "brand": "HyperX",
+   "name": "HyperX OMEN OLED 27q 27\" 1440p",
+   "price": 299.99,
+   "was": 499.99,
+   "pct": 0,
+   "note": "",
+   "source": "RTINGS"
+  },
+  {
+   "store": "bestbuy",
+   "category": "OLED monitors",
+   "brand": "Asus",
+   "name": "Asus ROG Strix XG27ACDMS 27\" QD-OLED 280Hz",
+   "price": 400,
+   "was": 649,
+   "pct": 0,
+   "note": "Also at Amazon",
+   "source": "TFTCentral"
+  },
+  {
+   "store": "newegg",
+   "category": "OLED monitors",
+   "brand": "Gigabyte",
+   "name": "Gigabyte MO27Q28G 27\" WOLED 280Hz",
+   "price": 399.99,
+   "was": 599.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "walmart",
+   "category": "OLED monitors",
+   "brand": "Acer",
+   "name": "Acer Nitro VG277U 27\" OLED 1440p 240Hz",
+   "price": 269,
+   "was": 349.99,
+   "pct": 0,
+   "note": "",
+   "source": "PC Gamer"
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey G9 49\" curved (G91F)",
+   "price": 649.99,
+   "was": 999.99,
+   "pct": 0,
+   "note": "",
+   "source": "PC Guide"
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey G75F 37\" 4K 165Hz curved",
+   "price": 469.99,
+   "was": 899.99,
+   "pct": 0,
+   "note": "",
+   "source": "Slickdeals"
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "Samsung",
+   "name": "Samsung ViewFinity S65VC 34\" curved ultrawide",
+   "price": 399.99,
+   "was": 699.99,
+   "pct": 0,
+   "note": "",
+   "source": "PC Guide"
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "Samsung",
+   "name": "Samsung ViewFinity S50GC 34\" ultrawide 1440p",
+   "price": 189.99,
+   "was": 329.99,
+   "pct": 0,
+   "note": "",
+   "source": "Slickdeals"
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "Asus",
+   "name": "Asus ROG Strix XG27AQNGV 27\" 1440p",
+   "price": 349.99,
+   "was": 599.99,
+   "pct": 0,
+   "note": "",
+   "source": "TechRadar"
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "Sceptre",
+   "name": "Sceptre 27\" curved 1080p gaming monitor",
+   "price": 87.99,
+   "was": 0,
+   "pct": 27,
+   "note": "",
+   "source": "PC Guide"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey G5 32\" 1440p 180Hz curved (G55H)",
+   "price": 189.99,
+   "was": 289.99,
+   "pct": 0,
+   "note": "",
+   "source": "Slickdeals"
+  },
+  {
+   "store": "newegg",
+   "category": "Monitors",
+   "brand": "Dell",
+   "name": "Dell S3225QS 32\" 4K curved",
+   "price": 279.99,
+   "was": 369.99,
+   "pct": 0,
+   "note": "",
+   "source": "PC Gamer"
+  },
+  {
+   "store": "amazon",
    "category": "Laptops",
    "brand": "Apple",
    "name": "Apple MacBook Air 13\" M5 (16GB/512GB)",
@@ -506,6 +770,11 @@
    "store": "target",
    "title": "Target Cyber deals",
    "detail": "2-day deals for Target Circle members, Dec 1–2"
+  },
+  {
+   "store": "other",
+   "title": "OLED monitor deals",
+   "detail": "27\" QD-OLEDs from about $270; 32\" 4K OLEDs from about $650 (Amazon, Best Buy, Newegg)"
   },
   {
    "store": "other",
