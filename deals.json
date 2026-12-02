@@ -21,7 +21,24 @@
    "was": 999.99,
    "pct": 0,
    "note": "",
-   "source": "PC Guide"
+   "source": "PC Guide",
+   "reviews": [
+    {
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsung-odyssey-oled-g6-s27fg60-27-inch-500-hz-qd-oled-gaming-monitor-review",
+     "verdict": "Phenomenal performance and colour."
+    },
+    {
+     "source": "TechRadar",
+     "url": "https://www.techradar.com/computing/monitors/samsung-odyssey-oled-g6-g60sf",
+     "verdict": "500Hz is mind-blowing, but it lacks Samsung's newest panel features."
+    },
+    {
+     "source": "Expert Reviews",
+     "url": "https://www.expertreviews.co.uk/technology/monitors/samsung-odyssey-g6-g60sf-review",
+     "verdict": "Called it the gaming monitor champion for sheer speed."
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -54,7 +71,21 @@
    "was": 999.99,
    "pct": 0,
    "note": "",
-   "source": "PC Guide"
+   "source": "PC Guide",
+   "reviews": [
+    {
+     "source": "PC Gamer",
+     "url": "https://www.pcgamer.com/hardware/gaming-monitors/acer-predator-x32x-qd-oled-review",
+     "verdict": "QD-OLED excellence with a gentle curve that not everyone will like.",
+     "score": 86,
+     "scale": 100
+    },
+    {
+     "source": "TechRadar",
+     "url": "https://www.techradar.com/computing/monitors/acer-predator-x32-x",
+     "verdict": "Stunning and competitively priced for a 4K QD-OLED."
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -65,7 +96,19 @@
    "was": 349.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "TweakTown",
+     "url": "https://www.tweaktown.com/reviews/11517/gigabyte-go27q24g-gaming-monitor-glossy-oled-gaming-at-240hz/index.html",
+     "verdict": "Bright, responsive glossy OLED; reflections and text fringing hold it back."
+    },
+    {
+     "source": "PC Gamer",
+     "url": "https://www.pcgamer.com/hardware/gaming-monitors/gigabyte-go27q24g-review",
+     "verdict": "Well built but a little underwhelming next to its pricier sibling."
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -87,7 +130,37 @@
    "was": 799.99,
    "pct": 0,
    "note": "Lowest price yet",
-   "source": "PCWorld"
+   "source": "PCWorld",
+   "reviews": [
+    {
+     "source": "PC Gamer",
+     "url": "https://www.pcgamer.com/hardware/gaming-monitors/alienware-34-aw3426dw-review/",
+     "verdict": "Even better than the already great model it replaces.",
+     "score": 91,
+     "scale": 100
+    },
+    {
+     "source": "TweakTown",
+     "url": "https://www.tweaktown.com/reviews/11631/alienware-aw3426dw-one-of-the-best-34-inch-qd-oled-gaming-monitors-yet/index.html",
+     "verdict": "Strong HDR, clearer text and excellent ultrawide gaming.",
+     "score": 91,
+     "scale": 100
+    },
+    {
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/monitors/gaming-monitors/alienware-aw3426dw-34-inch-qd-oled-gaming-monitor-review",
+     "verdict": "Editor's Choice: premium OLED gaming at a value price.",
+     "score": 4.5,
+     "scale": 5,
+     "award": "Editor's Choice"
+    },
+    {
+     "source": "T3",
+     "url": "https://www.t3.com/tech/monitors/alienware-aw3426dw-review",
+     "verdict": "Sharp and persuasive, with slight text fringing at times.",
+     "award": "T3 Platinum"
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -98,7 +171,34 @@
    "was": 649.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "PC Gamer",
+     "url": "https://pcgamer.com/hardware/gaming-monitors/alienware-aw2725df-review",
+     "verdict": "Superb panel, but a lot of money for 1440p.",
+     "score": 85,
+     "scale": 100
+    },
+    {
+     "source": "RTINGS",
+     "url": "https://rtings.com/monitor/reviews/dell/alienware-aw2725df",
+     "verdict": "PC gaming score 9.2 with near-instant response time.",
+     "score": 9.2,
+     "scale": 10
+    },
+    {
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/monitors/gaming-monitors/alienware-aw2725df-27-inch-360-hz-oled-gaming-monitor-review",
+     "verdict": "OLED built for hardcore players.",
+     "award": "Editor's Choice"
+    },
+    {
+     "source": "Reviewed",
+     "url": "https://www.reviewed.com/products/alienware-aw2725df",
+     "verdict": "Stunning and smooth; smudges easily and has no speakers."
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -142,7 +242,19 @@
    "was": 499.99,
    "pct": 0,
    "note": "",
-   "source": "RTINGS"
+   "source": "RTINGS",
+   "reviews": [
+    {
+     "source": "Tom's Guide",
+     "url": "https://tomsguide.com/computing/monitors/hyperx-omen-oled-27q-review",
+     "verdict": "A solid QD-OLED and a sweet deal for the price."
+    },
+    {
+     "source": "RTINGS",
+     "url": "https://www.rtings.com/monitor/reviews/hyperx/omen-oled-27q",
+     "verdict": "Accurate colours out of the box; blacks look purple in bright rooms."
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -164,7 +276,26 @@
    "was": 599.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo27q28g-27-inch-280-hz-oled-gaming-monitor-review",
+     "verdict": "Bright, colorful and quick.",
+     "award": "Editor's Choice"
+    },
+    {
+     "source": "RTINGS",
+     "url": "https://rtings.com/monitor/reviews/gigabyte/mo27q28g",
+     "verdict": "Fantastic HDR and console gaming; very bright HDR scenes are dimmer than they should be."
+    },
+    {
+     "source": "Club386",
+     "url": "https://www.club386.com/gigabyte-mo27q28g-review/",
+     "verdict": "Its Tandem OLED panel puts QD-OLED rivals on notice.",
+     "award": "Club386 Recommended"
+    }
+   ]
   },
   {
    "store": "walmart",
@@ -274,7 +405,36 @@
    "was": 1299,
    "pct": 0,
    "note": "Amazon's Cyber Monday event ends tonight, midnight PT",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "Engadget",
+     "url": "https://engadget.com/computing/laptops/macbook-air-m5-review-same-but-faster-120000685.html",
+     "verdict": "Same design with a faster chip; still the right laptop for almost anyone.",
+     "score": 92,
+     "scale": 100
+    },
+    {
+     "source": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/apple-macbook-air-m5-review/",
+     "verdict": "Effortless performance in one of Apple's best laptop designs.",
+     "score": 9,
+     "scale": 10
+    },
+    {
+     "source": "Stuff",
+     "url": "https://www.stuff.tv/review/apple-macbook-air-m5-review/",
+     "verdict": "Top marks for its balance of power, design and value, though it plays things safe.",
+     "score": 5,
+     "scale": 5
+    },
+    {
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/laptops/macbooks/apple-macbook-air-13-inch-m5-review",
+     "verdict": "Still the best Mac laptop for most people; the fanless chip slows under long heavy loads.",
+     "award": "Editor's Choice"
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -285,7 +445,22 @@
    "was": 0,
    "pct": 0,
    "note": "Amazon's Cyber Monday event ends tonight, midnight PT",
-   "source": "Yahoo Tech"
+   "source": "Yahoo Tech",
+   "reviews": [
+    {
+     "source": "Engadget",
+     "url": "https://www.engadget.com/mobile/tablets/ipad-air-m4-review-apples-best-overall-tablet-with-a-few-caveats-130000100.html",
+     "verdict": "Apple's best all-round tablet, though its screen is overdue for an upgrade.",
+     "score": 86,
+     "scale": 100
+    },
+    {
+     "source": "Tom's Guide",
+     "url": "https://www.tomsguide.com/computing/ipads/apple-ipad-air-m4-review-small-tweaks-to-the-gold-standard",
+     "verdict": "Small changes to what was already the gold-standard tablet.",
+     "award": "Editor's Choice"
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -340,7 +515,25 @@
    "was": 549,
    "pct": 0,
    "note": "Deal runs through Dec 5 while stock lasts",
-   "source": "Tom's Guide"
+   "source": "Tom's Guide",
+   "reviews": [
+    {
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/nintendo-switch-2-review-the-ultimate-handheld-and-its-not-even-close-2000615016",
+     "verdict": "Improves on the original Switch in every way.",
+     "award": "Editor's Choice"
+    },
+    {
+     "source": "Engadget",
+     "url": "https://www.engadget.com/gaming/nintendo/nintendo-switch-2-review-more-of-what-you-love-120048430.html",
+     "verdict": "The 'Super Switch' fans wanted, apart from so-so battery life."
+    },
+    {
+     "source": "Game Informer",
+     "url": "https://gameinformer.com/hardware-review/2025/06/09/switch-2-review-a-safe-but-effective-bet",
+     "verdict": "A safe but effective upgrade."
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -362,7 +555,29 @@
    "was": 449,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "PC Gamer",
+     "url": "https://www.pcgamer.com/uk/amd-ryzen-7-7800x3d-review-benchmarks-performance/",
+     "verdict": "AMD's best gaming CPU; not built for heavy productivity work.",
+     "score": 91,
+     "scale": 100
+    },
+    {
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/amd-ryzen-7-7800x3d-review-best-gaming-cpu-intel-i9-1850364644",
+     "verdict": "Extra cache makes it a gaming champion.",
+     "score": 4.5,
+     "scale": 5
+    },
+    {
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/reviews/amd-ryzen-7-7800x3d-cpu-review",
+     "verdict": "Beats pricier chips in games; a bit slower than the 7700X in apps.",
+     "award": "Editor's Choice"
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -384,7 +599,34 @@
    "was": 399,
    "pct": 0,
    "note": "Lowest price ever",
-   "source": "NBC Select"
+   "source": "NBC Select",
+   "reviews": [
+    {
+     "source": "Engadget",
+     "url": "https://engadget.com/2201675/oura-ring-5-review",
+     "verdict": "Much smaller with week-long battery; colours cost extra and the app hides depth.",
+     "score": 9,
+     "scale": 10
+    },
+    {
+     "source": "tbreak",
+     "url": "https://tbreak.com/oura-ring-5-review-uae/",
+     "verdict": "Not a big tracking leap, but far easier to wear every day.",
+     "score": 4.5,
+     "scale": 5
+    },
+    {
+     "source": "T3",
+     "url": "https://www.t3.com/active/fitness-trackers/oura-ring-5-review",
+     "verdict": "Refined hardware keeps Oura ahead of rival rings.",
+     "award": "T3 Platinum"
+    },
+    {
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/oura-ring-5-review-the-best-smart-ring-right-now-and-its-not-close-2000785576",
+     "verdict": "Best smart ring right now, but pricey and needs a subscription."
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -417,7 +659,24 @@
    "was": 1900,
    "pct": 0,
    "note": "",
-   "source": "Yahoo Tech"
+   "source": "Yahoo Tech",
+   "reviews": [
+    {
+     "source": "Tom's Guide",
+     "url": "https://tomsguide.com/tvs/4k-tvs/lg-b6-oled-tv-review",
+     "verdict": "Nearly as good as the LG C6 for much less."
+    },
+    {
+     "source": "TechRadar",
+     "url": "https://www.techradar.com/televisions/lg-b6-review",
+     "verdict": "A great budget OLED, but only a modest step up from last year's B5."
+    },
+    {
+     "source": "RTINGS",
+     "url": "https://www.rtings.com/tv/reviews/lg/b6-oled-2026",
+     "verdict": "Excellent image processing; uses a standard WOLED panel."
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -428,7 +687,14 @@
    "was": 1100,
    "pct": 0,
    "note": "",
-   "source": "Yahoo Tech"
+   "source": "Yahoo Tech",
+   "reviews": [
+    {
+     "source": "RTINGS",
+     "url": "https://www.rtings.com/tv/reviews/samsung/the-frame-2026",
+     "verdict": "An okay TV overall; RTINGS prefers the pricier Frame Pro for picture quality."
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -483,7 +749,36 @@
    "was": 1599,
    "pct": 0,
    "note": "Walmart's sale runs 2 more days",
-   "source": "9to5Toys"
+   "source": "9to5Toys",
+   "reviews": [
+    {
+     "source": "Engadget",
+     "url": "https://engadget.com/computing/laptops/macbook-air-m5-review-same-but-faster-120000685.html",
+     "verdict": "Same design with a faster chip; still the right laptop for almost anyone.",
+     "score": 92,
+     "scale": 100
+    },
+    {
+     "source": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/apple-macbook-air-m5-review/",
+     "verdict": "Effortless performance in one of Apple's best laptop designs.",
+     "score": 9,
+     "scale": 10
+    },
+    {
+     "source": "Stuff",
+     "url": "https://www.stuff.tv/review/apple-macbook-air-m5-review/",
+     "verdict": "Top marks for its balance of power, design and value, though it plays things safe.",
+     "score": 5,
+     "scale": 5
+    },
+    {
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/laptops/macbooks/apple-macbook-air-13-inch-m5-review",
+     "verdict": "Still the best Mac laptop for most people; the fanless chip slows under long heavy loads.",
+     "award": "Editor's Choice"
+    }
+   ]
   },
   {
    "store": "walmart",
@@ -494,7 +789,21 @@
    "was": 1999,
    "pct": 0,
    "note": "All-time low",
-   "source": "9to5Toys"
+   "source": "9to5Toys",
+   "reviews": [
+    {
+     "source": "TechRadar",
+     "url": "https://techradar.com/computing/macbooks/the-new-m6-macbook-pro-is-a-speed-boost-not-a-reinvention-and-im-fine-with-that",
+     "verdict": "A speed bump rather than a redesign; great screen and battery, notch remains.",
+     "score": 4,
+     "scale": 5
+    },
+    {
+     "source": "Tom's Guide",
+     "url": "https://tomsguide.com/computing/macbooks/apple-macbook-pro-m6-review",
+     "verdict": "A portable powerhouse with long battery life, but it now costs $400 more than before."
+    }
+   ]
   },
   {
    "store": "walmart",
@@ -505,7 +814,29 @@
    "was": 249,
    "pct": 0,
    "note": "Back in stock at this price",
-   "source": "9to5Toys"
+   "source": "9to5Toys",
+   "reviews": [
+    {
+     "source": "What Hi-Fi?",
+     "url": "https://www.whathifi.com/us/headphones/apple-airpods-pro-3",
+     "verdict": "Five stars for better sound and noise cancelling; the new fit suits some ears more than others.",
+     "score": 5,
+     "scale": 5
+    },
+    {
+     "source": "SoundGuys",
+     "url": "https://www.soundguys.com/apple-airpods-pro-3-review-close-to-perfect-144636/",
+     "verdict": "Close to perfect: a strong all-rounder rather than the best at everything.",
+     "score": 7.8,
+     "scale": 10
+    },
+    {
+     "source": "Tom's Guide",
+     "url": "https://www.tomsguide.com/audio/airpods/airpods-pro-3-review",
+     "verdict": "The best AirPods yet, with big gains in noise cancelling and battery life.",
+     "award": "Editor's Choice"
+    }
+   ]
   },
   {
    "store": "walmart",
@@ -516,7 +847,25 @@
    "was": 549,
    "pct": 0,
    "note": "",
-   "source": "9to5Toys"
+   "source": "9to5Toys",
+   "reviews": [
+    {
+     "source": "Tom's Guide",
+     "url": "https://tomsguide.com/audio/headphones/apple-airpods-max-2-review",
+     "verdict": "Outstanding wireless sound, but still heavy with about 20 hours of battery."
+    },
+    {
+     "source": "T3",
+     "url": "https://www.t3.com/tech/headphones/apple-airpods-max-2-review",
+     "verdict": "A subtle upgrade that still sounds seriously good.",
+     "award": "T3 Recommends"
+    },
+    {
+     "source": "Stuff",
+     "url": "https://www.stuff.tv/?p=990040",
+     "verdict": "High price and strong rivals; the odd case and battery drain remain."
+    }
+   ]
   },
   {
    "store": "walmart",
@@ -538,7 +887,36 @@
    "was": 199.95,
    "pct": 0,
    "note": "",
-   "source": "NBC Select"
+   "source": "NBC Select",
+   "reviews": [
+    {
+     "source": "SoundGuys",
+     "url": "https://soundguys.com/jbl-charge-6-review-132332",
+     "verdict": "Key upgrades in all the right places.",
+     "score": 8.4,
+     "scale": 10
+    },
+    {
+     "source": "Gamereactor",
+     "url": "https://www.gamereactor.eu/jbl-charge-6-review-1579063/",
+     "verdict": "The sensible middle size between JBL's Flip and Xtreme.",
+     "score": 8,
+     "scale": 10
+    },
+    {
+     "source": "TechGearLab",
+     "url": "https://www.techgearlab.com/reviews/audio/bluetooth-speaker/jbl-charge-6",
+     "verdict": "Loud enough for mid-sized gatherings; ranked #3 of 15 tested.",
+     "score": 71,
+     "scale": 100
+    },
+    {
+     "source": "What Hi-Fi?",
+     "url": "https://www.whathifi.com/au/speakers/wireless-speakers/jbl-charge-6",
+     "verdict": "Award-winning portable speaker.",
+     "award": "What Hi-Fi? Award 2026"
+    }
+   ]
   },
   {
    "store": "walmart",
@@ -582,7 +960,27 @@
    "was": 409,
    "pct": 0,
    "note": "",
-   "source": "WLWT"
+   "source": "WLWT",
+   "reviews": [
+    {
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/ray-ban-meta-gen-2-review-still-the-best-non-display-smart-glasses-2000664295",
+     "verdict": "Better video and battery; Meta AI is still messy.",
+     "score": 3.5,
+     "scale": 5
+    },
+    {
+     "source": "Tom's Guide",
+     "url": "https://www.tomsguide.com/computing/smart-glasses/ray-ban-meta-gen-2-review",
+     "verdict": "A modest upgrade, but still the top smart-glasses pick.",
+     "award": "Editor's Choice"
+    },
+    {
+     "source": "Engadget",
+     "url": "https://www.engadget.com/wearables/ray-ban-meta-2nd-gen-review-smart-glasses-are-finally-getting-useful-124720393.html",
+     "verdict": "Longer battery life and a better camera."
+    }
+   ]
   },
   {
    "store": "walmart",
@@ -615,7 +1013,26 @@
    "was": 349.99,
    "pct": 0,
    "note": "Select colours",
-   "source": "Washington Times"
+   "source": "Washington Times",
+   "reviews": [
+    {
+     "source": "Stuff",
+     "url": "https://stuff.tv/review/beats-studio-pro-review",
+     "verdict": "Excellent sound and noise cancelling; a top all-rounder.",
+     "score": 5,
+     "scale": 5
+    },
+    {
+     "source": "TechRadar",
+     "url": "https://techradar.com/audio/headphones/beats-studio-pro-review-stylish-but-not-exceptional",
+     "verdict": "Stylish and easy to use, but not exceptional; tight fit on bigger heads."
+    },
+    {
+     "source": "Tom's Guide",
+     "url": "https://www.tomsguide.com/uk/reviews/beats-studio-pro-review",
+     "verdict": "Fun in short bursts, less comfortable on long sessions."
+    }
+   ]
   },
   {
    "store": "target",
@@ -637,7 +1054,29 @@
    "was": 250,
    "pct": 0,
    "note": "Some reports show $150; check the listing",
-   "source": "dealnews"
+   "source": "dealnews",
+   "reviews": [
+    {
+     "source": "What Hi-Fi?",
+     "url": "https://www.whathifi.com/us/headphones/apple-airpods-pro-3",
+     "verdict": "Five stars for better sound and noise cancelling; the new fit suits some ears more than others.",
+     "score": 5,
+     "scale": 5
+    },
+    {
+     "source": "SoundGuys",
+     "url": "https://www.soundguys.com/apple-airpods-pro-3-review-close-to-perfect-144636/",
+     "verdict": "Close to perfect: a strong all-rounder rather than the best at everything.",
+     "score": 7.8,
+     "scale": 10
+    },
+    {
+     "source": "Tom's Guide",
+     "url": "https://www.tomsguide.com/audio/airpods/airpods-pro-3-review",
+     "verdict": "The best AirPods yet, with big gains in noise cancelling and battery life.",
+     "award": "Editor's Choice"
+    }
+   ]
   },
   {
    "store": "target",
@@ -659,7 +1098,33 @@
    "was": 400,
    "pct": 0,
    "note": "",
-   "source": "Bring Me The News"
+   "source": "Bring Me The News",
+   "reviews": [
+    {
+     "source": "Engadget",
+     "url": "https://engadget.com/2260989/apple-watch-series-12-review-hrv-new-health-sensing-gesture",
+     "verdict": "Plenty of upgrades; some new audio features weren't live at review time.",
+     "score": 9.1,
+     "scale": 10
+    },
+    {
+     "source": "TechRadar",
+     "url": "https://www.techradar.com/health-fitness/smartwatches/apple-watch-series-12-review",
+     "verdict": "Best mainline Apple Watch in years; worth it if you have a Series 9 or older.",
+     "award": "Editor's Choice"
+    },
+    {
+     "source": "Tom's Guide",
+     "url": "https://www.tomsguide.com/wellness/smartwatches/apple-watch-series-12-review",
+     "verdict": "New heart-rate sensor and Readiness score make it the smartwatch to beat.",
+     "award": "Editor's Choice"
+    },
+    {
+     "source": "Macworld",
+     "url": "https://www.macworld.com/article/3249459/apple-watch-series-12-review.html",
+     "verdict": "Their unit had random resets and late sleep scores."
+    }
+   ]
   },
   {
    "store": "target",
