@@ -1,22 +1,22 @@
 {
- "updated": "Dec 1, 2026",
+ "updated": "Dec 2, 2026",
  "deals": [
   {
    "store": "amazon",
    "category": "OLED monitors",
    "brand": "Samsung",
-   "name": "Samsung Odyssey OLED G6 27\" QD-OLED",
+   "name": "Samsung Odyssey OLED G6 27\" QD-OLED 1440p 240Hz (G61SH)",
    "price": 375.23,
    "was": 599.99,
    "pct": 0,
    "note": "",
-   "source": "TechRadar"
+   "source": "Slickdeals"
   },
   {
    "store": "amazon",
    "category": "OLED monitors",
    "brand": "Samsung",
-   "name": "Samsung Odyssey OLED G6 27\" 500Hz QD-OLED (G60SF)",
+   "name": "Samsung Odyssey OLED G6 27\" QD-OLED 1440p 500Hz (G60SF)",
    "price": 599.99,
    "was": 999.99,
    "pct": 0,
@@ -44,23 +44,12 @@
    "store": "amazon",
    "category": "OLED monitors",
    "brand": "Acer",
-   "name": "Acer Predator X27U W1 27\" QD-OLED 240Hz",
+   "name": "Acer Predator X27U W1 27\" QD-OLED 1440p 240Hz",
    "price": 269.99,
    "was": 314.99,
    "pct": 0,
-   "note": "Cyber Monday only — ends tonight",
+   "note": "Cyber Monday price, may end any time; ships Dec 29",
    "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "OLED monitors",
-   "brand": "Acer",
-   "name": "Acer Predator X27U F5 27\" QD-OLED 500Hz",
-   "price": 500,
-   "was": 800,
-   "pct": 0,
-   "note": "",
-   "source": "TFTCentral"
   },
   {
    "store": "amazon",
@@ -91,7 +80,7 @@
    "store": "amazon",
    "category": "OLED monitors",
    "brand": "Gigabyte",
-   "name": "Gigabyte GO27Q24G 27\" WOLED 240Hz",
+   "name": "Gigabyte GO27Q24G 27\" WOLED 1440p 240Hz",
    "price": 297.49,
    "was": 349.99,
    "pct": 0,
@@ -114,23 +103,23 @@
    "store": "amazon",
    "category": "OLED monitors",
    "brand": "AOC",
-   "name": "AOC Agon Pro 27\" QD-OLED 240Hz",
+   "name": "AOC Agon Pro AG276QZD2 27\" QD-OLED 1440p 240Hz",
    "price": 297.49,
-   "was": 499.99,
+   "was": 349.99,
    "pct": 0,
    "note": "",
-   "source": "PC Guide"
+   "source": "Tom's Hardware"
   },
   {
-   "store": "amazon",
+   "store": "newegg",
    "category": "OLED monitors",
    "brand": "Alienware",
-   "name": "Alienware AW3426DW 34\" QD-OLED ultrawide 280Hz",
+   "name": "Alienware AW3426DW 34\" QD-OLED ultrawide 3440x1440 280Hz",
    "price": 649.99,
    "was": 799.99,
    "pct": 0,
-   "note": "Lowest price yet",
-   "source": "PCWorld",
+   "note": "Coupon at checkout",
+   "source": "PC Gamer",
    "reviews": [
     {
      "source": "PC Gamer",
@@ -166,7 +155,7 @@
    "store": "amazon",
    "category": "OLED monitors",
    "brand": "Alienware",
-   "name": "Alienware AW2725DF 27\" QD-OLED 360Hz",
+   "name": "Alienware AW2725DF 27\" QD-OLED 1440p 360Hz",
    "price": 600,
    "was": 649.99,
    "pct": 0,
@@ -204,7 +193,7 @@
    "store": "amazon",
    "category": "OLED monitors",
    "brand": "Asus",
-   "name": "Asus ROG Swift PG32UCDMR 32\" 4K QD-OLED",
+   "name": "Asus ROG Swift PG32UCDMR 32\" 4K QD-OLED 240Hz",
    "price": 899,
    "was": 1299.99,
    "pct": 0,
@@ -212,66 +201,32 @@
    "source": "Tom's Hardware"
   },
   {
-   "store": "amazon",
+   "store": "newegg",
    "category": "OLED monitors",
    "brand": "MSI",
-   "name": "MSI MAG 341CQP 34\" QD-OLED ultrawide 240Hz",
+   "name": "MSI MAG 341CQP 34\" QD-OLED ultrawide 3440x1440 240Hz",
    "price": 619.99,
-   "was": 727.55,
+   "was": 699.99,
    "pct": 0,
    "note": "",
-   "source": "PC Gamer"
+   "source": "Slickdeals"
   },
   {
    "store": "amazon",
    "category": "OLED monitors",
    "brand": "Samsung",
-   "name": "Samsung Odyssey OLED G9 49\" super-ultrawide (G91SD)",
-   "price": 790.27,
-   "was": 0,
+   "name": "Samsung Odyssey OLED G9 49\" QD-OLED 5120x1440 144Hz (G91SD)",
+   "price": 789.21,
+   "was": 1299.99,
    "pct": 0,
    "note": "",
-   "source": "PCWorld"
-  },
-  {
-   "store": "bestbuy",
-   "category": "OLED monitors",
-   "brand": "HyperX",
-   "name": "HyperX OMEN OLED 27q 27\" 1440p",
-   "price": 299.99,
-   "was": 499.99,
-   "pct": 0,
-   "note": "",
-   "source": "RTINGS",
-   "reviews": [
-    {
-     "source": "Tom's Guide",
-     "url": "https://tomsguide.com/computing/monitors/hyperx-omen-oled-27q-review",
-     "verdict": "A solid QD-OLED and a sweet deal for the price."
-    },
-    {
-     "source": "RTINGS",
-     "url": "https://www.rtings.com/monitor/reviews/hyperx/omen-oled-27q",
-     "verdict": "Accurate colours out of the box; blacks look purple in bright rooms."
-    }
-   ]
-  },
-  {
-   "store": "bestbuy",
-   "category": "OLED monitors",
-   "brand": "Asus",
-   "name": "Asus ROG Strix XG27ACDMS 27\" QD-OLED 280Hz",
-   "price": 400,
-   "was": 649,
-   "pct": 0,
-   "note": "Also at Amazon",
-   "source": "TFTCentral"
+   "source": "Tom's Hardware"
   },
   {
    "store": "newegg",
    "category": "OLED monitors",
    "brand": "Gigabyte",
-   "name": "Gigabyte MO27Q28G 27\" WOLED 280Hz",
+   "name": "Gigabyte MO27Q28G 27\" WOLED 1440p 280Hz",
    "price": 399.99,
    "was": 599.99,
    "pct": 0,
@@ -301,18 +256,116 @@
    "store": "walmart",
    "category": "OLED monitors",
    "brand": "Acer",
-   "name": "Acer Nitro VG277U 27\" OLED 1440p 240Hz",
+   "name": "Acer Nitro VG277U 27\" QD-OLED 1440p 240Hz",
    "price": 269,
    "was": 349.99,
    "pct": 0,
+   "note": "Walmart's Cyber Monday sale ends tonight",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Innocn",
+   "name": "Innocn 2780S 27\" QD-OLED 1440p 240Hz",
+   "price": 279.99,
+   "was": 349.99,
+   "pct": 0,
    "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "LG",
+   "name": "LG UltraGear 27GX700A-B 27\" WOLED 1440p 280Hz",
+   "price": 399.99,
+   "was": 599.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "OLED monitors",
+   "brand": "LG",
+   "name": "LG UltraGear 45GX90SB-B 45\" WOLED ultrawide 3440x1440 240Hz",
+   "price": 899.99,
+   "was": 1699.99,
+   "pct": 0,
+   "note": "All-time low",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "OLED monitors",
+   "brand": "Alienware",
+   "name": "Alienware AW3225QF 32\" 4K QD-OLED 240Hz",
+   "price": 699.99,
+   "was": 999.99,
+   "pct": 0,
+   "note": "",
+   "source": "Slickdeals",
+   "reviews": [
+    {
+     "source": "Tom's Hardware",
+     "award": "Editor's Choice",
+     "verdict": "Near-flawless 4K 240Hz QD-OLED with superb colour, contrast and speed, though it is pricey.",
+     "url": "https://www.tomshardware.com/monitors/gaming-monitors/alienware-aw3225qf-oled-4k-gaming-monitor-review"
+    },
+    {
+     "source": "PC Gamer",
+     "score": 92,
+     "scale": 100,
+     "verdict": "A stunning 4K OLED, if a little fiddly to live with thanks to many HDR modes and OLED care routines.",
+     "url": "https://www.pcgamer.com/hardware/gaming-monitors/alienware-32-aw3225qf-review"
+    },
+    {
+     "source": "TechRadar",
+     "award": "Recommended",
+     "verdict": "Top-tier 4K OLED for PC gaming with a great design; costly, and the HDR settings can confuse.",
+     "url": "https://www.techradar.com/gaming/alienware-aw3225qf-review"
+    }
+   ]
+  },
+  {
+   "store": "walmart",
+   "category": "OLED monitors",
+   "brand": "MSI",
+   "name": "MSI MAG 321UP 32\" 4K QD-OLED 165Hz",
+   "price": 599.99,
+   "was": 671.14,
+   "pct": 0,
+   "note": "Walmart's Cyber Monday sale ends tonight",
    "source": "PC Gamer"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "LG",
+   "name": "LG UltraGear 32GX850A-B 32\" 4K OLED dual-mode 165Hz/330Hz",
+   "price": 699,
+   "was": 1299.99,
+   "pct": 0,
+   "note": "",
+   "source": "PC Guide"
+  },
+  {
+   "store": "samsclub",
+   "category": "OLED monitors",
+   "brand": "MSI",
+   "name": "MSI 49\" curved OLED 5120x1440 144Hz",
+   "price": 599,
+   "was": 749,
+   "pct": 0,
+   "note": "Members only; Sam's Club Cyber Week ends tonight",
+   "source": "Slickdeals"
   },
   {
    "store": "amazon",
    "category": "Monitors",
    "brand": "Samsung",
-   "name": "Samsung Odyssey G9 49\" curved (G91F)",
+   "name": "Samsung Odyssey G9 49\" curved 5120x1440 144Hz (G91F)",
    "price": 649.99,
    "was": 999.99,
    "pct": 0,
@@ -323,7 +376,7 @@
    "store": "amazon",
    "category": "Monitors",
    "brand": "Samsung",
-   "name": "Samsung Odyssey G75F 37\" 4K 165Hz curved",
+   "name": "Samsung Odyssey G75F 37\" VA 4K 165Hz curved",
    "price": 469.99,
    "was": 899.99,
    "pct": 0,
@@ -334,67 +387,98 @@
    "store": "amazon",
    "category": "Monitors",
    "brand": "Samsung",
-   "name": "Samsung ViewFinity S65VC 34\" curved ultrawide",
-   "price": 399.99,
-   "was": 699.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Guide"
-  },
-  {
-   "store": "amazon",
-   "category": "Monitors",
-   "brand": "Samsung",
-   "name": "Samsung ViewFinity S50GC 34\" ultrawide 1440p",
+   "name": "Samsung ViewFinity S50GC 34\" ultrawide 3440x1440 100Hz",
    "price": 189.99,
    "was": 329.99,
    "pct": 0,
-   "note": "",
-   "source": "Slickdeals"
-  },
-  {
-   "store": "amazon",
-   "category": "Monitors",
-   "brand": "Asus",
-   "name": "Asus ROG Strix XG27AQNGV 27\" 1440p",
-   "price": 349.99,
-   "was": 599.99,
-   "pct": 0,
-   "note": "",
-   "source": "TechRadar"
-  },
-  {
-   "store": "amazon",
-   "category": "Monitors",
-   "brand": "Sceptre",
-   "name": "Sceptre 27\" curved 1080p gaming monitor",
-   "price": 87.99,
-   "was": 0,
-   "pct": 27,
-   "note": "",
-   "source": "PC Guide"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Monitors",
-   "brand": "Samsung",
-   "name": "Samsung Odyssey G5 32\" 1440p 180Hz curved (G55H)",
-   "price": 189.99,
-   "was": 289.99,
-   "pct": 0,
-   "note": "",
-   "source": "Slickdeals"
+   "note": "Lowest price ever",
+   "source": "Tom's Hardware"
   },
   {
    "store": "newegg",
    "category": "Monitors",
-   "brand": "Dell",
-   "name": "Dell S3225QS 32\" 4K curved",
-   "price": 279.99,
-   "was": 369.99,
+   "brand": "Asus",
+   "name": "Asus ROG Strix XG27AQNGV 27\" Fast IPS 1440p 360Hz",
+   "price": 349.99,
+   "was": 599.99,
    "pct": 0,
    "note": "",
-   "source": "PC Gamer"
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey Neo G9 57\" mini-LED 7680x2160 240Hz (G95NC)",
+   "price": 1349.99,
+   "was": 2099.99,
+   "pct": 0,
+   "note": "All-time low",
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "PC Gamer",
+     "score": 90,
+     "scale": 100,
+     "verdict": "The most spectacular gaming display around, despite mini-LED limits versus OLED and a very high price.",
+     "url": "https://www.pcgamer.com/samsung-odyssey-neo-g9-g95nc-dual-uhd/"
+    }
+   ]
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "MSI",
+   "name": "MSI MAG 272URDFA E16 27\" Rapid IPS 4K 160Hz / 1080p 320Hz",
+   "price": 199.99,
+   "was": 286.95,
+   "pct": 0,
+   "note": "Lowest price ever",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "HP",
+   "name": "HP Omen 27qs G2 27\" IPS Black 1440p 280Hz",
+   "price": 169.99,
+   "was": 249.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "walmart",
+   "category": "Monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey G5 34\" VA ultrawide 3440x1440 180Hz (G55H)",
+   "price": 179,
+   "was": 279,
+   "pct": 0,
+   "note": "Walmart's Cyber Monday sale ends tonight",
+   "source": "Slickdeals"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Monitors",
+   "brand": "Acer",
+   "name": "Acer Nitro XV275U F5 27\" mini-LED IPS 1440p 320Hz",
+   "price": 229.99,
+   "was": 399.99,
+   "pct": 0,
+   "note": "",
+   "source": "Slickdeals"
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "LG",
+   "name": "LG UltraGear 27G810A-B 27\" IPS 4K 180Hz / 1080p 360Hz",
+   "price": 329.99,
+   "was": 599.99,
+   "pct": 0,
+   "note": "",
+   "source": "Slickdeals"
   },
   {
    "store": "amazon",
@@ -404,8 +488,8 @@
    "price": 999,
    "was": 1299,
    "pct": 0,
-   "note": "Amazon's Cyber Monday event ends tonight, midnight PT",
-   "source": "Tom's Hardware",
+   "note": "",
+   "source": "9to5Toys",
    "reviews": [
     {
      "source": "Engadget",
@@ -438,26 +522,40 @@
   },
   {
    "store": "amazon",
-   "category": "Tablets",
+   "category": "Laptops",
    "brand": "Apple",
-   "name": "Apple iPad Air 11\" (M4, 2026)",
-   "price": 599,
-   "was": 0,
+   "name": "Apple MacBook Air 13\" M5 (16GB/1TB)",
+   "price": 1199,
+   "was": 1599,
    "pct": 0,
-   "note": "Amazon's Cyber Monday event ends tonight, midnight PT",
-   "source": "Yahoo Tech",
+   "note": "",
+   "source": "9to5Toys",
    "reviews": [
     {
      "source": "Engadget",
-     "url": "https://www.engadget.com/mobile/tablets/ipad-air-m4-review-apples-best-overall-tablet-with-a-few-caveats-130000100.html",
-     "verdict": "Apple's best all-round tablet, though its screen is overdue for an upgrade.",
-     "score": 86,
+     "url": "https://engadget.com/computing/laptops/macbook-air-m5-review-same-but-faster-120000685.html",
+     "verdict": "Same design with a faster chip; still the right laptop for almost anyone.",
+     "score": 92,
      "scale": 100
     },
     {
-     "source": "Tom's Guide",
-     "url": "https://www.tomsguide.com/computing/ipads/apple-ipad-air-m4-review-small-tweaks-to-the-gold-standard",
-     "verdict": "Small changes to what was already the gold-standard tablet.",
+     "source": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/apple-macbook-air-m5-review/",
+     "verdict": "Effortless performance in one of Apple's best laptop designs.",
+     "score": 9,
+     "scale": 10
+    },
+    {
+     "source": "Stuff",
+     "url": "https://www.stuff.tv/review/apple-macbook-air-m5-review/",
+     "verdict": "Top marks for its balance of power, design and value, though it plays things safe.",
+     "score": 5,
+     "scale": 5
+    },
+    {
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/laptops/macbooks/apple-macbook-air-13-inch-m5-review",
+     "verdict": "Still the best Mac laptop for most people; the fanless chip slows under long heavy loads.",
      "award": "Editor's Choice"
     }
    ]
@@ -465,35 +563,146 @@
   {
    "store": "amazon",
    "category": "Laptops",
+   "brand": "Apple",
+   "name": "Apple MacBook Pro 14\" M6 (16GB/1TB)",
+   "price": 1749,
+   "was": 1999,
+   "pct": 0,
+   "note": "All-time low",
+   "source": "TechRadar",
+   "reviews": [
+    {
+     "source": "TechRadar",
+     "url": "https://techradar.com/computing/macbooks/the-new-m6-macbook-pro-is-a-speed-boost-not-a-reinvention-and-im-fine-with-that",
+     "verdict": "A speed bump rather than a redesign; great screen and battery, notch remains.",
+     "score": 4,
+     "scale": 5
+    },
+    {
+     "source": "Tom's Guide",
+     "url": "https://tomsguide.com/computing/macbooks/apple-macbook-pro-m6-review",
+     "verdict": "A portable powerhouse with long battery life, but it now costs $400 more than before."
+    }
+   ]
+  },
+  {
+   "store": "bestbuy",
+   "category": "Laptops",
    "brand": "HP",
-   "name": "HP 2027 Everyday Laptop",
-   "price": 320,
-   "was": 539,
+   "name": "HP OmniBook 3 14\" (Snapdragon X, 16GB/512GB)",
+   "price": 599.99,
+   "was": 799.99,
    "pct": 0,
    "note": "",
-   "source": "Yahoo Tech"
+   "source": "TechRadar"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Laptops",
+   "brand": "HP",
+   "name": "HP OmniBook X Flip 14\" 2-in-1 OLED (Ryzen AI 5, 16GB/512GB)",
+   "price": 599.99,
+   "was": 799.99,
+   "pct": 0,
+   "note": "",
+   "source": "TechRadar"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Laptops",
+   "brand": "Asus",
+   "name": "Asus TUF Gaming A16 (RTX 5070, Ryzen 9 8940HX)",
+   "price": 1474.99,
+   "was": 2224,
+   "pct": 0,
+   "note": "",
+   "source": "TechRadar"
+  },
+  {
+   "store": "walmart",
+   "category": "Laptops",
+   "brand": "Asus",
+   "name": "Asus ROG Strix G16 (RTX 5070, i7-14650HX, 16GB/1TB)",
+   "price": 1599,
+   "was": 2199,
+   "pct": 0,
+   "note": "Walmart's Cyber Monday sale ends tonight",
+   "source": "TechRadar"
+  },
+  {
+   "store": "walmart",
+   "category": "Laptops",
+   "brand": "MSI",
+   "name": "MSI Cyborg 15.6\" gaming laptop (RTX 5060)",
+   "price": 1099,
+   "was": 1899,
+   "pct": 0,
+   "note": "Walmart's Cyber Monday sale ends tonight",
+   "source": "dealnews"
+  },
+  {
+   "store": "hp",
+   "category": "Desktops & mini PCs",
+   "brand": "HP",
+   "name": "HyperX OMEN 35L gaming desktop (RTX 5080, Core Ultra 7 270K Plus)",
+   "price": 2699.99,
+   "was": 4399.99,
+   "pct": 0,
+   "note": "Extra codes GRAVY25/STUFFED50/FEAST100 through Dec 5",
+   "source": "Tom's Hardware"
   },
   {
    "store": "amazon",
-   "category": "Accessories",
+   "category": "Desktops & mini PCs",
    "brand": "Apple",
-   "name": "Apple AirTag (2nd gen), 1-pack",
-   "price": 18,
-   "was": 29,
+   "name": "Apple Mac mini M6 (16GB/256GB)",
+   "price": 779,
+   "was": 899,
    "pct": 0,
-   "note": "Lowest price yet",
-   "source": "CNN Underscored"
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Tablets",
+   "brand": "Apple",
+   "name": "Apple iPad 11\" (A16, 128GB)",
+   "price": 399,
+   "was": 449,
+   "pct": 0,
+   "note": "",
+   "source": "TechRadar"
   },
   {
    "store": "amazon",
-   "category": "Accessories",
+   "category": "Tablets",
    "brand": "Apple",
-   "name": "Apple AirTag 4-pack",
-   "price": 79,
-   "was": 99,
+   "name": "Apple iPad mini OLED (A20 Pro, 128GB)",
+   "price": 599,
+   "was": 699,
    "pct": 0,
-   "note": "",
-   "source": "Yahoo Tech"
+   "note": "All-time low; limited colours",
+   "source": "9to5Toys",
+   "reviews": [
+    {
+     "source": "Engadget",
+     "score": 8.5,
+     "scale": 10,
+     "verdict": "Big upgrades in screen, speed and thinness, though the $200 price rise is hard to justify for some.",
+     "url": "https://www.engadget.com/2304616/apple-ipad-mini-a20-pro-review/"
+    },
+    {
+     "source": "TechRadar",
+     "award": "Recommended",
+     "verdict": "The OLED screen transforms it and performance is strong; no ProMotion and the price climbs quickly.",
+     "url": "https://techradar.com/tablets/ipad-mini/ipad-mini-a20-pro-review"
+    },
+    {
+     "source": "Gizmodo",
+     "verdict": "Arguably the best tablet for most people, unless you need a high refresh rate.",
+     "url": "https://gizmodo.com/a20-pro-ipad-mini-review-apples-smallest-tablet-is-also-its-best-2000833963"
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -508,87 +717,176 @@
   },
   {
    "store": "amazon",
-   "category": "Gaming",
-   "brand": "Nintendo",
-   "name": "Nintendo Switch 2 + Mario Kart World bundle",
-   "price": 499,
+   "category": "Headphones & earbuds",
+   "brand": "Beats",
+   "name": "Beats 360 wireless over-ear headphones",
+   "price": 249,
+   "was": 349,
+   "pct": 0,
+   "note": "All-time low",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "amazon",
+   "category": "Headphones & earbuds",
+   "brand": "Apple",
+   "name": "Apple AirPods Max 2",
+   "price": 419,
    "was": 549,
    "pct": 0,
-   "note": "Deal runs through Dec 5 while stock lasts",
-   "source": "Tom's Guide",
+   "note": "Lowest price ever",
+   "source": "TechRadar",
    "reviews": [
     {
-     "source": "Gizmodo",
-     "url": "https://gizmodo.com/nintendo-switch-2-review-the-ultimate-handheld-and-its-not-even-close-2000615016",
-     "verdict": "Improves on the original Switch in every way.",
-     "award": "Editor's Choice"
+     "source": "Tom's Guide",
+     "url": "https://tomsguide.com/audio/headphones/apple-airpods-max-2-review",
+     "verdict": "Outstanding wireless sound, but still heavy with about 20 hours of battery."
+    },
+    {
+     "source": "T3",
+     "url": "https://www.t3.com/tech/headphones/apple-airpods-max-2-review",
+     "verdict": "A subtle upgrade that still sounds seriously good.",
+     "award": "T3 Recommends"
+    },
+    {
+     "source": "Stuff",
+     "url": "https://www.stuff.tv/?p=990040",
+     "verdict": "High price and strong rivals; the odd case and battery drain remain."
+    }
+   ]
+  },
+  {
+   "store": "bestbuy",
+   "category": "Headphones & earbuds",
+   "brand": "Sony",
+   "name": "Sony WH-1000XM6 noise-cancelling headphones",
+   "price": 348,
+   "was": 458,
+   "pct": 0,
+   "note": "Lowest price ever",
+   "source": "TechRadar",
+   "reviews": [
+    {
+     "source": "What Hi-Fi?",
+     "award": "What Hi-Fi? Award 2025",
+     "verdict": "Flagship sound, comfort and noise cancelling that match the best at the price.",
+     "url": "https://www.whathifi.com/headphones/sony-wh-1000xm6"
     },
     {
      "source": "Engadget",
-     "url": "https://www.engadget.com/gaming/nintendo/nintendo-switch-2-review-more-of-what-you-love-120048430.html",
-     "verdict": "The 'Super Switch' fans wanted, apart from so-so battery life."
+     "score": 94,
+     "scale": 100,
+     "verdict": "Better sound, ANC and comfort than before, though the price has gone up.",
+     "url": "https://www.engadget.com/audio/headphones/sony-wh-1000xm6-review-the-best-headphones-just-keep-on-getting-better-160058170.html"
     },
     {
-     "source": "Game Informer",
-     "url": "https://gameinformer.com/hardware-review/2025/06/09/switch-2-review-a-safe-but-effective-bet",
-     "verdict": "A safe but effective upgrade."
+     "source": "TechRadar",
+     "award": "Recommended",
+     "verdict": "Blends the best of the XM4 and XM5 with top ANC; average battery and no water resistance.",
+     "url": "https://www.techradar.com/audio/wireless-headphones/sony-wh-1000xm6-review"
     }
    ]
   },
   {
    "store": "amazon",
-   "category": "TVs",
-   "brand": "Insignia",
-   "name": "Insignia 75\" QF Series 4K QLED Fire TV",
-   "price": 380,
-   "was": 0,
-   "pct": 42,
+   "category": "Headphones & earbuds",
+   "brand": "Bose",
+   "name": "Bose QuietComfort Headphones",
+   "price": 169,
+   "was": 359,
+   "pct": 0,
    "note": "",
-   "source": "Yahoo Shopping"
+   "source": "Tom's Guide"
   },
   {
    "store": "amazon",
-   "category": "PC parts",
-   "brand": "AMD",
-   "name": "AMD Ryzen 7 7800X3D CPU",
-   "price": 327.49,
+   "category": "Headphones & earbuds",
+   "brand": "Bose",
+   "name": "Bose QuietComfort Ultra Headphones (2nd Gen)",
+   "price": 369,
    "was": 449,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware",
+   "source": "TechRadar",
    "reviews": [
     {
-     "source": "PC Gamer",
-     "url": "https://www.pcgamer.com/uk/amd-ryzen-7-7800x3d-review-benchmarks-performance/",
-     "verdict": "AMD's best gaming CPU; not built for heavy productivity work.",
-     "score": 91,
-     "scale": 100
+     "source": "What Hi-Fi?",
+     "score": 4,
+     "scale": 5,
+     "verdict": "Bose's best noise cancelling and comfort yet, but rivals now edge it on sound.",
+     "url": "https://www.whathifi.com/headphones/bose-quietcomfort-ultra-headphones-2nd-gen"
     },
     {
-     "source": "Gizmodo",
-     "url": "https://gizmodo.com/amd-ryzen-7-7800x3d-review-best-gaming-cpu-intel-i9-1850364644",
-     "verdict": "Extra cache makes it a gaming champion.",
-     "score": 4.5,
-     "scale": 5
+     "source": "TechRadar",
+     "award": "Editor's Choice",
+     "verdict": "The best ANC for the money; a modest but worthwhile upgrade with a bland app.",
+     "url": "https://www.techradar.com/audio/headphones/bose-quietcomfort-ultra-headphones-2nd-gen-review"
     },
     {
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/reviews/amd-ryzen-7-7800x3d-cpu-review",
-     "verdict": "Beats pricier chips in games; a bit slower than the 7700X in apps.",
-     "award": "Editor's Choice"
+     "source": "Tom's Guide",
+     "score": 4,
+     "scale": 5,
+     "award": "Recommended",
+     "verdict": "Class-leading ANC and comfort; fiddly touch volume and a higher price.",
+     "url": "https://www.tomsguide.com/audio/over-ear-headphones/bose-quietcomfort-ultra-headphones-2nd-generation-review"
+    },
+    {
+     "source": "Engadget",
+     "verdict": "Better ANC, longer battery and lossless USB-C, but $449 is a lot.",
+     "url": "https://www.engadget.com/audio/headphones/bose-quietcomfort-ultra-headphones-2nd-gen-review-impactful-upgrades-to-a-familiar-formula-150000709.html"
     }
    ]
   },
   {
    "store": "amazon",
-   "category": "Desktops & mini PCs",
-   "brand": "Acemagic",
-   "name": "Acemagic F2A Mini PC (2026)",
-   "price": 1039.99,
-   "was": 1299.99,
+   "category": "Headphones & earbuds",
+   "brand": "Samsung",
+   "name": "Samsung Galaxy Buds 4 Pro",
+   "price": 170,
+   "was": 250,
+   "pct": 0,
+   "note": "All-time low at Amazon",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Speakers & soundbars",
+   "brand": "JBL",
+   "name": "JBL Charge 6 Bluetooth speaker",
+   "price": 139.95,
+   "was": 199.95,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "TechRadar",
+   "reviews": [
+    {
+     "source": "SoundGuys",
+     "url": "https://soundguys.com/jbl-charge-6-review-132332",
+     "verdict": "Key upgrades in all the right places.",
+     "score": 8.4,
+     "scale": 10
+    },
+    {
+     "source": "Gamereactor",
+     "url": "https://www.gamereactor.eu/jbl-charge-6-review-1579063/",
+     "verdict": "The sensible middle size between JBL's Flip and Xtreme.",
+     "score": 8,
+     "scale": 10
+    },
+    {
+     "source": "TechGearLab",
+     "url": "https://www.techgearlab.com/reviews/audio/bluetooth-speaker/jbl-charge-6",
+     "verdict": "Loud enough for mid-sized gatherings; ranked #3 of 15 tested.",
+     "score": 71,
+     "scale": 100
+    },
+    {
+     "source": "What Hi-Fi?",
+     "url": "https://www.whathifi.com/au/speakers/wireless-speakers/jbl-charge-6",
+     "verdict": "Award-winning portable speaker.",
+     "award": "What Hi-Fi? Award 2026"
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -629,476 +927,53 @@
    ]
   },
   {
-   "store": "amazon",
-   "category": "Smart home",
-   "brand": "iRobot",
-   "name": "iRobot Roomba 105 robot vacuum",
-   "price": 139,
-   "was": 299.99,
+   "store": "target",
+   "category": "Wearables",
+   "brand": "Oura",
+   "name": "Oura Ring 5 smart ring",
+   "price": 299,
+   "was": 399,
    "pct": 0,
-   "note": "Lowest price ever",
-   "source": "NBC Select"
-  },
-  {
-   "store": "amazon",
-   "category": "Streaming",
-   "brand": "Roku",
-   "name": "Roku Streaming Stick",
-   "price": 19,
-   "was": 0,
-   "pct": 0,
-   "note": "",
-   "source": "Yahoo Shopping"
-  },
-  {
-   "store": "bestbuy",
-   "category": "TVs",
-   "brand": "LG",
-   "name": "LG 65\" B6 OLED 4K TV",
-   "price": 1000,
-   "was": 1900,
-   "pct": 0,
-   "note": "",
-   "source": "Yahoo Tech",
-   "reviews": [
-    {
-     "source": "Tom's Guide",
-     "url": "https://tomsguide.com/tvs/4k-tvs/lg-b6-oled-tv-review",
-     "verdict": "Nearly as good as the LG C6 for much less."
-    },
-    {
-     "source": "TechRadar",
-     "url": "https://www.techradar.com/televisions/lg-b6-review",
-     "verdict": "A great budget OLED, but only a modest step up from last year's B5."
-    },
-    {
-     "source": "RTINGS",
-     "url": "https://www.rtings.com/tv/reviews/lg/b6-oled-2026",
-     "verdict": "Excellent image processing; uses a standard WOLED panel."
-    }
-   ]
-  },
-  {
-   "store": "bestbuy",
-   "category": "TVs",
-   "brand": "Samsung",
-   "name": "Samsung 55\" The Frame 4K QLED TV",
-   "price": 700,
-   "was": 1100,
-   "pct": 0,
-   "note": "",
-   "source": "Yahoo Tech",
-   "reviews": [
-    {
-     "source": "RTINGS",
-     "url": "https://www.rtings.com/tv/reviews/samsung/the-frame-2026",
-     "verdict": "An okay TV overall; RTINGS prefers the pricier Frame Pro for picture quality."
-    }
-   ]
-  },
-  {
-   "store": "bestbuy",
-   "category": "TVs",
-   "brand": "Insignia",
-   "name": "Insignia 50\" F50 4K Fire TV",
-   "price": 129.99,
-   "was": 299.99,
-   "pct": 0,
-   "note": "Doorbuster",
-   "source": "9to5Toys"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Laptops",
-   "brand": "HP",
-   "name": "HP Victus 15.6\" gaming laptop",
-   "price": 649.99,
-   "was": 1124.99,
-   "pct": 0,
-   "note": "Doorbuster",
-   "source": "9to5Toys"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Streaming",
-   "brand": "Amazon",
-   "name": "Amazon Fire TV Stick 4K (newest)",
-   "price": 20,
-   "was": 60,
-   "pct": 0,
-   "note": "",
-   "source": "Yahoo Tech"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Tablets",
-   "brand": "Samsung",
-   "name": "Samsung Galaxy Tab (select models)",
-   "price": 199.99,
-   "was": 0,
-   "pct": 0,
-   "note": "Starting price; several models on sale",
-   "source": "9to5Toys"
-  },
-  {
-   "store": "walmart",
-   "category": "Laptops",
-   "brand": "Apple",
-   "name": "Apple MacBook Air 13\" M5 (16GB/1TB)",
-   "price": 1199,
-   "was": 1599,
-   "pct": 0,
-   "note": "Walmart's sale runs 2 more days",
-   "source": "9to5Toys",
+   "note": "Lowest price ever; Target Cyber Deals end tonight",
+   "source": "NBC Select",
    "reviews": [
     {
      "source": "Engadget",
-     "url": "https://engadget.com/computing/laptops/macbook-air-m5-review-same-but-faster-120000685.html",
-     "verdict": "Same design with a faster chip; still the right laptop for almost anyone.",
-     "score": 92,
-     "scale": 100
-    },
-    {
-     "source": "Digital Trends",
-     "url": "https://www.digitaltrends.com/computing/apple-macbook-air-m5-review/",
-     "verdict": "Effortless performance in one of Apple's best laptop designs.",
+     "url": "https://engadget.com/2201675/oura-ring-5-review",
+     "verdict": "Much smaller with week-long battery; colours cost extra and the app hides depth.",
      "score": 9,
      "scale": 10
     },
     {
-     "source": "Stuff",
-     "url": "https://www.stuff.tv/review/apple-macbook-air-m5-review/",
-     "verdict": "Top marks for its balance of power, design and value, though it plays things safe.",
-     "score": 5,
+     "source": "tbreak",
+     "url": "https://tbreak.com/oura-ring-5-review-uae/",
+     "verdict": "Not a big tracking leap, but far easier to wear every day.",
+     "score": 4.5,
      "scale": 5
-    },
-    {
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/laptops/macbooks/apple-macbook-air-13-inch-m5-review",
-     "verdict": "Still the best Mac laptop for most people; the fanless chip slows under long heavy loads.",
-     "award": "Editor's Choice"
-    }
-   ]
-  },
-  {
-   "store": "walmart",
-   "category": "Laptops",
-   "brand": "Apple",
-   "name": "Apple MacBook Pro 14\" M6 (16GB/1TB)",
-   "price": 1749,
-   "was": 1999,
-   "pct": 0,
-   "note": "All-time low",
-   "source": "9to5Toys",
-   "reviews": [
-    {
-     "source": "TechRadar",
-     "url": "https://techradar.com/computing/macbooks/the-new-m6-macbook-pro-is-a-speed-boost-not-a-reinvention-and-im-fine-with-that",
-     "verdict": "A speed bump rather than a redesign; great screen and battery, notch remains.",
-     "score": 4,
-     "scale": 5
-    },
-    {
-     "source": "Tom's Guide",
-     "url": "https://tomsguide.com/computing/macbooks/apple-macbook-pro-m6-review",
-     "verdict": "A portable powerhouse with long battery life, but it now costs $400 more than before."
-    }
-   ]
-  },
-  {
-   "store": "walmart",
-   "category": "Headphones & earbuds",
-   "brand": "Apple",
-   "name": "Apple AirPods Pro 3",
-   "price": 149,
-   "was": 249,
-   "pct": 0,
-   "note": "Back in stock at this price",
-   "source": "9to5Toys",
-   "reviews": [
-    {
-     "source": "What Hi-Fi?",
-     "url": "https://www.whathifi.com/us/headphones/apple-airpods-pro-3",
-     "verdict": "Five stars for better sound and noise cancelling; the new fit suits some ears more than others.",
-     "score": 5,
-     "scale": 5
-    },
-    {
-     "source": "SoundGuys",
-     "url": "https://www.soundguys.com/apple-airpods-pro-3-review-close-to-perfect-144636/",
-     "verdict": "Close to perfect: a strong all-rounder rather than the best at everything.",
-     "score": 7.8,
-     "scale": 10
-    },
-    {
-     "source": "Tom's Guide",
-     "url": "https://www.tomsguide.com/audio/airpods/airpods-pro-3-review",
-     "verdict": "The best AirPods yet, with big gains in noise cancelling and battery life.",
-     "award": "Editor's Choice"
-    }
-   ]
-  },
-  {
-   "store": "walmart",
-   "category": "Headphones & earbuds",
-   "brand": "Apple",
-   "name": "Apple AirPods Max 2",
-   "price": 399,
-   "was": 549,
-   "pct": 0,
-   "note": "",
-   "source": "9to5Toys",
-   "reviews": [
-    {
-     "source": "Tom's Guide",
-     "url": "https://tomsguide.com/audio/headphones/apple-airpods-max-2-review",
-     "verdict": "Outstanding wireless sound, but still heavy with about 20 hours of battery."
     },
     {
      "source": "T3",
-     "url": "https://www.t3.com/tech/headphones/apple-airpods-max-2-review",
-     "verdict": "A subtle upgrade that still sounds seriously good.",
-     "award": "T3 Recommends"
+     "url": "https://www.t3.com/active/fitness-trackers/oura-ring-5-review",
+     "verdict": "Refined hardware keeps Oura ahead of rival rings.",
+     "award": "T3 Platinum"
     },
-    {
-     "source": "Stuff",
-     "url": "https://www.stuff.tv/?p=990040",
-     "verdict": "High price and strong rivals; the odd case and battery drain remain."
-    }
-   ]
-  },
-  {
-   "store": "walmart",
-   "category": "Headphones & earbuds",
-   "brand": "Beats",
-   "name": "Beats 360 wireless over-ear headphones",
-   "price": 249,
-   "was": 349,
-   "pct": 0,
-   "note": "All-time low",
-   "source": "9to5Toys"
-  },
-  {
-   "store": "walmart",
-   "category": "Speakers & soundbars",
-   "brand": "JBL",
-   "name": "JBL Charge 6 Bluetooth speaker",
-   "price": 139.95,
-   "was": 199.95,
-   "pct": 0,
-   "note": "",
-   "source": "NBC Select",
-   "reviews": [
-    {
-     "source": "SoundGuys",
-     "url": "https://soundguys.com/jbl-charge-6-review-132332",
-     "verdict": "Key upgrades in all the right places.",
-     "score": 8.4,
-     "scale": 10
-    },
-    {
-     "source": "Gamereactor",
-     "url": "https://www.gamereactor.eu/jbl-charge-6-review-1579063/",
-     "verdict": "The sensible middle size between JBL's Flip and Xtreme.",
-     "score": 8,
-     "scale": 10
-    },
-    {
-     "source": "TechGearLab",
-     "url": "https://www.techgearlab.com/reviews/audio/bluetooth-speaker/jbl-charge-6",
-     "verdict": "Loud enough for mid-sized gatherings; ranked #3 of 15 tested.",
-     "score": 71,
-     "scale": 100
-    },
-    {
-     "source": "What Hi-Fi?",
-     "url": "https://www.whathifi.com/au/speakers/wireless-speakers/jbl-charge-6",
-     "verdict": "Award-winning portable speaker.",
-     "award": "What Hi-Fi? Award 2026"
-    }
-   ]
-  },
-  {
-   "store": "walmart",
-   "category": "Headphones & earbuds",
-   "brand": "Shokz",
-   "name": "Shokz OpenDots2 open-ear earbuds",
-   "price": 139.95,
-   "was": 199.95,
-   "pct": 0,
-   "note": "",
-   "source": "WLWT"
-  },
-  {
-   "store": "walmart",
-   "category": "Headphones & earbuds",
-   "brand": "Soundcore",
-   "name": "Soundcore Q20i noise-cancelling headphones",
-   "price": 39.99,
-   "was": 70.94,
-   "pct": 0,
-   "note": "",
-   "source": "KOCO"
-  },
-  {
-   "store": "walmart",
-   "category": "Speakers & soundbars",
-   "brand": "Ultimea",
-   "name": "Ultimea 7.1ch surround sound bar",
-   "price": 98.99,
-   "was": 199.99,
-   "pct": 0,
-   "note": "",
-   "source": "WLWT"
-  },
-  {
-   "store": "walmart",
-   "category": "Wearables",
-   "brand": "Ray-Ban Meta",
-   "name": "Ray-Ban Meta (Gen 2) Wayfarer",
-   "price": 306,
-   "was": 409,
-   "pct": 0,
-   "note": "",
-   "source": "WLWT",
-   "reviews": [
     {
      "source": "Gizmodo",
-     "url": "https://gizmodo.com/ray-ban-meta-gen-2-review-still-the-best-non-display-smart-glasses-2000664295",
-     "verdict": "Better video and battery; Meta AI is still messy.",
-     "score": 3.5,
-     "scale": 5
-    },
-    {
-     "source": "Tom's Guide",
-     "url": "https://www.tomsguide.com/computing/smart-glasses/ray-ban-meta-gen-2-review",
-     "verdict": "A modest upgrade, but still the top smart-glasses pick.",
-     "award": "Editor's Choice"
-    },
-    {
-     "source": "Engadget",
-     "url": "https://www.engadget.com/wearables/ray-ban-meta-2nd-gen-review-smart-glasses-are-finally-getting-useful-124720393.html",
-     "verdict": "Longer battery life and a better camera."
+     "url": "https://gizmodo.com/oura-ring-5-review-the-best-smart-ring-right-now-and-its-not-close-2000785576",
+     "verdict": "Best smart ring right now, but pricey and needs a subscription."
     }
    ]
   },
   {
-   "store": "walmart",
-   "category": "Accessories",
-   "brand": "Anker",
-   "name": "Anker Prime 160W 3-port GaN charger",
-   "price": 100,
-   "was": 150,
-   "pct": 0,
-   "note": "",
-   "source": "9to5Toys"
-  },
-  {
-   "store": "walmart",
-   "category": "Gaming",
-   "brand": "Sony",
-   "name": "PS5 DualSense controller (Chroma Indigo)",
-   "price": 59,
-   "was": 80,
-   "pct": 0,
-   "note": "",
-   "source": "9to5Toys"
-  },
-  {
-   "store": "target",
-   "category": "Headphones & earbuds",
-   "brand": "Beats",
-   "name": "Beats Studio Pro headphones",
-   "price": 139.99,
-   "was": 349.99,
-   "pct": 0,
-   "note": "Select colours",
-   "source": "Washington Times",
-   "reviews": [
-    {
-     "source": "Stuff",
-     "url": "https://stuff.tv/review/beats-studio-pro-review",
-     "verdict": "Excellent sound and noise cancelling; a top all-rounder.",
-     "score": 5,
-     "scale": 5
-    },
-    {
-     "source": "TechRadar",
-     "url": "https://techradar.com/audio/headphones/beats-studio-pro-review-stylish-but-not-exceptional",
-     "verdict": "Stylish and easy to use, but not exceptional; tight fit on bigger heads."
-    },
-    {
-     "source": "Tom's Guide",
-     "url": "https://www.tomsguide.com/uk/reviews/beats-studio-pro-review",
-     "verdict": "Fun in short bursts, less comfortable on long sessions."
-    }
-   ]
-  },
-  {
-   "store": "target",
-   "category": "Headphones & earbuds",
-   "brand": "Beats",
-   "name": "Beats Solo 4 on-ear headphones",
-   "price": 99.99,
-   "was": 199.99,
-   "pct": 0,
-   "note": "Target 2-day Cyber deal",
-   "source": "TODAY"
-  },
-  {
-   "store": "target",
-   "category": "Headphones & earbuds",
-   "brand": "Apple",
-   "name": "Apple AirPods Pro 3",
-   "price": 180,
-   "was": 250,
-   "pct": 0,
-   "note": "Some reports show $150; check the listing",
-   "source": "dealnews",
-   "reviews": [
-    {
-     "source": "What Hi-Fi?",
-     "url": "https://www.whathifi.com/us/headphones/apple-airpods-pro-3",
-     "verdict": "Five stars for better sound and noise cancelling; the new fit suits some ears more than others.",
-     "score": 5,
-     "scale": 5
-    },
-    {
-     "source": "SoundGuys",
-     "url": "https://www.soundguys.com/apple-airpods-pro-3-review-close-to-perfect-144636/",
-     "verdict": "Close to perfect: a strong all-rounder rather than the best at everything.",
-     "score": 7.8,
-     "scale": 10
-    },
-    {
-     "source": "Tom's Guide",
-     "url": "https://www.tomsguide.com/audio/airpods/airpods-pro-3-review",
-     "verdict": "The best AirPods yet, with big gains in noise cancelling and battery life.",
-     "award": "Editor's Choice"
-    }
-   ]
-  },
-  {
-   "store": "target",
-   "category": "Tablets",
-   "brand": "Apple",
-   "name": "Apple iPad 11\"",
-   "price": 380,
-   "was": 450,
-   "pct": 0,
-   "note": "",
-   "source": "Bring Me The News"
-  },
-  {
-   "store": "target",
+   "store": "amazon",
    "category": "Wearables",
    "brand": "Apple",
-   "name": "Apple Watch Series 12",
-   "price": 300,
-   "was": 400,
+   "name": "Apple Watch Series 12 (42mm)",
+   "price": 299,
+   "was": 399,
    "pct": 0,
-   "note": "",
-   "source": "Bring Me The News",
+   "note": "All-time low",
+   "source": "Tom's Guide",
    "reviews": [
     {
      "source": "Engadget",
@@ -1127,37 +1002,249 @@
    ]
   },
   {
-   "store": "target",
-   "category": "TVs",
-   "brand": "Hiro",
-   "name": "Hiro 43\" 1080p Roku TV",
-   "price": 79.99,
-   "was": 179.99,
+   "store": "bestbuy",
+   "category": "Wearables",
+   "brand": "Google",
+   "name": "Google Pixel Watch 5",
+   "price": 284.99,
+   "was": 399.99,
    "pct": 0,
-   "note": "",
-   "source": "Hip2Save"
+   "note": "Lowest price yet",
+   "source": "TechRadar"
   },
   {
-   "store": "target",
-   "category": "Streaming",
-   "brand": "Amazon",
-   "name": "Amazon Fire TV Stick 4K",
-   "price": 19.99,
-   "was": 59.99,
+   "store": "amazon",
+   "category": "Gaming",
+   "brand": "Nintendo",
+   "name": "Nintendo Switch 2 + Mario Kart World bundle",
+   "price": 499,
+   "was": 549,
+   "pct": 0,
+   "note": "Deal runs through Dec 5 while stock lasts",
+   "source": "Tom's Guide",
+   "reviews": [
+    {
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/nintendo-switch-2-review-the-ultimate-handheld-and-its-not-even-close-2000615016",
+     "verdict": "Improves on the original Switch in every way.",
+     "award": "Editor's Choice"
+    },
+    {
+     "source": "Engadget",
+     "url": "https://www.engadget.com/gaming/nintendo/nintendo-switch-2-review-more-of-what-you-love-120048430.html",
+     "verdict": "The 'Super Switch' fans wanted, apart from so-so battery life."
+    },
+    {
+     "source": "Game Informer",
+     "url": "https://gameinformer.com/hardware-review/2025/06/09/switch-2-review-a-safe-but-effective-bet",
+     "verdict": "A safe but effective upgrade."
+    }
+   ]
+  },
+  {
+   "store": "bestbuy",
+   "category": "TVs",
+   "brand": "LG",
+   "name": "LG 65\" C6 OLED 4K TV",
+   "price": 1399.99,
+   "was": 2699.99,
+   "pct": 0,
+   "note": "Lowest price ever",
+   "source": "TechRadar",
+   "reviews": [
+    {
+     "source": "What Hi-Fi?",
+     "award": "What Hi-Fi? Awards 2026 winner",
+     "verdict": "Brighter, richer and more refined than the C5, with better sound and strong gaming.",
+     "url": "https://www.whathifi.com/tv-home-cinema/televisions/lg-c6-oled65c6"
+    },
+    {
+     "source": "TechRadar",
+     "award": "Editor's Choice",
+     "verdict": "A superb step up from the C5 in brightness and colour; some reflections and no HDR10+.",
+     "url": "https://www.techradar.com/televisions/lg-c6-review"
+    },
+    {
+     "source": "Tom's Guide",
+     "award": "Editor's Choice",
+     "verdict": "A very good OLED, but only a small step up from the C5.",
+     "url": "https://www.tomsguide.com/tvs/oled-tvs/lg-c6-oled-review"
+    }
+   ]
+  },
+  {
+   "store": "bestbuy",
+   "category": "TVs",
+   "brand": "LG",
+   "name": "LG 48\" B6 OLED 4K TV",
+   "price": 699,
+   "was": 1199.99,
+   "pct": 0,
+   "note": "Lowest price ever",
+   "source": "TechRadar",
+   "reviews": [
+    {
+     "source": "Tom's Guide",
+     "url": "https://tomsguide.com/tvs/4k-tvs/lg-b6-oled-tv-review",
+     "verdict": "Nearly as good as the LG C6 for much less."
+    },
+    {
+     "source": "TechRadar",
+     "url": "https://www.techradar.com/televisions/lg-b6-review",
+     "verdict": "A great budget OLED, but only a modest step up from last year's B5."
+    },
+    {
+     "source": "RTINGS",
+     "url": "https://www.rtings.com/tv/reviews/lg/b6-oled-2026",
+     "verdict": "Excellent image processing; uses a standard WOLED panel."
+    }
+   ]
+  },
+  {
+   "store": "bestbuy",
+   "category": "TVs",
+   "brand": "Samsung",
+   "name": "Samsung 65\" S84H OLED 4K TV",
+   "price": 999.99,
+   "was": 2099.99,
+   "pct": 0,
+   "note": "Best Buy Cyber Week through Dec 6",
+   "source": "dealnews"
+  },
+  {
+   "store": "amazon",
+   "category": "TVs",
+   "brand": "Samsung",
+   "name": "Samsung 55\" S90H OLED 4K TV",
+   "price": 1197.99,
+   "was": 1597.99,
+   "pct": 0,
+   "note": "Lowest price ever",
+   "source": "TechRadar",
+   "reviews": [
+    {
+     "source": "TechRadar",
+     "award": "Editor's Choice",
+     "verdict": "An excellent mid-range OLED for bright rooms and gaming; no Dolby Vision.",
+     "url": "https://www.techradar.com/televisions/samsung-s90h-review"
+    },
+    {
+     "source": "Tom's Guide",
+     "award": "Recommended",
+     "verdict": "Very bright with great gaming, though older or cheaper Samsung OLEDs come close for less.",
+     "url": "https://www.tomsguide.com/tvs/oled-tvs/samsung-s90h-oled-tv-review"
+    }
+   ]
+  },
+  {
+   "store": "bestbuy",
+   "category": "TVs",
+   "brand": "Hisense",
+   "name": "Hisense 55\" U7 Mini-LED QLED 4K TV (165Hz)",
+   "price": 599.99,
+   "was": 1299.99,
    "pct": 0,
    "note": "",
-   "source": "Washington Times"
+   "source": "TechRadar"
+  },
+  {
+   "store": "amazon",
+   "category": "TVs",
+   "brand": "Insignia",
+   "name": "Insignia 75\" QF Series 4K QLED Fire TV",
+   "price": 380,
+   "was": 0,
+   "pct": 42,
+   "note": "",
+   "source": "Yahoo Shopping"
+  },
+  {
+   "store": "walmart",
+   "category": "TVs",
+   "brand": "Vizio",
+   "name": "Vizio 50\" 4K UHD smart TV",
+   "price": 148,
+   "was": 268,
+   "pct": 0,
+   "note": "Walmart's Cyber Monday sale ends tonight",
+   "source": "dealnews"
+  },
+  {
+   "store": "samsclub",
+   "category": "TVs",
+   "brand": "Samsung",
+   "name": "Samsung 75\" U7900 Crystal UHD 4K TV",
+   "price": 399,
+   "was": 449,
+   "pct": 0,
+   "note": "Members; Sam's Club Cyber Week ends tonight",
+   "source": "dealnews"
+  },
+  {
+   "store": "amazon",
+   "category": "PC parts",
+   "brand": "AMD",
+   "name": "AMD Ryzen 7 7800X3D CPU",
+   "price": 339,
+   "was": 449,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "PC Gamer",
+     "url": "https://www.pcgamer.com/uk/amd-ryzen-7-7800x3d-review-benchmarks-performance/",
+     "verdict": "AMD's best gaming CPU; not built for heavy productivity work.",
+     "score": 91,
+     "scale": 100
+    },
+    {
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/amd-ryzen-7-7800x3d-review-best-gaming-cpu-intel-i9-1850364644",
+     "verdict": "Extra cache makes it a gaming champion.",
+     "score": 4.5,
+     "scale": 5
+    },
+    {
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/reviews/amd-ryzen-7-7800x3d-cpu-review",
+     "verdict": "Beats pricier chips in games; a bit slower than the 7700X in apps.",
+     "award": "Editor's Choice"
+    }
+   ]
+  },
+  {
+   "store": "amazon",
+   "category": "PC parts",
+   "brand": "AMD",
+   "name": "AMD Ryzen 7 9800X3D CPU",
+   "price": 370,
+   "was": 479,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
   },
   {
    "store": "newegg",
    "category": "PC parts",
-   "brand": "Gigabyte",
-   "name": "Gigabyte X870 Aorus Elite WiFi7 motherboard",
-   "price": 229.99,
-   "was": 319.99,
+   "brand": "AMD",
+   "name": "AMD Ryzen 9 9900X CPU",
+   "price": 319,
+   "was": 499,
+   "pct": 0,
+   "note": "Extra $60 off with code BFF32",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Storage",
+   "brand": "Samsung",
+   "name": "Samsung 9100 Pro 2TB PCIe 5.0 SSD",
+   "price": 349.99,
+   "was": 679.99,
    "pct": 0,
    "note": "",
-   "source": "Rakuten"
+   "source": "Logical Increments"
   },
   {
    "store": "newegg",
@@ -1171,45 +1258,78 @@
    "source": "dealnews"
   },
   {
-   "store": "newegg",
-   "category": "Storage",
-   "brand": "Patriot",
-   "name": "Patriot 2TB PCIe Gen4 NVMe SSD",
-   "price": 245,
-   "was": 0,
+   "store": "amazon",
+   "category": "Streaming",
+   "brand": "Amazon",
+   "name": "Amazon Fire TV Stick 4K",
+   "price": 20,
+   "was": 60,
    "pct": 0,
-   "note": "Code PATRTMEMDCT37; ends Dec 31",
-   "source": "dealnews"
+   "note": "All-time low",
+   "source": "9to5Toys"
   },
   {
-   "store": "samsclub",
-   "category": "TVs",
-   "brand": "Samsung",
-   "name": "Samsung 75\" U7900 Crystal UHD 4K TV",
-   "price": 399,
-   "was": 449,
+   "store": "amazon",
+   "category": "Streaming",
+   "brand": "Roku",
+   "name": "Roku Streaming Stick",
+   "price": 19,
+   "was": 39.99,
    "pct": 0,
-   "note": "Members",
-   "source": "dealnews"
+   "note": "",
+   "source": "Fox News"
+  },
+  {
+   "store": "amazon",
+   "category": "Smart home",
+   "brand": "iRobot",
+   "name": "iRobot Roomba 105 robot vacuum",
+   "price": 139,
+   "was": 299.99,
+   "pct": 0,
+   "note": "Lowest price ever",
+   "source": "NBC Select"
+  },
+  {
+   "store": "amazon",
+   "category": "Smart home",
+   "brand": "Blink",
+   "name": "Blink Mini 2K+ security camera",
+   "price": 15,
+   "was": 39,
+   "pct": 0,
+   "note": "Deal ends tonight",
+   "source": "Tom's Guide"
+  },
+  {
+   "store": "amazon",
+   "category": "Accessories",
+   "brand": "Apple",
+   "name": "Apple AirTag (2nd gen), 1-pack",
+   "price": 18,
+   "was": 29,
+   "pct": 0,
+   "note": "All-time low",
+   "source": "Tom's Guide"
+  },
+  {
+   "store": "amazon",
+   "category": "Accessories",
+   "brand": "Anker",
+   "name": "Anker Prime 160W 3-port GaN charger",
+   "price": 100,
+   "was": 150,
+   "pct": 0,
+   "note": "",
+   "source": "9to5Toys"
   },
   {
    "store": "corsair",
    "category": "Accessories",
    "brand": "Corsair",
-   "name": "Corsair Xeneon Edge touchscreen display",
+   "name": "Corsair Xeneon Edge 14.5\" touchscreen display",
    "price": 199.99,
    "was": 249.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "hp",
-   "category": "Desktops & mini PCs",
-   "brand": "HP",
-   "name": "HyperX OMEN 35L gaming desktop",
-   "price": 2699.99,
-   "was": 4399.99,
    "pct": 0,
    "note": "",
    "source": "Tom's Hardware"
@@ -1217,34 +1337,44 @@
  ],
  "sales": [
   {
-   "store": "amazon",
-   "title": "Amazon Cyber Monday",
-   "detail": "Ends Dec 1 at midnight PT; many deals linger into Cyber Week"
-  },
-  {
-   "store": "bestbuy",
-   "title": "Best Buy Cyber Monday",
-   "detail": "Up to 50% off select laptops and 65\"+ TVs; up to $600 off Android phones"
-  },
-  {
    "store": "walmart",
-   "title": "Walmart Cyber Monday",
-   "detail": "Extended — about 2 more days of deals"
+   "title": "Walmart Cyber Monday sale",
+   "detail": "Up to 67% off; ends tonight, Dec 2"
   },
   {
    "store": "target",
-   "title": "Target Cyber deals",
-   "detail": "2-day deals for Target Circle members, Dec 1–2"
+   "title": "Target Cyber Deals",
+   "detail": "Online-only, up to 50% off; ends tonight, Dec 2"
+  },
+  {
+   "store": "samsclub",
+   "title": "Sam's Club Cyber Week",
+   "detail": "Up to 50% off electronics; ends Dec 2 at 11:59pm ET"
+  },
+  {
+   "store": "bestbuy",
+   "title": "Best Buy Cyber Week deals",
+   "detail": "Up to 66% off; runs through Sun Dec 6, 11:59pm CT"
+  },
+  {
+   "store": "amazon",
+   "title": "Amazon Cyber Week",
+   "detail": "Cyber Monday event ended Nov 30; many deals still live, no end date"
+  },
+  {
+   "store": "hp",
+   "title": "HP Cyber Week Sale",
+   "detail": "Up to 73% off; codes GRAVY25/STUFFED50/FEAST100 ($25–$100 off PCs) through Dec 5"
+  },
+  {
+   "store": "newegg",
+   "title": "Newegg Cyber Week",
+   "detail": "PC hardware deals with promo codes; some codes run through Dec 31"
   },
   {
    "store": "other",
    "title": "OLED monitor deals",
-   "detail": "27\" QD-OLEDs from about $270; 32\" 4K OLEDs from about $650 (Amazon, Best Buy, Newegg)"
-  },
-  {
-   "store": "other",
-   "title": "Newegg Cyber Week",
-   "detail": "Up to 69% off PC hardware; promo codes through Dec 31"
+   "detail": "27\" 1440p OLEDs from $269 (Walmart, Amazon); 32\" 4K OLEDs from $599.99; 34\" ultrawides from $619.99; 49\" from $599 (Sam's Club)"
   },
   {
    "store": "other",
@@ -1253,13 +1383,8 @@
   },
   {
    "store": "other",
-   "title": "Costco",
-   "detail": "$100–$350 off Snapdragon PCs (Lenovo IdeaPad Slim 3x, Surface)"
-  },
-  {
-   "store": "other",
-   "title": "HP",
-   "detail": "Up to 73% off laptops and PCs"
+   "title": "Sonos",
+   "detail": "Up to 25% off sitewide through Dec 7"
   }
  ]
 }
