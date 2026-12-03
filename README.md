@@ -26,13 +26,13 @@ The deal list for the Deal Tracker Android app. Each time the app opens, it down
 }
 ```
 
-- `store`: one of `amazon`, `bestbuy`, `walmart`, `target`, `newegg`, `samsclub`, `corsair`, `hp`.
+- `store`: one of `amazon`, `bestbuy`, `walmart`, `target`, `newegg`, `samsclub`, `corsair`, `hp`, `bhphoto`, `lenovo`, `woot`.
 - `was`: the regular price. Use `0` if unknown, and put the advertised percent off in `pct` instead.
 - `note`: these words turn on filters in the app:
   - "ends tonight", "Doorbuster", "2-day" or "2 more days" → **Ending soon**
   - "lowest" or "all-time low" → **Lowest price ever** (also makes it an **Extreme** deal)
   - "code " → **Needs promo code**
-- `category`: preferably one of OLED monitors, Monitors, TVs, Laptops, Desktops & mini PCs, Tablets, Headphones & earbuds, Speakers & soundbars, Wearables, Gaming, PC parts, Storage, Streaming, Smart home, Accessories.
+- `category`: preferably one of OLED monitors, Monitors, Gaming laptops, Gaming desktops, Graphics cards, RAM, Keyboards, Mice, Gaming headsets, Tablets, TVs, Laptops, Desktops & mini PCs, Tablets, Headphones & earbuds, Speakers & soundbars, Wearables, Gaming, PC parts, Storage, Streaming, Smart home, Accessories.
 
 ## Expert reviews (optional, per deal)
 
