@@ -1,64 +1,6 @@
 {
- "updated": "Dec 3, 2026",
+ "updated": "Dec 4, 2026",
  "deals": [
-  {
-   "store": "amazon",
-   "category": "OLED monitors",
-   "brand": "Samsung",
-   "name": "Samsung Odyssey OLED G9 49\" QD-OLED 5120x1440 144Hz (G91SD)",
-   "price": 785.31,
-   "was": 1299.99,
-   "pct": 0,
-   "note": "40% off; price dipped again",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "OLED monitors",
-   "brand": "Acer",
-   "name": "Acer Predator X34 34\" OLED ultrawide 3440x1440 240Hz",
-   "price": 649.99,
-   "was": 1199.99,
-   "pct": 0,
-   "note": "46% off",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "OLED monitors",
-   "brand": "Asus",
-   "name": "Asus ROG Swift PG32UCDP 32\" 4K WOLED 240Hz (1080p 480Hz mode)",
-   "price": 1089.99,
-   "was": 1199,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware",
-   "reviews": [
-    {
-     "source": "Tom's Hardware",
-     "award": "Editor's Choice",
-     "verdict": "Near-perfect gaming monitor with accurate color, strong SDR and HDR and top-tier speed, at a premium price.",
-     "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-swift-oled-pg32ucdp-review"
-    },
-    {
-     "source": "PCWorld",
-     "award": "Editors' Choice",
-     "verdict": "Superb 32-inch 4K OLED with a 1080p 480Hz mode; the stand is bulky and color trails some QD-OLED rivals.",
-     "url": "https://www.pcworld.com/article/2413183/asus-rog-swift-pg32ucdp-review-choose-glorious-4k-oled-or-480hz.html"
-    }
-   ]
-  },
-  {
-   "store": "amazon",
-   "category": "OLED monitors",
-   "brand": "LG",
-   "name": "LG UltraGear 27GX700A-B 27\" WOLED 1440p 280Hz",
-   "price": 399.99,
-   "was": 599.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
   {
    "store": "walmart",
    "category": "OLED monitors",
@@ -67,18 +9,7 @@
    "price": 269,
    "was": 349.99,
    "pct": 0,
-   "note": "Cheapest OLED monitor deal around; Walmart extended Cyber Monday pricing",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "bestbuy",
-   "category": "OLED monitors",
-   "brand": "Acer",
-   "name": "Acer Predator XB27OU 27\" QD-OLED 1440p 240Hz",
-   "price": 299.99,
-   "was": 379.99,
-   "pct": 0,
-   "note": "Best Buy Cyber Week through Dec 6",
+   "note": "Cheapest OLED monitor deal around; still live after Cyber Monday",
    "source": "Tom's Hardware"
   },
   {
@@ -114,50 +45,6 @@
    ]
   },
   {
-   "store": "bestbuy",
-   "category": "OLED monitors",
-   "brand": "AOC",
-   "name": "AOC G27G41ZDF 27\" QD-OLED 1440p 240Hz",
-   "price": 299.99,
-   "was": 499.99,
-   "pct": 0,
-   "note": "40% off",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "newegg",
-   "category": "OLED monitors",
-   "brand": "Samsung",
-   "name": "Samsung Odyssey OLED G5 27\" QD-OLED 1440p 180Hz (G50SF)",
-   "price": 299.99,
-   "was": 499.99,
-   "pct": 0,
-   "note": "Use promo code DECPR22 for the full discount",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "amazon",
-   "category": "OLED monitors",
-   "brand": "MSI",
-   "name": "MSI MAG 271QPX 27\" QD-OLED 1440p 360Hz",
-   "price": 469,
-   "was": 519.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "newegg",
-   "category": "OLED monitors",
-   "brand": "MSI",
-   "name": "MSI MAG 341CQP 34\" QD-OLED ultrawide 3440x1440 240Hz",
-   "price": 619.99,
-   "was": 699.99,
-   "pct": 0,
-   "note": "Same price at Amazon and Walmart",
-   "source": "PC Gamer"
-  },
-  {
    "store": "newegg",
    "category": "OLED monitors",
    "brand": "Alienware",
@@ -165,7 +52,7 @@
    "price": 649.99,
    "was": 799.99,
    "pct": 0,
-   "note": "Amazon out of stock",
+   "note": "",
    "source": "PC Gamer",
    "reviews": [
     {
@@ -244,43 +131,9 @@
   {
    "store": "amazon",
    "category": "OLED monitors",
-   "brand": "Gigabyte",
-   "name": "Gigabyte GO27Q24G 27\" WOLED 1440p 240Hz",
-   "price": 297.49,
-   "was": 349.99,
-   "pct": 0,
-   "note": "",
-   "source": "TechRadar",
-   "reviews": [
-    {
-     "source": "TweakTown",
-     "url": "https://www.tweaktown.com/reviews/11517/gigabyte-go27q24g-gaming-monitor-glossy-oled-gaming-at-240hz/index.html",
-     "verdict": "Bright, responsive glossy OLED; reflections and text fringing hold it back."
-    },
-    {
-     "source": "PC Gamer",
-     "url": "https://www.pcgamer.com/hardware/gaming-monitors/gigabyte-go27q24g-review",
-     "verdict": "Well built but a little underwhelming next to its pricier sibling."
-    }
-   ]
-  },
-  {
-   "store": "amazon",
-   "category": "OLED monitors",
-   "brand": "LG",
-   "name": "LG UltraGear 32GX850A-B 32\" 4K OLED dual-mode 165Hz/330Hz",
-   "price": 699,
-   "was": 1299.99,
-   "pct": 0,
-   "note": "",
-   "source": "Slickdeals"
-  },
-  {
-   "store": "amazon",
-   "category": "OLED monitors",
    "brand": "Samsung",
    "name": "Samsung Odyssey OLED G8 27\" 4K QD-OLED 240Hz (G81SF)",
-   "price": 687.99,
+   "price": 688,
    "was": 1299.99,
    "pct": 0,
    "note": "47% off",
@@ -308,14 +161,181 @@
   },
   {
    "store": "amazon",
-   "category": "Monitors",
-   "brand": "Samsung",
-   "name": "Samsung Odyssey G9 49\" VA curved 5120x1440 144Hz (G91F)",
-   "price": 649.99,
-   "was": 999.99,
+   "category": "OLED monitors",
+   "brand": "Gigabyte",
+   "name": "Gigabyte GO27Q24G 27\" WOLED 1440p 240Hz",
+   "price": 297.49,
+   "was": 349.99,
    "pct": 0,
-   "note": "Also $649.99 at Best Buy",
+   "note": "",
+   "source": "TechRadar",
+   "reviews": [
+    {
+     "source": "TweakTown",
+     "url": "https://www.tweaktown.com/reviews/11517/gigabyte-go27q24g-gaming-monitor-glossy-oled-gaming-at-240hz/index.html",
+     "verdict": "Bright, responsive glossy OLED; reflections and text fringing hold it back."
+    },
+    {
+     "source": "PC Gamer",
+     "url": "https://www.pcgamer.com/hardware/gaming-monitors/gigabyte-go27q24g-review",
+     "verdict": "Well built but a little underwhelming next to its pricier sibling."
+    }
+   ]
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey OLED G9 49\" QD-OLED 5120x1440 144Hz (G91SD)",
+   "price": 785.31,
+   "was": 1299.99,
+   "pct": 0,
+   "note": "40% off; price dipped again",
    "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "OLED monitors",
+   "brand": "Acer",
+   "name": "Acer Predator XB27OU 27\" QD-OLED 1440p 240Hz",
+   "price": 299.99,
+   "was": 379.99,
+   "pct": 0,
+   "note": "Best Buy Cyber Week through Dec 6",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "OLED monitors",
+   "brand": "AOC",
+   "name": "AOC G27G41ZDF 27\" QD-OLED 1440p 240Hz",
+   "price": 299.99,
+   "was": 499.99,
+   "pct": 0,
+   "note": "40% off",
+   "source": "PC Gamer"
+  },
+  {
+   "store": "bestbuy",
+   "category": "OLED monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey OLED G5 27\" QD-OLED 1440p 180Hz (G50SF)",
+   "price": 319.99,
+   "was": 0,
+   "pct": 0,
+   "note": "Best Buy Cyber Week through Dec 6",
+   "source": "Popular Science"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Alienware",
+   "name": "Alienware AW2725DF 27\" QD-OLED 1440p 360Hz",
+   "price": 600,
+   "was": 649.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "Tom's Hardware",
+     "award": "Editor's Choice",
+     "verdict": "Near-flawless flat 27-inch for gaming and work, with very fast response and rich color; no speakers or headphone jack.",
+     "url": "https://www.tomshardware.com/monitors/gaming-monitors/alienware-aw2725df-27-inch-360-hz-oled-gaming-monitor-review"
+    },
+    {
+     "source": "PC Gamer",
+     "score": 85,
+     "scale": 100,
+     "verdict": "One of the best 1440p gaming monitors thanks to its QD-OLED panel, though pricey at full cost.",
+     "url": "https://pcgamer.com/hardware/gaming-monitors/alienware-aw2725df-review"
+    }
+   ]
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Alienware",
+   "name": "Alienware AW3425DW 34\" QD-OLED ultrawide 3440x1440 240Hz",
+   "price": 559.99,
+   "was": 799,
+   "pct": 0,
+   "note": "Same price at Best Buy",
+   "source": "Slickdeals",
+   "reviews": [
+    {
+     "source": "Tom's Hardware",
+     "award": "Editor's Choice",
+     "verdict": "Excellent-value curved 34-inch OLED with accurate color and strong gaming performance; only minor complaints.",
+     "url": "https://www.tomshardware.com/monitors/gaming-monitors/alienware-aw3425dw-wqhd-qd-oled-review"
+    },
+    {
+     "source": "PC Gamer",
+     "score": 78,
+     "scale": 100,
+     "verdict": "A modest refresh-rate bump at a similar price; 1440p makes it harder to pick over 4K OLEDs.",
+     "url": "https://www.pcgamer.com/hardware/gaming-monitors/alienware-34-aw3425dw-gaming-monitor-review"
+    }
+   ]
+  },
+  {
+   "store": "walmart",
+   "category": "OLED monitors",
+   "brand": "MSI",
+   "name": "MSI MAG 321UP 32\" 4K QD-OLED 165Hz",
+   "price": 599.99,
+   "was": 671.14,
+   "pct": 0,
+   "note": "$100 less than Amazon",
+   "source": "PC Gamer"
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "Asus",
+   "name": "Asus ROG Swift PG32UCDMR 32\" 4K QD-OLED 240Hz",
+   "price": 899,
+   "was": 1299.99,
+   "pct": 0,
+   "note": "$20 coupon brings it to $879",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "OLED monitors",
+   "brand": "Gigabyte",
+   "name": "Gigabyte MO27Q28G 27\" Tandem WOLED 1440p 280Hz",
+   "price": 399.99,
+   "was": 599.99,
+   "pct": 0,
+   "note": "33% off",
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "Tom's Hardware",
+     "award": "Editor's Choice",
+     "verdict": "Bright, colorful and fast 280Hz OLED that's hard to fault and good value.",
+     "url": "https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo27q28g-27-inch-280-hz-oled-gaming-monitor-review"
+    }
+   ]
+  },
+  {
+   "store": "amazon",
+   "category": "OLED monitors",
+   "brand": "AOC",
+   "name": "AOC Agon Pro AG276QZD2 27\" QD-OLED 1440p 240Hz",
+   "price": 297.49,
+   "was": 349.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "Tom's Hardware",
+     "verdict": "More colorful, slightly faster successor and one of the best-value 240Hz OLEDs; brightness is its weak spot.",
+     "url": "https://www.tomshardware.com/monitors/gaming-monitors/aoc-agon-pro-ag276qzd2-27-inch-240-hz-oled-gaming-monitor-review"
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -353,21 +373,10 @@
    "category": "Monitors",
    "brand": "HP",
    "name": "HP Omen 27qs G2 27\" IPS Black 1440p 280Hz",
-   "price": 229.99,
-   "was": 254.69,
+   "price": 169.99,
+   "was": 249.99,
    "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "Monitors",
-   "brand": "LG",
-   "name": "LG UltraGear 27GS60QC-B 27\" VA curved 1440p 180Hz",
-   "price": 149.99,
-   "was": 199.99,
-   "pct": 0,
-   "note": "",
+   "note": "Down another $60",
    "source": "Tom's Hardware"
   },
   {
@@ -375,44 +384,11 @@
    "category": "Monitors",
    "brand": "Samsung",
    "name": "Samsung Odyssey G75F 37\" VA 4K 165Hz curved",
-   "price": 489.99,
+   "price": 469.99,
    "was": 899.99,
    "pct": 0,
    "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Monitors",
-   "brand": "LG",
-   "name": "LG UltraGear G6 27\" IPS 1440p 300Hz",
-   "price": 219.99,
-   "was": 299.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Monitors",
-   "brand": "Acer",
-   "name": "Acer Nitro ED340CUR 34\" VA ultrawide 3440x1440 200Hz",
-   "price": 229.99,
-   "was": 349.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "newegg",
-   "category": "Monitors",
-   "brand": "Dell",
-   "name": "Dell S3225QS 32\" VA 4K 120Hz",
-   "price": 279.99,
-   "was": 369.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
+   "source": "Slickdeals"
   },
   {
    "store": "amazon",
@@ -424,6 +400,807 @@
    "pct": 0,
    "note": "",
    "source": "PC Gamer"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey G30D 24\" FHD 180Hz",
+   "price": 89.99,
+   "was": 209.99,
+   "pct": 0,
+   "note": "All-time low; Best Buy 24 Days of Deals",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "MSI",
+   "name": "MSI MAG 272URDFA E16 27\" Rapid IPS 4K 160Hz / 1080p 320Hz",
+   "price": 199.99,
+   "was": 286.95,
+   "pct": 0,
+   "note": "Lowest price ever",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "Monitors",
+   "brand": "Asus",
+   "name": "Asus ROG Strix Pulsar XG27AQNGV 27\" IPS 1440p 360Hz (G-Sync Pulsar)",
+   "price": 349.99,
+   "was": 599.99,
+   "pct": 0,
+   "note": "42% off",
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "TFTCentral",
+     "verdict": "G-Sync Pulsar strobing sets a new bar for motion clarity, but IPS contrast and HDR are limited.",
+     "url": "https://tftcentral.co.uk/reviews/asus-rog-strix-pulsar-xg27aqngv"
+    }
+   ]
+  },
+  {
+   "store": "bestbuy",
+   "category": "Monitors",
+   "brand": "Acer",
+   "name": "Acer Nitro XV275U F5 27\" mini-LED IPS 1440p 320Hz",
+   "price": 229.99,
+   "was": 399.99,
+   "pct": 0,
+   "note": "",
+   "source": "Slickdeals"
+  },
+  {
+   "store": "amazon",
+   "category": "Monitors",
+   "brand": "Samsung",
+   "name": "Samsung Odyssey G5 G53F 27\" IPS 1440p 200Hz",
+   "price": 169.99,
+   "was": 249.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Gaming laptops",
+   "brand": "Lenovo",
+   "name": "Lenovo LOQ 15.6\" gaming laptop (RTX 5050, Ryzen 7 170, 16GB/512GB)",
+   "price": 1279,
+   "was": 1499.99,
+   "pct": 0,
+   "note": "",
+   "source": "PCWorld"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Gaming laptops",
+   "brand": "HP",
+   "name": "HP Victus 15.6\" gaming laptop (RTX 4050, Ryzen 7 7445HS, 16GB/512GB)",
+   "price": 949.99,
+   "was": 1474.99,
+   "pct": 0,
+   "note": "",
+   "source": "PCWorld"
+  },
+  {
+   "store": "target",
+   "category": "Gaming laptops",
+   "brand": "Lenovo",
+   "name": "Lenovo Legion 5 15.1\" OLED 165Hz (RTX 5060, Ryzen 7 260, 16GB/512GB)",
+   "price": 1499.99,
+   "was": 1799.99,
+   "pct": 0,
+   "note": "",
+   "source": "PCWorld"
+  },
+  {
+   "store": "walmart",
+   "category": "Gaming laptops",
+   "brand": "HP",
+   "name": "HyperX OMEN 15.3\" 180Hz (RTX 5070, Ryzen 9 8940HX, 16GB/1TB)",
+   "price": 1449.98,
+   "was": 2389,
+   "pct": 0,
+   "note": "$939 off",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Gaming laptops",
+   "brand": "Lenovo",
+   "name": "Lenovo LOQ 15 gaming laptop (RTX 5060 115W)",
+   "price": 1150,
+   "was": 1625,
+   "pct": 0,
+   "note": "",
+   "source": "PC Gamer"
+  },
+  {
+   "store": "walmart",
+   "category": "Gaming laptops",
+   "brand": "MSI",
+   "name": "MSI Cyborg gaming laptop (RTX 5050 70W, 16GB)",
+   "price": 943,
+   "was": 1299,
+   "pct": 0,
+   "note": "",
+   "source": "PC Gamer"
+  },
+  {
+   "store": "woot",
+   "category": "Gaming laptops",
+   "brand": "MSI",
+   "name": "MSI Crosshair 16 HX (RTX 5070, i9-14900HX, 16GB/512GB, 240Hz)",
+   "price": 1599.99,
+   "was": 2000,
+   "pct": 0,
+   "note": "Use code WOOTPC20 at checkout; $400 off",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Gaming laptops",
+   "brand": "Lenovo",
+   "name": "Lenovo LOQ 15.6\" (RTX 5060, i7-13650HX, 16GB/512GB)",
+   "price": 1389,
+   "was": 1849.99,
+   "pct": 0,
+   "note": "$461 off",
+   "source": "PCWorld"
+  },
+  {
+   "store": "walmart",
+   "category": "Gaming laptops",
+   "brand": "MSI",
+   "name": "MSI Crosshair A16 HX 240Hz (RTX 5070, Ryzen 7 8840HX, 16GB/1TB)",
+   "price": 2099,
+   "was": 2299,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "woot",
+   "category": "Gaming laptops",
+   "brand": "Acer",
+   "name": "Acer Nitro V 16 180Hz (RTX 5060, Ryzen AI 5 340, 16GB/512GB)",
+   "price": 1350,
+   "was": 1500,
+   "pct": 0,
+   "note": "",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Gaming desktops",
+   "brand": "Asus",
+   "name": "Asus ROG GM700 (Ryzen 7 7800X3D, RTX 5070, 32GB)",
+   "price": 1999.99,
+   "was": 2699,
+   "pct": 0,
+   "note": "$700 off",
+   "source": "TechRadar"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Gaming desktops",
+   "brand": "iBuyPower",
+   "name": "iBuyPower Slate (RTX 5060, Ryzen 5 8400F, 16GB/1TB)",
+   "price": 1099.99,
+   "was": 1399.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "Gaming desktops",
+   "brand": "Aoace",
+   "name": "Aoace gaming PC (RTX 5060 Ti, Ryzen 7 5700X, 32GB/1TB)",
+   "price": 1349.99,
+   "was": 1999.99,
+   "pct": 0,
+   "note": "",
+   "source": "TechRadar"
+  },
+  {
+   "store": "walmart",
+   "category": "Gaming desktops",
+   "brand": "ABS",
+   "name": "ABS Cyclone Aqua (RTX 5060, Core 5 120, 16GB/1TB)",
+   "price": 965,
+   "was": 1201,
+   "pct": 0,
+   "note": "",
+   "source": "PCWorld"
+  },
+  {
+   "store": "newegg",
+   "category": "Gaming desktops",
+   "brand": "CyberPowerPC",
+   "name": "CyberPowerPC gaming PC (RTX 5070, Ryzen 7 7800X3D, 32GB/1TB)",
+   "price": 2099,
+   "was": 2229.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "Gaming desktops",
+   "brand": "ABS",
+   "name": "ABS Cyclone Aqua (RTX 5060, i5-14400F, 32GB/1TB)",
+   "price": 1249.99,
+   "was": 1599.99,
+   "pct": 0,
+   "note": "Extra 5% off with code ABSCM5",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "hp",
+   "category": "Gaming desktops",
+   "brand": "HP",
+   "name": "HP Omen 35L (RTX 5080, Core Ultra 7 270K Plus, 16GB/1TB)",
+   "price": 2899,
+   "was": 4399.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Gaming desktops",
+   "brand": "MSI",
+   "name": "MSI Codex Z2 (RTX 5060, Ryzen 5 8400F, 16GB/1TB)",
+   "price": 1199,
+   "was": 0,
+   "pct": 14,
+   "note": "",
+   "source": "PCWorld"
+  },
+  {
+   "store": "amazon",
+   "category": "Graphics cards",
+   "brand": "Gigabyte",
+   "name": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB",
+   "price": 979.99,
+   "was": 1034.99,
+   "pct": 0,
+   "note": "Clip on-page coupon",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "Graphics cards",
+   "brand": "Asus",
+   "name": "Asus Prime Radeon RX 9070 XT OC 16GB",
+   "price": 1079.99,
+   "was": 1144.99,
+   "pct": 0,
+   "note": "Clip on-page coupon",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "Graphics cards",
+   "brand": "Zotac",
+   "name": "Zotac Twin Edge GeForce RTX 5070 12GB",
+   "price": 899.99,
+   "was": 953.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "Graphics cards",
+   "brand": "ASRock",
+   "name": "ASRock Steel Legend Radeon RX 9070 XT 16GB",
+   "price": 999.99,
+   "was": 0,
+   "pct": 0,
+   "note": "Lowest price seen for this card",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "Graphics cards",
+   "brand": "Asus",
+   "name": "Asus Prime Radeon RX 9070 GRE EVO 12GB",
+   "price": 699.99,
+   "was": 826.99,
+   "pct": 0,
+   "note": "Clip on-page coupon",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Graphics cards",
+   "brand": "MSI",
+   "name": "MSI GeForce RTX 5070 Ti Ventus 3X OC 16GB",
+   "price": 1399.16,
+   "was": 1544.49,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "Graphics cards",
+   "brand": "Gigabyte",
+   "name": "Gigabyte Eagle GeForce RTX 5060 8GB",
+   "price": 439.99,
+   "was": 487.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "Graphics cards",
+   "brand": "Zotac",
+   "name": "Zotac Twin Edge OC GeForce RTX 5060 Ti 8GB",
+   "price": 499.99,
+   "was": 529.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "RAM",
+   "brand": "TeamGroup",
+   "name": "TeamGroup T-Force Vulcan Eco 32GB (2x16GB) DDR5-6400 CL38",
+   "price": 449.99,
+   "was": 549.99,
+   "pct": 0,
+   "note": "Code BFF2288 saves $100",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "RAM",
+   "brand": "V-Color",
+   "name": "V-Color Mantra XSky 32GB (2x16GB) DDR5-6400 CL32",
+   "price": 469.99,
+   "was": 579.99,
+   "pct": 0,
+   "note": "Code BFF386",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "RAM",
+   "brand": "TeamGroup",
+   "name": "TeamGroup T-Force Vulcan 16GB (2x8GB) DDR5-6000 C38",
+   "price": 269.99,
+   "was": 286.49,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "RAM",
+   "brand": "Corsair",
+   "name": "Corsair Vengeance 64GB (2x32GB) DDR5-6000 CL40",
+   "price": 999.99,
+   "was": 1039.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "RAM",
+   "brand": "Corsair",
+   "name": "Corsair Vengeance RGB 16GB (2x8GB) DDR5-6000 CL36",
+   "price": 319.99,
+   "was": 329.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bhphoto",
+   "category": "RAM",
+   "brand": "TeamGroup",
+   "name": "TeamGroup T-Create Expert 48GB (2x24GB) DDR5-6400 C32",
+   "price": 849.99,
+   "was": 892.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "RAM",
+   "brand": "PNY",
+   "name": "PNY Performance 16GB (2x8GB) DDR4-3200",
+   "price": 109.99,
+   "was": 149.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "newegg",
+   "category": "RAM",
+   "brand": "TeamGroup",
+   "name": "TeamGroup T-Force Delta RGB 16GB (2x8GB) DDR4-3200 CL16",
+   "price": 124.99,
+   "was": 179.99,
+   "pct": 0,
+   "note": "Code BFF432",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Keyboards",
+   "brand": "Asus",
+   "name": "Asus ROG Strix Scope II 96 wireless keyboard",
+   "price": 129.99,
+   "was": 179.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Keyboards",
+   "brand": "Asus",
+   "name": "Asus ROG Strix Scope II mechanical keyboard",
+   "price": 109.99,
+   "was": 179.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Keyboards",
+   "brand": "Logitech",
+   "name": "Logitech G413 TKL SE mechanical keyboard",
+   "price": 49.99,
+   "was": 79.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Keyboards",
+   "brand": "Asus",
+   "name": "Asus ROG Falchion Ace 65% keyboard",
+   "price": 129.99,
+   "was": 199.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Keyboards",
+   "brand": "Logitech",
+   "name": "Logitech G915 X Lightspeed TKL wireless keyboard",
+   "price": 139.99,
+   "was": 229.99,
+   "pct": 0,
+   "note": "",
+   "source": "PCWorld"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Keyboards",
+   "brand": "SteelSeries",
+   "name": "SteelSeries Apex Pro TKL wireless keyboard (Gen 2)",
+   "price": 150,
+   "was": 200,
+   "pct": 0,
+   "note": "Best Buy 24 Days of Deals",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "amazon",
+   "category": "Mice",
+   "brand": "Logitech",
+   "name": "Logitech G305 Lightspeed wireless mouse",
+   "price": 26.99,
+   "was": 49.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Mice",
+   "brand": "Logitech",
+   "name": "Logitech G309 Lightspeed wireless mouse",
+   "price": 59,
+   "was": 89.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Mice",
+   "brand": "Logitech",
+   "name": "Logitech G203 wired mouse",
+   "price": 17.49,
+   "was": 34.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Mice",
+   "brand": "Logitech",
+   "name": "Logitech G502 Lightspeed wireless mouse",
+   "price": 74.99,
+   "was": 119.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Mice",
+   "brand": "Razer",
+   "name": "Razer Viper V3 Pro wireless mouse",
+   "price": 99.01,
+   "was": 159.99,
+   "pct": 0,
+   "note": "38% off",
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "TechRadar",
+     "score": 4,
+     "scale": 5,
+     "award": "Recommended",
+     "verdict": "Very light, well-built and highly customizable for serious players, though the shape and price won't suit all.",
+     "url": "https://www.techradar.com/computing/peripherals-accessories/mice/razer-viper-v3-pro-review"
+    },
+    {
+     "source": "PC Gamer",
+     "score": 84,
+     "scale": 100,
+     "verdict": "Superb tracking and speed for esports, but expensive and less suited to everyday use.",
+     "url": "https://www.pcgamer.com/hardware/gaming-mice/razer-viper-v3-pro-review"
+    },
+    {
+     "source": "Tom's Hardware",
+     "verdict": "Extremely light and comfortable with 8,000Hz wireless polling, but niche with plenty of rivals.",
+     "url": "https://www.tomshardware.com/peripherals/gaming-mice/razer-viper-v3-pro-review"
+    }
+   ]
+  },
+  {
+   "store": "amazon",
+   "category": "Mice",
+   "brand": "Razer",
+   "name": "Razer Viper V3 HyperSpeed wireless mouse",
+   "price": 39.99,
+   "was": 69.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Mice",
+   "brand": "Corsair",
+   "name": "Corsair Scimitar Elite Wireless SE MMO mouse",
+   "price": 69.99,
+   "was": 139.99,
+   "pct": 0,
+   "note": "Half off",
+   "source": "PC Gamer"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Mice",
+   "brand": "Logitech",
+   "name": "Logitech G502 X Plus Lightspeed wireless mouse",
+   "price": 119.99,
+   "was": 159.99,
+   "pct": 0,
+   "note": "",
+   "source": "PCWorld"
+  },
+  {
+   "store": "amazon",
+   "category": "Gaming headsets",
+   "brand": "HyperX",
+   "name": "HyperX Cloud Alpha Wireless headset",
+   "price": 108.49,
+   "was": 199.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Gaming headsets",
+   "brand": "Logitech",
+   "name": "Logitech G735 wireless headset",
+   "price": 176,
+   "was": 259.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Gaming headsets",
+   "brand": "HyperX",
+   "name": "HyperX Cloud Alpha wired headset",
+   "price": 44.99,
+   "was": 99.99,
+   "pct": 0,
+   "note": "",
+   "source": "PC Gamer"
+  },
+  {
+   "store": "amazon",
+   "category": "Gaming headsets",
+   "brand": "Razer",
+   "name": "Razer BlackShark V2 Pro (2023) wireless headset",
+   "price": 99.99,
+   "was": 199.99,
+   "pct": 0,
+   "note": "Half off",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "amazon",
+   "category": "Gaming headsets",
+   "brand": "SteelSeries",
+   "name": "SteelSeries Arctis Nova Pro Wireless headset",
+   "price": 264.95,
+   "was": 379.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware",
+   "reviews": [
+    {
+     "source": "TechRadar",
+     "score": 4.5,
+     "scale": 5,
+     "award": "Recommended",
+     "verdict": "A top-tier headset for anyone wanting versatile connectivity, comfort and sound, despite the price.",
+     "url": "https://www.techradar.com/reviews/steelseries-arctis-nova-pro-wireless"
+    },
+    {
+     "source": "PC Gamer",
+     "score": 88,
+     "scale": 100,
+     "verdict": "Strong sound, wireless flexibility and adjustability make it a standout, if expensive.",
+     "url": "https://www.pcgamer.com/steelseries-arctis-nova-pro-wireless-review/"
+    },
+    {
+     "source": "Tom's Guide",
+     "award": "Editor's Choice",
+     "verdict": "Impressive sound and features, though the complex base station and price limit its appeal.",
+     "url": "https://www.tomsguide.com/reviews/steelseries-arctis-nova-pro-wireless"
+    }
+   ]
+  },
+  {
+   "store": "bestbuy",
+   "category": "Gaming headsets",
+   "brand": "Asus",
+   "name": "Asus ROG Delta II wireless headset",
+   "price": 188.99,
+   "was": 269.99,
+   "pct": 0,
+   "note": "",
+   "source": "Tom's Hardware"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Gaming headsets",
+   "brand": "Asus",
+   "name": "Asus ROG Pelta wireless headset",
+   "price": 64.99,
+   "was": 129.99,
+   "pct": 0,
+   "note": "Half off",
+   "source": "PC Gamer"
+  },
+  {
+   "store": "bestbuy",
+   "category": "Tablets",
+   "brand": "Apple",
+   "name": "Apple iPad 11\" (A16, 128GB)",
+   "price": 399,
+   "was": 449,
+   "pct": 0,
+   "note": "Best Buy Cyber Week through Dec 6",
+   "source": "Popular Science"
+  },
+  {
+   "store": "amazon",
+   "category": "Tablets",
+   "brand": "Apple",
+   "name": "Apple iPad mini OLED (A20 Pro, 128GB)",
+   "price": 599,
+   "was": 699,
+   "pct": 0,
+   "note": "All-time low; stock comes and goes",
+   "source": "9to5Toys",
+   "reviews": [
+    {
+     "source": "Engadget",
+     "score": 8.5,
+     "scale": 10,
+     "verdict": "Big upgrades in screen, speed and thinness, though the $200 price rise is hard to justify for some.",
+     "url": "https://www.engadget.com/2304616/apple-ipad-mini-a20-pro-review/"
+    },
+    {
+     "source": "TechRadar",
+     "award": "Recommended",
+     "verdict": "The OLED screen transforms it and performance is strong; no ProMotion and the price climbs quickly.",
+     "url": "https://techradar.com/tablets/ipad-mini/ipad-mini-a20-pro-review"
+    },
+    {
+     "source": "Gizmodo",
+     "verdict": "Arguably the best tablet for most people, unless you need a high refresh rate.",
+     "url": "https://gizmodo.com/a20-pro-ipad-mini-review-apples-smallest-tablet-is-also-its-best-2000833963"
+    }
+   ]
+  },
+  {
+   "store": "amazon",
+   "category": "Tablets",
+   "brand": "Apple",
+   "name": "Apple iPad Air 11\" (M4, 128GB)",
+   "price": 599,
+   "was": 749,
+   "pct": 0,
+   "note": "$150 off",
+   "source": "Mashable"
+  },
+  {
+   "store": "amazon",
+   "category": "Tablets",
+   "brand": "Apple",
+   "name": "Apple iPad Pro 13\" (M5, 256GB)",
+   "price": 1149,
+   "was": 1499,
+   "pct": 0,
+   "note": "Matches lowest price ever",
+   "source": "9to5Mac",
+   "reviews": [
+    {
+     "source": "PhoneArena",
+     "score": 8.4,
+     "scale": 10,
+     "verdict": "Excellent performance, battery and display, but overkill for anyone who isn't a pro.",
+     "url": "https://www.phonearena.com/reviews/apple-ipad-pro-13-inch-m5-review-a-fantastic-overkill_id7762"
+    },
+    {
+     "source": "Tom's Guide",
+     "verdict": "The fastest, most capable iPad Pro yet, though only a small step over M4 and accessories are costly.",
+     "url": "https://www.tomsguide.com/computing/ipads/ipad-pro-m5-review"
+    }
+   ]
+  },
+  {
+   "store": "lenovo",
+   "category": "Tablets",
+   "brand": "Lenovo",
+   "name": "Lenovo Idea Tab Pro Gen 2 13.1\" (with Tab Pen Plus and folio)",
+   "price": 399.99,
+   "was": 549.99,
+   "pct": 0,
+   "note": "",
+   "source": "PhoneArena"
   },
   {
    "store": "bestbuy",
@@ -470,7 +1247,7 @@
    "was": 1599,
    "pct": 0,
    "note": "$400 off",
-   "source": "9to5Toys",
+   "source": "9to5Mac",
    "reviews": [
     {
      "source": "Engadget",
@@ -514,58 +1291,14 @@
   },
   {
    "store": "bestbuy",
-   "category": "Gaming laptops",
-   "brand": "Lenovo",
-   "name": "Lenovo LOQ 15.6\" gaming laptop (RTX 5050, Ryzen 7 170, 16GB/512GB)",
-   "price": 1279,
-   "was": 1499.99,
-   "pct": 0,
-   "note": "",
-   "source": "PCWorld"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Gaming laptops",
-   "brand": "HP",
-   "name": "HP Victus 15.6\" gaming laptop (RTX 4050, Ryzen 7 7445HS, 16GB/512GB)",
-   "price": 949.99,
-   "was": 1474.99,
-   "pct": 0,
-   "note": "",
-   "source": "PCWorld"
-  },
-  {
-   "store": "bestbuy",
    "category": "Laptops",
    "brand": "Samsung",
    "name": "Samsung Galaxy Book6 16\" (Core Ultra 7, 16GB/512GB)",
-   "price": 1029,
+   "price": 1039,
    "was": 1449.99,
    "pct": 0,
    "note": "",
    "source": "PCWorld"
-  },
-  {
-   "store": "target",
-   "category": "Gaming laptops",
-   "brand": "Lenovo",
-   "name": "Lenovo Legion 5 15.1\" OLED 165Hz (RTX 5060, Ryzen 7 260, 16GB/512GB)",
-   "price": 1499.99,
-   "was": 1799.99,
-   "pct": 0,
-   "note": "",
-   "source": "PCWorld"
-  },
-  {
-   "store": "walmart",
-   "category": "Gaming laptops",
-   "brand": "HP",
-   "name": "HyperX OMEN 15.3\" gaming laptop (RTX 5070)",
-   "price": 1450,
-   "was": 2389,
-   "pct": 0,
-   "note": "$939 off; Walmart extended Cyber Monday deals",
-   "source": "dealnews"
   },
   {
    "store": "bestbuy",
@@ -579,57 +1312,48 @@
    "source": "Popular Science"
   },
   {
-   "store": "bestbuy",
-   "category": "Tablets",
+   "store": "amazon",
+   "category": "Laptops",
    "brand": "Apple",
-   "name": "Apple iPad 11\" (A16, 128GB)",
-   "price": 399,
-   "was": 449,
+   "name": "Apple MacBook Pro 16\" M5 Max OLED (36GB/2TB)",
+   "price": 3799,
+   "was": 4799,
    "pct": 0,
-   "note": "Best Buy Cyber Week through Dec 6",
-   "source": "Popular Science"
+   "note": "$1,000 off; stock comes and goes",
+   "source": "9to5Mac"
   },
   {
    "store": "amazon",
-   "category": "Tablets",
+   "category": "Laptops",
    "brand": "Apple",
-   "name": "Apple iPad mini OLED (A20 Pro, 128GB)",
-   "price": 599,
-   "was": 699,
+   "name": "Apple MacBook Air 15\" M5 (16GB/1TB)",
+   "price": 1399,
+   "was": 1799,
    "pct": 0,
-   "note": "All-time low pricing",
-   "source": "9to5Toys",
-   "reviews": [
-    {
-     "source": "Engadget",
-     "score": 8.5,
-     "scale": 10,
-     "verdict": "Big upgrades in screen, speed and thinness, though the $200 price rise is hard to justify for some.",
-     "url": "https://www.engadget.com/2304616/apple-ipad-mini-a20-pro-review/"
-    },
-    {
-     "source": "TechRadar",
-     "award": "Recommended",
-     "verdict": "The OLED screen transforms it and performance is strong; no ProMotion and the price climbs quickly.",
-     "url": "https://techradar.com/tablets/ipad-mini/ipad-mini-a20-pro-review"
-    },
-    {
-     "source": "Gizmodo",
-     "verdict": "Arguably the best tablet for most people, unless you need a high refresh rate.",
-     "url": "https://gizmodo.com/a20-pro-ipad-mini-review-apples-smallest-tablet-is-also-its-best-2000833963"
-    }
-   ]
+   "note": "$400 off",
+   "source": "9to5Mac"
   },
   {
    "store": "bestbuy",
-   "category": "Accessories",
+   "category": "Laptops",
+   "brand": "Lenovo",
+   "name": "Lenovo IdeaPad Slim 3 15.3\" 2K touch (Ryzen 7 8840HS, 16GB/512GB)",
+   "price": 600,
+   "was": 950,
+   "pct": 0,
+   "note": "Best Buy 24 Days of Deals",
+   "source": "9to5Toys"
+  },
+  {
+   "store": "amazon",
+   "category": "Desktops & mini PCs",
    "brand": "Apple",
-   "name": "Apple Pencil Pro",
-   "price": 99,
-   "was": 129,
+   "name": "Apple Mac mini M6 (16GB/256GB)",
+   "price": 779,
+   "was": 899,
    "pct": 0,
    "note": "",
-   "source": "dealnews"
+   "source": "9to5Mac"
   },
   {
    "store": "amazon",
@@ -715,17 +1439,6 @@
      "url": "https://www.whathifi.com/reviews/beats-studio-pro"
     }
    ]
-  },
-  {
-   "store": "amazon",
-   "category": "Headphones & earbuds",
-   "brand": "Beats",
-   "name": "Beats Solo 4 on-ear headphones",
-   "price": 99,
-   "was": 199.95,
-   "pct": 0,
-   "note": "",
-   "source": "Consequence"
   },
   {
    "store": "amazon",
@@ -838,91 +1551,35 @@
   {
    "store": "amazon",
    "category": "Headphones & earbuds",
-   "brand": "Samsung",
-   "name": "Samsung Galaxy Buds 4 Pro",
-   "price": 179.99,
-   "was": 249.99,
+   "brand": "Apple",
+   "name": "Apple AirPods 5 with ANC",
+   "price": 99,
+   "was": 129,
    "pct": 0,
    "note": "Lowest price ever",
-   "source": "NBC Select"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Speakers & soundbars",
-   "brand": "JBL",
-   "name": "JBL Charge 6 Bluetooth speaker",
-   "price": 139.95,
-   "was": 199.95,
-   "pct": 0,
-   "note": "Lowest price ever; same at Amazon",
-   "source": "NBC Select",
-   "reviews": [
-    {
-     "source": "SoundGuys",
-     "url": "https://soundguys.com/jbl-charge-6-review-132332",
-     "verdict": "Key upgrades in all the right places.",
-     "score": 8.4,
-     "scale": 10
-    },
-    {
-     "source": "Gamereactor",
-     "url": "https://www.gamereactor.eu/jbl-charge-6-review-1579063/",
-     "verdict": "The sensible middle size between JBL's Flip and Xtreme.",
-     "score": 8,
-     "scale": 10
-    },
-    {
-     "source": "TechGearLab",
-     "url": "https://www.techgearlab.com/reviews/audio/bluetooth-speaker/jbl-charge-6",
-     "verdict": "Loud enough for mid-sized gatherings; ranked #3 of 15 tested.",
-     "score": 71,
-     "scale": 100
-    },
-    {
-     "source": "What Hi-Fi?",
-     "url": "https://www.whathifi.com/au/speakers/wireless-speakers/jbl-charge-6",
-     "verdict": "Award-winning portable speaker.",
-     "award": "What Hi-Fi? Award 2026"
-    }
-   ]
+   "source": "9to5Toys"
   },
   {
    "store": "amazon",
-   "category": "Wearables",
-   "brand": "Oura",
-   "name": "Oura Ring 5 smart ring",
-   "price": 299,
-   "was": 399,
+   "category": "Headphones & earbuds",
+   "brand": "Sony",
+   "name": "Sony WH-1000XM4C noise-cancelling headphones",
+   "price": 198,
+   "was": 299.99,
    "pct": 0,
-   "note": "Lowest price ever",
-   "source": "NBC Select",
-   "reviews": [
-    {
-     "source": "Engadget",
-     "url": "https://engadget.com/2201675/oura-ring-5-review",
-     "verdict": "Much smaller with week-long battery; colours cost extra and the app hides depth.",
-     "score": 9,
-     "scale": 10
-    },
-    {
-     "source": "tbreak",
-     "url": "https://tbreak.com/oura-ring-5-review-uae/",
-     "verdict": "Not a big tracking leap, but far easier to wear every day.",
-     "score": 4.5,
-     "scale": 5
-    },
-    {
-     "source": "T3",
-     "url": "https://www.t3.com/active/fitness-trackers/oura-ring-5-review",
-     "verdict": "Refined hardware keeps Oura ahead of rival rings.",
-     "award": "T3 Platinum"
-    },
-    {
-     "source": "Gizmodo",
-     "url": "https://gizmodo.com/oura-ring-5-review-the-best-smart-ring-right-now-and-its-not-close-2000785576",
-     "verdict": "Best smart ring right now, but pricey and needs a subscription."
-    }
-   ]
+   "note": "All-time low",
+   "source": "9to5Mac"
+  },
+  {
+   "store": "amazon",
+   "category": "Headphones & earbuds",
+   "brand": "Sennheiser",
+   "name": "Sennheiser Momentum 4 wireless headphones",
+   "price": 172.66,
+   "was": 299.99,
+   "pct": 0,
+   "note": "",
+   "source": "Mashable"
   },
   {
    "store": "amazon",
@@ -962,31 +1619,6 @@
    ]
   },
   {
-   "store": "amazon",
-   "category": "Wearables",
-   "brand": "Google",
-   "name": "Google Pixel Watch 5 (41mm, Wi-Fi)",
-   "price": 284.99,
-   "was": 400,
-   "pct": 0,
-   "note": "$115 off, back to Black Friday price; may not last",
-   "source": "9to5Toys",
-   "reviews": [
-    {
-     "source": "Engadget",
-     "score": 90,
-     "scale": 100,
-     "verdict": "Polished, modest upgrade with much better on-device Gemini and fast charging; some features were missing at launch.",
-     "url": "https://engadget.com/2241496/google-pixel-watch-5-review"
-    },
-    {
-     "source": "TechRadar",
-     "verdict": "Best Android watch for now, with excellent GPS and health tracking, but short battery and paywalled features.",
-     "url": "https://techradar.com/health-fitness/smartwatches/google-pixel-watch-5-review"
-    }
-   ]
-  },
-  {
    "store": "bestbuy",
    "category": "Wearables",
    "brand": "Apple",
@@ -995,7 +1627,7 @@
    "was": 799,
    "pct": 0,
    "note": "Best Buy Cyber Week through Dec 6",
-   "source": "Popular Science",
+   "source": "Mashable",
    "reviews": [
     {
      "source": "TechRadar",
@@ -1012,6 +1644,17 @@
    ]
   },
   {
+   "store": "walmart",
+   "category": "Wearables",
+   "brand": "Apple",
+   "name": "Apple Watch Ultra 4 (49mm, GPS + Cellular)",
+   "price": 649,
+   "was": 799,
+   "pct": 0,
+   "note": "",
+   "source": "Mashable"
+  },
+  {
    "store": "amazon",
    "category": "Gaming",
    "brand": "Nintendo",
@@ -1019,8 +1662,8 @@
    "price": 499,
    "was": 549,
    "pct": 0,
-   "note": "Deal runs through Dec 5 while stock lasts",
-   "source": "Tom's Guide",
+   "note": "Also $499.99 at Target through Sat Dec 5",
+   "source": "The Shortcut",
    "reviews": [
     {
      "source": "Gizmodo",
@@ -1087,11 +1730,11 @@
    "category": "TVs",
    "brand": "LG",
    "name": "LG 48\" B6 OLED 4K TV",
-   "price": 599,
-   "was": 999,
+   "price": 699.99,
+   "was": 1199.99,
    "pct": 0,
-   "note": "Lowest price ever",
-   "source": "TechRadar",
+   "note": "Best Buy Cyber Week through Dec 6",
+   "source": "Mashable",
    "reviews": [
     {
      "source": "Tom's Guide",
@@ -1143,35 +1786,6 @@
      "award": "Recommended",
      "verdict": "Very bright with great gaming, though older or cheaper Samsung OLEDs come close for less.",
      "url": "https://www.tomsguide.com/tvs/oled-tvs/samsung-s90h-oled-tv-review"
-    }
-   ]
-  },
-  {
-   "store": "amazon",
-   "category": "TVs",
-   "brand": "Samsung",
-   "name": "Samsung 65\" S85H OLED 4K TV + Xbox controller bundle",
-   "price": 948.99,
-   "was": 1647.99,
-   "pct": 0,
-   "note": "Lowest price ever; delivery late Dec to late Jan",
-   "source": "TechRadar",
-   "reviews": [
-    {
-     "source": "Tom's Guide",
-     "award": "Recommended",
-     "verdict": "Excellent picture and gaming for an affordable OLED, though it lacks Dolby Vision and the speakers are underwhelming.",
-     "url": "https://www.tomsguide.com/tvs/oled-tvs/samsung-s85h-oled-review"
-    },
-    {
-     "source": "What Hi-Fi?",
-     "verdict": "Solid entry-level OLED with picture quality above most budget rivals, let down by weak built-in sound.",
-     "url": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-s85h-qe55s85h"
-    },
-    {
-     "source": "TechRadar",
-     "verdict": "Mostly great budget OLED with strong picture and gaming; sound is average and the LG B6 can be the better buy.",
-     "url": "https://www.techradar.com/televisions/i-tested-the-samsung-s85h-and-its-a-brilliant-cheaper-oled-tv-that-holds-its-own-against-the-rival-lg-b6"
     }
    ]
   },
@@ -1250,17 +1864,6 @@
    ]
   },
   {
-   "store": "amazon",
-   "category": "TVs",
-   "brand": "Samsung",
-   "name": "Samsung 65\" The Frame 4K QLED Art TV (2025)",
-   "price": 857.69,
-   "was": 1497.99,
-   "pct": 0,
-   "note": "Lowest price ever",
-   "source": "NBC Select"
-  },
-  {
    "store": "bestbuy",
    "category": "TVs",
    "brand": "TCL",
@@ -1272,655 +1875,111 @@
    "source": "dealnews"
   },
   {
-   "store": "target",
+   "store": "bestbuy",
    "category": "TVs",
-   "brand": "Roku",
-   "name": "Roku 40\" 1080p Smart TV",
-   "price": 149.99,
-   "was": 169.99,
+   "brand": "TCL",
+   "name": "TCL 55\" M8LF Mini LED 4K Fire TV",
+   "price": 330,
+   "was": 700,
    "pct": 0,
-   "note": "Target Top Tech Gifts sale ends Dec 5",
-   "source": "dealnews"
-  },
-  {
-   "store": "newegg",
-   "category": "Storage",
-   "brand": "Synology",
-   "name": "Synology DS223 2-bay NAS (diskless)",
-   "price": 275,
-   "was": 0,
-   "pct": 0,
-   "note": "Code MMSF69; ends Dec 31",
-   "source": "dealnews"
-  },
-  {
-   "store": "amazon",
-   "category": "Smart home",
-   "brand": "iRobot",
-   "name": "iRobot Roomba 105 robot vacuum",
-   "price": 139,
-   "was": 299.99,
-   "pct": 0,
-   "note": "Lowest price ever",
-   "source": "NBC Select"
-  },
-  {
-   "store": "amazon",
-   "category": "Accessories",
-   "brand": "Apple",
-   "name": "Apple AirTag (2nd gen), 1-pack",
-   "price": 18.99,
-   "was": 29,
-   "pct": 0,
-   "note": "Lowest price ever",
-   "source": "NBC Select"
+   "note": "Best Buy 24 Days of Deals",
+   "source": "9to5Toys"
   },
   {
    "store": "bestbuy",
-   "category": "Accessories",
-   "brand": "Apple",
-   "name": "Apple AirTag (2nd gen), 4-pack",
-   "price": 80,
-   "was": 99,
-   "pct": 0,
-   "note": "",
-   "source": "dealnews"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Gaming laptops",
-   "brand": "Asus",
-   "name": "Asus TUF Gaming A16 (RTX 5070 115W, 16GB)",
-   "price": 1473.99,
-   "was": 2224.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Gaming laptops",
-   "brand": "Lenovo",
-   "name": "Lenovo Legion 5i 16\" gaming laptop",
-   "price": 1199.99,
-   "was": 1899.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Gaming laptops",
-   "brand": "Lenovo",
-   "name": "Lenovo LOQ 15 gaming laptop (RTX 5060 115W)",
-   "price": 1150,
-   "was": 1625,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Gaming laptops",
-   "brand": "Gigabyte",
-   "name": "Gigabyte Gaming A16 (RTX 5050)",
-   "price": 800,
-   "was": 1100,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "walmart",
-   "category": "Gaming laptops",
-   "brand": "MSI",
-   "name": "MSI Cyborg gaming laptop (RTX 5050 70W, 16GB)",
-   "price": 943,
-   "was": 1299,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "walmart",
-   "category": "Gaming laptops",
-   "brand": "MSI",
-   "name": "MSI Cyborg gaming laptop (2026)",
-   "price": 1534.97,
-   "was": 2099,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "walmart",
-   "category": "Gaming laptops",
-   "brand": "Thunderobot",
-   "name": "Thunderobot Storm 17 17.3\" QHD 165Hz (RTX 5070, 16GB/1TB)",
-   "price": 1399,
-   "was": 1699,
-   "pct": 0,
-   "note": "",
-   "source": "Mixed"
-  },
-  {
-   "store": "walmart",
-   "category": "Gaming laptops",
-   "brand": "Gigabyte",
-   "name": "Gigabyte Gaming A16 Pro",
-   "price": 2197.49,
-   "was": 2599.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "newegg",
-   "category": "Gaming laptops",
-   "brand": "Acer",
-   "name": "Acer Nitro V 16S (RTX 5070, Core 7 240H, 16GB/1TB)",
-   "price": 1499,
-   "was": 1799.99,
-   "pct": 0,
-   "note": "",
-   "source": "TechRadar"
-  },
-  {
-   "store": "amazon",
-   "category": "Gaming laptops",
-   "brand": "Asus",
-   "name": "Asus TUF Gaming F16 (2025)",
-   "price": 1058,
-   "was": 1249,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "woot",
-   "category": "Gaming laptops",
-   "brand": "MSI",
-   "name": "MSI Crosshair 16 HX (RTX 5070, i9-14900HX, 240Hz) – refurbished",
-   "price": 1400,
-   "was": 2000,
-   "pct": 0,
-   "note": "Factory reconditioned; code WOOTPC20; ends Dec 7",
-   "source": "dealnews"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Gaming desktops",
-   "brand": "Asus",
-   "name": "Asus ROG GM700 (Ryzen 7 7800X3D, RTX 5070, 32GB)",
-   "price": 1999.99,
-   "was": 2699,
-   "pct": 0,
-   "note": "",
-   "source": "TechRadar"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Gaming desktops",
-   "brand": "iBuyPower",
-   "name": "iBuyPower Slate gaming desktop (RTX 5060)",
-   "price": 1099.99,
+   "category": "TVs",
+   "brand": "LG",
+   "name": "LG 55\" B6 OLED 4K TV",
+   "price": 799.99,
    "was": 1399.99,
    "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
+   "note": "Best Buy Cyber Week through Dec 6",
+   "source": "Mashable"
   },
   {
-   "store": "hp",
-   "category": "Gaming desktops",
-   "brand": "HP",
-   "name": "HP Omen Max 45L (Ryzen 7 9800X, RX 9070 XT)",
-   "price": 1999.99,
-   "was": 3999.99,
+   "store": "amazon",
+   "category": "TVs",
+   "brand": "TCL",
+   "name": "TCL 65\" QM7L Mini LED 4K TV",
+   "price": 847.99,
+   "was": 1499.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "The Shortcut"
   },
   {
-   "store": "newegg",
-   "category": "Gaming desktops",
-   "brand": "Aoace",
-   "name": "Aoace prebuilt gaming PC (RTX 5060 Ti)",
-   "price": 1349.99,
-   "was": 1999.99,
-   "pct": 0,
-   "note": "",
-   "source": "TechRadar"
-  },
-  {
-   "store": "walmart",
-   "category": "Gaming desktops",
-   "brand": "ABS",
-   "name": "ABS Cyclone Aqua gaming desktop (RTX 5060)",
-   "price": 964,
-   "was": 1199.99,
+   "store": "amazon",
+   "category": "PC parts",
+   "brand": "AMD",
+   "name": "AMD Ryzen 7 9800X3D CPU",
+   "price": 370,
+   "was": 479,
    "pct": 0,
    "note": "",
    "source": "Tom's Hardware"
   },
   {
    "store": "amazon",
-   "category": "Graphics cards",
-   "brand": "Gigabyte",
-   "name": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB",
-   "price": 979.99,
-   "was": 1034.99,
+   "category": "Storage",
+   "brand": "Samsung",
+   "name": "Samsung 9100 Pro 2TB PCIe 5.0 SSD",
+   "price": 379.99,
+   "was": 679.97,
    "pct": 0,
-   "note": "",
+   "note": "44% off",
    "source": "Tom's Hardware"
-  },
-  {
-   "store": "newegg",
-   "category": "Graphics cards",
-   "brand": "Gigabyte",
-   "name": "Gigabyte Radeon RX 9070 XT 16GB",
-   "price": 979.99,
-   "was": 1097.49,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "newegg",
-   "category": "Graphics cards",
-   "brand": "Asus",
-   "name": "Asus Prime Radeon RX 9070 XT OC 16GB",
-   "price": 1079.99,
-   "was": 1144.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "newegg",
-   "category": "Graphics cards",
-   "brand": "Zotac",
-   "name": "Zotac Twin Edge GeForce RTX 5070 12GB",
-   "price": 899.99,
-   "was": 953.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "walmart",
-   "category": "Graphics cards",
-   "brand": "Asus",
-   "name": "Asus Prime GeForce RTX 5070 12GB",
-   "price": 949.99,
-   "was": 0,
-   "pct": 0,
-   "note": "Prices still well above $549 MSRP",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "newegg",
-   "category": "RAM",
-   "brand": "TeamGroup",
-   "name": "TeamGroup T-Force Vulcan Eco 32GB (2x16GB) DDR5-6400",
-   "price": 449.99,
-   "was": 549.99,
-   "pct": 0,
-   "note": "Code BFF2288",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "newegg",
-   "category": "RAM",
-   "brand": "V-Color",
-   "name": "V-Color Mantra XSky 32GB (2x16GB) DDR5-6400 CL32",
-   "price": 469.99,
-   "was": 579.99,
-   "pct": 0,
-   "note": "Code BFF386",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "newegg",
-   "category": "RAM",
-   "brand": "TeamGroup",
-   "name": "TeamGroup T-Force Vulcan 16GB (2x8GB) DDR5-6000 C38",
-   "price": 269.99,
-   "was": 286.49,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "newegg",
-   "category": "RAM",
-   "brand": "Corsair",
-   "name": "Corsair Vengeance 64GB (2x32GB) DDR5-6000",
-   "price": 999.99,
-   "was": 1039.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "newegg",
-   "category": "RAM",
-   "brand": "Corsair",
-   "name": "Corsair Vengeance RGB 16GB (2x8GB) DDR5-6000",
-   "price": 319.99,
-   "was": 329.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "bhphoto",
-   "category": "RAM",
-   "brand": "TeamGroup",
-   "name": "TeamGroup T-Create Expert 48GB (2x24GB) DDR5-6400 C32",
-   "price": 849.99,
-   "was": 892.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "RAM",
-   "brand": "PNY",
-   "name": "PNY Performance 16GB (2x8GB) DDR4-3200",
-   "price": 109.99,
-   "was": 149.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "newegg",
-   "category": "RAM",
-   "brand": "TeamGroup",
-   "name": "TeamGroup T-Force Delta RGB 16GB (2x8GB) DDR4-3200",
-   "price": 124.99,
-   "was": 179.99,
-   "pct": 0,
-   "note": "Code BFF432",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Keyboards",
-   "brand": "Corsair",
-   "name": "Corsair Vanguard 96 RGB mechanical keyboard",
-   "price": 119.99,
-   "was": 179.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "Keyboards",
-   "brand": "Logitech",
-   "name": "Logitech G515 Lightspeed wireless TKL keyboard",
-   "price": 74.99,
-   "was": 159.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "amazon",
-   "category": "Keyboards",
-   "brand": "Razer",
-   "name": "Razer Huntsman Mini 60% keyboard",
-   "price": 68.99,
-   "was": 129.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "walmart",
-   "category": "Keyboards",
-   "brand": "Razer",
-   "name": "Razer BlackWidow V4 TKL wireless keyboard",
-   "price": 99.98,
-   "was": 149.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "amazon",
-   "category": "Mice",
-   "brand": "Logitech",
-   "name": "Logitech G502 Lightspeed wireless mouse",
-   "price": 74.99,
-   "was": 119.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "Mice",
-   "brand": "Logitech",
-   "name": "Logitech G305 Lightspeed wireless mouse",
-   "price": 26.99,
-   "was": 49.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "Mice",
-   "brand": "Logitech",
-   "name": "Logitech G309 Lightspeed wireless mouse",
-   "price": 59,
-   "was": 89.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "Mice",
-   "brand": "Logitech",
-   "name": "Logitech G203 wired mouse",
-   "price": 17.99,
-   "was": 34.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "amazon",
-   "category": "Mice",
-   "brand": "Razer",
-   "name": "Razer Basilisk V3 wired mouse (white)",
-   "price": 32.99,
-   "was": 39.99,
-   "pct": 0,
-   "note": "All-time low",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "Mice",
-   "brand": "Razer",
-   "name": "Razer Naga V2 HyperSpeed wireless MMO mouse",
-   "price": 56.99,
-   "was": 0,
-   "pct": 43,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "walmart",
-   "category": "Mice",
-   "brand": "Razer",
-   "name": "Razer Cobra HyperSpeed wireless mouse",
-   "price": 69.98,
-   "was": 128.5,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "walmart",
-   "category": "Mice",
-   "brand": "Razer",
-   "name": "Razer Viper V4 Pro wireless mouse",
-   "price": 134.98,
-   "was": 157.65,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "amazon",
-   "category": "Mice",
-   "brand": "Corsair",
-   "name": "Corsair Sabre V2 Pro wireless mouse",
-   "price": 49.99,
-   "was": 99.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "amazon",
-   "category": "Gaming headsets",
-   "brand": "HyperX",
-   "name": "HyperX Cloud III S Wireless headset",
-   "price": 99.69,
-   "was": 179.99,
-   "pct": 0,
-   "note": "Lowest price ever",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "Gaming headsets",
-   "brand": "HyperX",
-   "name": "HyperX Cloud Alpha Wireless headset",
-   "price": 108.49,
-   "was": 199.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "amazon",
-   "category": "Gaming headsets",
-   "brand": "Logitech",
-   "name": "Logitech G735 wireless headset",
-   "price": 176,
-   "was": 259.99,
-   "pct": 0,
-   "note": "",
-   "source": "Tom's Hardware"
-  },
-  {
-   "store": "bestbuy",
-   "category": "Gaming headsets",
-   "brand": "HyperX",
-   "name": "HyperX Cloud Alpha wired headset",
-   "price": 44.99,
-   "was": 99.99,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "amazon",
-   "category": "Gaming headsets",
-   "brand": "Razer",
-   "name": "Razer BlackShark V2 X wired headset",
-   "price": 23,
-   "was": 0,
-   "pct": 0,
-   "note": "",
-   "source": "PC Gamer"
-  },
-  {
-   "store": "lenovo",
-   "category": "Tablets",
-   "brand": "Lenovo",
-   "name": "Lenovo Idea Tab Pro 12.7\" 3K 120Hz",
-   "price": 259.99,
-   "was": 389.99,
-   "pct": 0,
-   "note": "Lowest price ever",
-   "source": "TechRadar"
-  },
-  {
-   "store": "amazon",
-   "category": "Tablets",
-   "brand": "Apple",
-   "name": "Apple iPad Air 11\" (M4)",
-   "price": 649,
-   "was": 749,
-   "pct": 0,
-   "note": "",
-   "source": "TechSpot"
   }
  ],
  "sales": [
   {
    "store": "bestbuy",
-   "title": "Best Buy Cyber Week deals",
-   "detail": "Up to 66% off (Top 100 deals); runs through Sun Dec 6, 11:59pm"
-  },
-  {
-   "store": "walmart",
-   "title": "Walmart extended Cyber Monday deals",
-   "detail": "Up to 78% off; extended past Dec 2, no end date given"
-  },
-  {
-   "store": "target",
-   "title": "Target Top Tech Gifts",
-   "detail": "Up to 50% off select tech; ends Dec 5"
+   "title": "Best Buy Cyber Week + 24 Days of Deals",
+   "detail": "Cyber Week prices run through Sun Dec 6, 11:59pm; a new daily deal each day"
   },
   {
    "store": "amazon",
    "title": "Amazon holiday deals",
-   "detail": "Cyber Monday event ended; many deals still live, up to 50-65% off, no end date"
+   "detail": "Many Cyber Monday prices still live (Apple, Bose, Beats, Samsung monitors); no end date"
   },
   {
-   "store": "hp",
-   "title": "HP Cyber Week Sale",
-   "detail": "Up to 73% off laptops and PCs; no end date confirmed"
+   "store": "target",
+   "title": "Target holiday deals",
+   "detail": "Cyber Week sale ended Dec 2; Switch 2 + Mario Kart bundle $499.99 through Sat Dec 5"
+  },
+  {
+   "store": "walmart",
+   "title": "Walmart deals",
+   "detail": "Cyber Monday event ended Dec 2; some PC and monitor prices (Acer Nitro OLED $269) still live"
+  },
+  {
+   "store": "woot",
+   "title": "Woot gaming laptop & Copilot+ PC sale",
+   "detail": "Gaming laptops from $800; extra savings with code WOOTPC20 on the MSI Crosshair 16 HX"
   },
   {
    "store": "newegg",
    "title": "Newegg holiday deals",
-   "detail": "PC hardware deals with promo codes (e.g. DECPR22); some codes run through Dec 31"
+   "detail": "Promo codes on RAM and prebuilts (BFF2288, BFF386, ABSCM5); some codes through Dec 31"
+  },
+  {
+   "store": "other",
+   "title": "Samsung Cyber Week",
+   "detail": "Through Mon Dec 7"
+  },
+  {
+   "store": "other",
+   "title": "Sony Cyber Week",
+   "detail": "Up to $1,100 off TVs plus headphone deals; no end date"
   },
   {
    "store": "other",
    "title": "OLED monitor deals",
-   "detail": "27\" 1440p QD-OLEDs from $269 (Walmart Acer Nitro VG277U) and $279.99 (Newegg AW2726DM); 32\" 4K OLEDs from $699; 34\" ultrawides from $619.99; 49\" Samsung G9 OLED $785.31"
-  },
-  {
-   "store": "other",
-   "title": "Dell",
-   "detail": "Up to $1,000 off monitors and PCs; Alienware AW2726DM $279.99, AW3225QF $699.99"
-  },
-  {
-   "store": "other",
-   "title": "Sonos",
-   "detail": "Up to 25% off sitewide through Dec 7"
-  },
-  {
-   "store": "other",
-   "title": "Woot Black Friday Staff Picks",
-   "detail": "Up to 83% off electronics; ends Dec 6"
+   "detail": "27\" 1440p QD-OLEDs from $269 (Walmart Acer Nitro VG277U) and $279.99 (AW2726DM); 34\" ultrawides from $559.99 (AW3425DW); 32\" 4K from $599.99 (MSI MAG 321UP); 49\" Samsung G9 OLED $785"
   },
   {
    "store": "other",
    "title": "GPU and RAM prices",
-   "detail": "Still far above launch prices due to the shortage: RTX 5070s around $900 (MSRP $549), RX 9070 XTs around $980 (MSRP $599); 32GB DDR5 kits from about $440"
+   "detail": "Still far above MSRP: RTX 5070 from ~$790-900 (MSRP $549), RX 9070 XT ~$980-1,000 (MSRP $599), RTX 5070 Ti ~$1,200-1,400; 32GB DDR5 kits from ~$430-450 and rising"
   }
  ]
 }
