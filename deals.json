@@ -10,7 +10,21 @@
    "was": 349.99,
    "pct": 0,
    "note": "Cheapest OLED monitor deal around; still live after Cyber Monday",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 269.0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 269.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 269.0
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -41,6 +55,16 @@
      "award": "Editor's Choice",
      "verdict": "Called the best-value gaming monitor around, with excellent picture and performance; only dim brightness counts against it.",
      "url": "https://www.tomsguide.com/computing/monitors/alienware-aw2726dm-review"
+    }
+   ],
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 279.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 279.99
     }
    ]
   },
@@ -83,6 +107,20 @@
      "verdict": "Sharp and persuasive, with slight text fringing at times.",
      "award": "T3 Platinum"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 649.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 649.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 649.99
+    }
    ]
   },
   {
@@ -115,6 +153,20 @@
      "verdict": "Top-tier 4K OLED for PC gaming with a great design; costly, and the HDR settings can confuse.",
      "url": "https://www.techradar.com/gaming/alienware-aw3225qf-review"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 699.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 699.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 699.99
+    }
    ]
   },
   {
@@ -126,7 +178,21 @@
    "was": 1699.99,
    "pct": 0,
    "note": "All-time low; Best Buy Cyber Week through Dec 6",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 899.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 899.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 899.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -146,6 +212,16 @@
      "verdict": "Stunning 4K 240Hz OLED performance at 27 inches, but pricey and missing KVM, speakers and USB-C.",
      "url": "https://www.techradar.com/computing/monitors/samsung-odyssey-oled-g81sf-review"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 687.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 688.0
+    }
    ]
   },
   {
@@ -157,7 +233,21 @@
    "was": 599.99,
    "pct": 0,
    "note": "",
-   "source": "Slickdeals"
+   "source": "Slickdeals",
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 375.23
+    },
+    {
+     "d": "2026-12-03",
+     "p": 375.23
+    },
+    {
+     "d": "2026-12-04",
+     "p": 375.23
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -180,6 +270,20 @@
      "url": "https://www.pcgamer.com/hardware/gaming-monitors/gigabyte-go27q24g-review",
      "verdict": "Well built but a little underwhelming next to its pricier sibling."
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 297.49
+    },
+    {
+     "d": "2026-12-03",
+     "p": 297.49
+    },
+    {
+     "d": "2026-12-04",
+     "p": 297.49
+    }
    ]
   },
   {
@@ -191,7 +295,21 @@
    "was": 1299.99,
    "pct": 0,
    "note": "40% off; price dipped again",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 789.21
+    },
+    {
+     "d": "2026-12-03",
+     "p": 785.31
+    },
+    {
+     "d": "2026-12-04",
+     "p": 785.31
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -202,7 +320,17 @@
    "was": 379.99,
    "pct": 0,
    "note": "Best Buy Cyber Week through Dec 6",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 299.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 299.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -213,7 +341,17 @@
    "was": 499.99,
    "pct": 0,
    "note": "40% off",
-   "source": "PC Gamer"
+   "source": "PC Gamer",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 299.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 299.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -224,7 +362,13 @@
    "was": 0,
    "pct": 0,
    "note": "Best Buy Cyber Week through Dec 6",
-   "source": "Popular Science"
+   "source": "Popular Science",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 319.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -249,6 +393,12 @@
      "scale": 100,
      "verdict": "One of the best 1440p gaming monitors thanks to its QD-OLED panel, though pricey at full cost.",
      "url": "https://pcgamer.com/hardware/gaming-monitors/alienware-aw2725df-review"
+    }
+   ],
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 600.0
     }
    ]
   },
@@ -276,6 +426,12 @@
      "verdict": "A modest refresh-rate bump at a similar price; 1440p makes it harder to pick over 4K OLEDs.",
      "url": "https://www.pcgamer.com/hardware/gaming-monitors/alienware-34-aw3425dw-gaming-monitor-review"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 559.99
+    }
    ]
   },
   {
@@ -287,7 +443,13 @@
    "was": 671.14,
    "pct": 0,
    "note": "$100 less than Amazon",
-   "source": "PC Gamer"
+   "source": "PC Gamer",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 599.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -298,7 +460,13 @@
    "was": 1299.99,
    "pct": 0,
    "note": "$20 coupon brings it to $879",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 899.0
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -317,6 +485,12 @@
      "verdict": "Bright, colorful and fast 280Hz OLED that's hard to fault and good value.",
      "url": "https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo27q28g-27-inch-280-hz-oled-gaming-monitor-review"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 399.99
+    }
    ]
   },
   {
@@ -334,6 +508,12 @@
      "source": "Tom's Hardware",
      "verdict": "More colorful, slightly faster successor and one of the best-value 240Hz OLEDs; brightness is its weak spot.",
      "url": "https://www.tomshardware.com/monitors/gaming-monitors/aoc-agon-pro-ag276qzd2-27-inch-240-hz-oled-gaming-monitor-review"
+    }
+   ],
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 297.49
     }
    ]
   },
@@ -355,6 +535,20 @@
      "verdict": "The most spectacular gaming display around, despite mini-LED limits versus OLED and a very high price.",
      "url": "https://www.pcgamer.com/samsung-odyssey-neo-g9-g95nc-dual-uhd/"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 1349.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 1349.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1349.99
+    }
    ]
   },
   {
@@ -366,7 +560,21 @@
    "was": 329.99,
    "pct": 0,
    "note": "Lowest price ever",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 189.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 189.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 189.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -377,7 +585,21 @@
    "was": 249.99,
    "pct": 0,
    "note": "Down another $60",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 169.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 229.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 169.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -388,7 +610,21 @@
    "was": 899.99,
    "pct": 0,
    "note": "",
-   "source": "Slickdeals"
+   "source": "Slickdeals",
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 469.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 489.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 469.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -399,7 +635,17 @@
    "was": 279.99,
    "pct": 0,
    "note": "",
-   "source": "PC Gamer"
+   "source": "PC Gamer",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 199.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 199.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -410,7 +656,13 @@
    "was": 209.99,
    "pct": 0,
    "note": "All-time low; Best Buy 24 Days of Deals",
-   "source": "9to5Toys"
+   "source": "9to5Toys",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 89.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -421,7 +673,13 @@
    "was": 286.95,
    "pct": 0,
    "note": "Lowest price ever",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 199.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -439,6 +697,12 @@
      "verdict": "G-Sync Pulsar strobing sets a new bar for motion clarity, but IPS contrast and HDR are limited.",
      "url": "https://tftcentral.co.uk/reviews/asus-rog-strix-pulsar-xg27aqngv"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 349.99
+    }
    ]
   },
   {
@@ -450,7 +714,13 @@
    "was": 399.99,
    "pct": 0,
    "note": "",
-   "source": "Slickdeals"
+   "source": "Slickdeals",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 229.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -461,7 +731,13 @@
    "was": 249.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 169.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -472,7 +748,17 @@
    "was": 1499.99,
    "pct": 0,
    "note": "",
-   "source": "PCWorld"
+   "source": "PCWorld",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 1279.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1279.0
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -483,7 +769,17 @@
    "was": 1474.99,
    "pct": 0,
    "note": "",
-   "source": "PCWorld"
+   "source": "PCWorld",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 949.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 949.99
+    }
+   ]
   },
   {
    "store": "target",
@@ -494,7 +790,17 @@
    "was": 1799.99,
    "pct": 0,
    "note": "",
-   "source": "PCWorld"
+   "source": "PCWorld",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 1499.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1499.99
+    }
+   ]
   },
   {
    "store": "walmart",
@@ -505,7 +811,13 @@
    "was": 2389,
    "pct": 0,
    "note": "$939 off",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1449.98
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -516,7 +828,17 @@
    "was": 1625,
    "pct": 0,
    "note": "",
-   "source": "PC Gamer"
+   "source": "PC Gamer",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 1150.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1150.0
+    }
+   ]
   },
   {
    "store": "walmart",
@@ -527,7 +849,17 @@
    "was": 1299,
    "pct": 0,
    "note": "",
-   "source": "PC Gamer"
+   "source": "PC Gamer",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 943.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 943.0
+    }
+   ]
   },
   {
    "store": "woot",
@@ -538,7 +870,13 @@
    "was": 2000,
    "pct": 0,
    "note": "Use code WOOTPC20 at checkout; $400 off",
-   "source": "9to5Toys"
+   "source": "9to5Toys",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1599.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -549,7 +887,13 @@
    "was": 1849.99,
    "pct": 0,
    "note": "$461 off",
-   "source": "PCWorld"
+   "source": "PCWorld",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1389.0
+    }
+   ]
   },
   {
    "store": "walmart",
@@ -560,7 +904,13 @@
    "was": 2299,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 2099.0
+    }
+   ]
   },
   {
    "store": "woot",
@@ -571,7 +921,13 @@
    "was": 1500,
    "pct": 0,
    "note": "",
-   "source": "9to5Toys"
+   "source": "9to5Toys",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1350.0
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -582,7 +938,17 @@
    "was": 2699,
    "pct": 0,
    "note": "$700 off",
-   "source": "TechRadar"
+   "source": "TechRadar",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 1999.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1999.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -593,7 +959,13 @@
    "was": 1399.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1099.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -604,7 +976,13 @@
    "was": 1999.99,
    "pct": 0,
    "note": "",
-   "source": "TechRadar"
+   "source": "TechRadar",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1349.99
+    }
+   ]
   },
   {
    "store": "walmart",
@@ -615,7 +993,13 @@
    "was": 1201,
    "pct": 0,
    "note": "",
-   "source": "PCWorld"
+   "source": "PCWorld",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 965.0
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -626,7 +1010,13 @@
    "was": 2229.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 2099.0
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -637,7 +1027,13 @@
    "was": 1599.99,
    "pct": 0,
    "note": "Extra 5% off with code ABSCM5",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1249.99
+    }
+   ]
   },
   {
    "store": "hp",
@@ -648,7 +1044,13 @@
    "was": 4399.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 2899.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -659,7 +1061,13 @@
    "was": 0,
    "pct": 14,
    "note": "",
-   "source": "PCWorld"
+   "source": "PCWorld",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1199.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -670,7 +1078,17 @@
    "was": 1034.99,
    "pct": 0,
    "note": "Clip on-page coupon",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 979.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 979.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -681,7 +1099,17 @@
    "was": 1144.99,
    "pct": 0,
    "note": "Clip on-page coupon",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 1079.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1079.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -692,7 +1120,17 @@
    "was": 953.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 899.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 899.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -703,7 +1141,13 @@
    "was": 0,
    "pct": 0,
    "note": "Lowest price seen for this card",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 999.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -714,7 +1158,13 @@
    "was": 826.99,
    "pct": 0,
    "note": "Clip on-page coupon",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 699.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -725,7 +1175,13 @@
    "was": 1544.49,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1399.16
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -736,7 +1192,13 @@
    "was": 487.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 439.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -747,7 +1209,13 @@
    "was": 529.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 499.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -758,7 +1226,13 @@
    "was": 549.99,
    "pct": 0,
    "note": "Code BFF2288 saves $100",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 449.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -769,7 +1243,17 @@
    "was": 579.99,
    "pct": 0,
    "note": "Code BFF386",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 469.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 469.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -780,7 +1264,17 @@
    "was": 286.49,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 269.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 269.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -791,7 +1285,13 @@
    "was": 1039.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 999.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -802,7 +1302,13 @@
    "was": 329.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 319.99
+    }
+   ]
   },
   {
    "store": "bhphoto",
@@ -813,7 +1319,17 @@
    "was": 892.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 849.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 849.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -824,7 +1340,17 @@
    "was": 149.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 109.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 109.99
+    }
+   ]
   },
   {
    "store": "newegg",
@@ -835,7 +1361,13 @@
    "was": 179.99,
    "pct": 0,
    "note": "Code BFF432",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 124.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -846,7 +1378,13 @@
    "was": 179.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 129.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -857,7 +1395,13 @@
    "was": 179.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 109.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -868,7 +1412,13 @@
    "was": 79.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 49.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -879,7 +1429,13 @@
    "was": 199.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 129.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -890,7 +1446,13 @@
    "was": 229.99,
    "pct": 0,
    "note": "",
-   "source": "PCWorld"
+   "source": "PCWorld",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 139.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -901,7 +1463,13 @@
    "was": 200,
    "pct": 0,
    "note": "Best Buy 24 Days of Deals",
-   "source": "9to5Toys"
+   "source": "9to5Toys",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 150.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -912,7 +1480,17 @@
    "was": 49.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 26.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 26.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -923,7 +1501,17 @@
    "was": 89.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 59.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 59.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -934,7 +1522,17 @@
    "was": 34.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 17.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 17.49
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -945,7 +1543,17 @@
    "was": 119.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 74.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 74.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -978,6 +1586,12 @@
      "verdict": "Extremely light and comfortable with 8,000Hz wireless polling, but niche with plenty of rivals.",
      "url": "https://www.tomshardware.com/peripherals/gaming-mice/razer-viper-v3-pro-review"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 99.01
+    }
    ]
   },
   {
@@ -989,7 +1603,13 @@
    "was": 69.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 39.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1000,7 +1620,13 @@
    "was": 139.99,
    "pct": 0,
    "note": "Half off",
-   "source": "PC Gamer"
+   "source": "PC Gamer",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 69.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -1011,7 +1637,13 @@
    "was": 159.99,
    "pct": 0,
    "note": "",
-   "source": "PCWorld"
+   "source": "PCWorld",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 119.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1022,7 +1654,17 @@
    "was": 199.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 108.49
+    },
+    {
+     "d": "2026-12-04",
+     "p": 108.49
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1033,7 +1675,17 @@
    "was": 259.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 176.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 176.0
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -1044,7 +1696,17 @@
    "was": 99.99,
    "pct": 0,
    "note": "",
-   "source": "PC Gamer"
+   "source": "PC Gamer",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 44.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 44.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1055,7 +1717,13 @@
    "was": 199.99,
    "pct": 0,
    "note": "Half off",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 99.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1089,6 +1757,12 @@
      "verdict": "Impressive sound and features, though the complex base station and price limit its appeal.",
      "url": "https://www.tomsguide.com/reviews/steelseries-arctis-nova-pro-wireless"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 264.95
+    }
    ]
   },
   {
@@ -1100,7 +1774,13 @@
    "was": 269.99,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 188.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -1111,7 +1791,13 @@
    "was": 129.99,
    "pct": 0,
    "note": "Half off",
-   "source": "PC Gamer"
+   "source": "PC Gamer",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 64.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -1122,7 +1808,21 @@
    "was": 449,
    "pct": 0,
    "note": "Best Buy Cyber Week through Dec 6",
-   "source": "Popular Science"
+   "source": "Popular Science",
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 399.0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 399.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 399.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1153,6 +1853,20 @@
      "verdict": "Arguably the best tablet for most people, unless you need a high refresh rate.",
      "url": "https://gizmodo.com/a20-pro-ipad-mini-review-apples-smallest-tablet-is-also-its-best-2000833963"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 599.0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 599.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 599.0
+    }
    ]
   },
   {
@@ -1164,7 +1878,13 @@
    "was": 749,
    "pct": 0,
    "note": "$150 off",
-   "source": "Mashable"
+   "source": "Mashable",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 599.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1189,6 +1909,12 @@
      "verdict": "The fastest, most capable iPad Pro yet, though only a small step over M4 and accessories are costly.",
      "url": "https://www.tomsguide.com/computing/ipads/ipad-pro-m5-review"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1149.0
+    }
    ]
   },
   {
@@ -1200,7 +1926,13 @@
    "was": 549.99,
    "pct": 0,
    "note": "",
-   "source": "PhoneArena"
+   "source": "PhoneArena",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 399.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -1225,6 +1957,16 @@
      "url": "https://tomsguide.com/computing/macbooks/apple-macbook-pro-m6-review",
      "verdict": "A portable powerhouse with long battery life, but it now costs $400 more than before."
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 1849.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1849.0
+    }
    ]
   },
   {
@@ -1236,7 +1978,17 @@
    "was": 1499,
    "pct": 0,
    "note": "Best Buy Cyber Week through Dec 6",
-   "source": "Popular Science"
+   "source": "Popular Science",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 1399.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1399.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1276,6 +2028,20 @@
      "verdict": "Still the best Mac laptop for most people; the fanless chip slows under long heavy loads.",
      "award": "Editor's Choice"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 1199.0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 1199.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1199.0
+    }
    ]
   },
   {
@@ -1287,7 +2053,17 @@
    "was": 1699.99,
    "pct": 0,
    "note": "",
-   "source": "PCWorld"
+   "source": "PCWorld",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 1099.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1099.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -1298,7 +2074,17 @@
    "was": 1449.99,
    "pct": 0,
    "note": "",
-   "source": "PCWorld"
+   "source": "PCWorld",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 1029.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1039.0
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -1309,7 +2095,17 @@
    "was": 1199.99,
    "pct": 0,
    "note": "Best Buy Cyber Week through Dec 6",
-   "source": "Popular Science"
+   "source": "Popular Science",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 729.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 729.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1320,7 +2116,13 @@
    "was": 4799,
    "pct": 0,
    "note": "$1,000 off; stock comes and goes",
-   "source": "9to5Mac"
+   "source": "9to5Mac",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 3799.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1331,7 +2133,13 @@
    "was": 1799,
    "pct": 0,
    "note": "$400 off",
-   "source": "9to5Mac"
+   "source": "9to5Mac",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1399.0
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -1342,7 +2150,13 @@
    "was": 950,
    "pct": 0,
    "note": "Best Buy 24 Days of Deals",
-   "source": "9to5Toys"
+   "source": "9to5Toys",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 600.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1353,7 +2167,13 @@
    "was": 899,
    "pct": 0,
    "note": "",
-   "source": "9to5Mac"
+   "source": "9to5Mac",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 779.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1386,6 +2206,16 @@
      "verdict": "Balanced, enjoyable earbuds that improve on the Pro 2 in sound and ANC; easy pick for iPhone owners.",
      "url": "https://www.whathifi.com/us/headphones/apple-airpods-pro-3"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 199.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 199.0
+    }
    ]
   },
   {
@@ -1415,6 +2245,20 @@
      "url": "https://www.stuff.tv/?p=990040",
      "verdict": "High price and strong rivals; the odd case and battery drain remain."
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 419.0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 419.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 419.0
+    }
    ]
   },
   {
@@ -1437,6 +2281,16 @@
      "source": "What Hi-Fi?",
      "verdict": "Well built and feature-rich, but the sound lacks the energy of rivals, making them hard to recommend at full price.",
      "url": "https://www.whathifi.com/reviews/beats-studio-pro"
+    }
+   ],
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 149.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 149.0
     }
    ]
   },
@@ -1464,6 +2318,16 @@
      "verdict": "Great workout earbuds with a secure fit, physical buttons and long battery; sound and ANC are so-so.",
      "url": "https://www.tomsguide.com/audio/beats-powerbeats-pro-2-review"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 179.95
+    },
+    {
+     "d": "2026-12-04",
+     "p": 179.95
+    }
    ]
   },
   {
@@ -1475,7 +2339,21 @@
    "was": 359,
    "pct": 0,
    "note": "Select colors",
-   "source": "Consequence"
+   "source": "Consequence",
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 169.0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 199.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 199.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1514,6 +2392,20 @@
      "verdict": "Better ANC, longer battery and lossless USB-C, but $449 is a lot.",
      "url": "https://www.engadget.com/audio/headphones/bose-quietcomfort-ultra-headphones-2nd-gen-review-impactful-upgrades-to-a-familiar-formula-150000709.html"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 369.0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 349.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 349.0
+    }
    ]
   },
   {
@@ -1546,6 +2438,20 @@
      "verdict": "Blends the best of the XM4 and XM5 with top ANC; average battery and no water resistance.",
      "url": "https://www.techradar.com/audio/wireless-headphones/sony-wh-1000xm6-review"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 348.0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 348.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 348.0
+    }
    ]
   },
   {
@@ -1557,7 +2463,13 @@
    "was": 129,
    "pct": 0,
    "note": "Lowest price ever",
-   "source": "9to5Toys"
+   "source": "9to5Toys",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 99.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1568,7 +2480,13 @@
    "was": 299.99,
    "pct": 0,
    "note": "All-time low",
-   "source": "9to5Mac"
+   "source": "9to5Mac",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 198.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1579,7 +2497,13 @@
    "was": 299.99,
    "pct": 0,
    "note": "",
-   "source": "Mashable"
+   "source": "Mashable",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 172.66
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1616,6 +2540,20 @@
      "url": "https://www.macworld.com/article/3249459/apple-watch-series-12-review.html",
      "verdict": "Their unit had random resets and late sleep scores."
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 299.0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 329.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 329.0
+    }
    ]
   },
   {
@@ -1641,6 +2579,16 @@
      "verdict": "The best Apple wearable, with a bright display, long battery life and satellite SOS, though it is bulky.",
      "url": "https://www.tomsguide.com/wellness/smartwatches/apple-watch-ultra-3-review"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 549.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 549.0
+    }
    ]
   },
   {
@@ -1652,7 +2600,13 @@
    "was": 799,
    "pct": 0,
    "note": "",
-   "source": "Mashable"
+   "source": "Mashable",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 649.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1681,6 +2635,24 @@
      "url": "https://gameinformer.com/hardware-review/2025/06/09/switch-2-review-a-safe-but-effective-bet",
      "verdict": "A safe but effective upgrade."
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-01",
+     "p": 499.0
+    },
+    {
+     "d": "2026-12-02",
+     "p": 499.0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 499.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 499.0
+    }
    ]
   },
   {
@@ -1692,7 +2664,17 @@
    "was": 74.99,
    "pct": 0,
    "note": "Best Buy Cyber Week through Dec 6",
-   "source": "Popular Science"
+   "source": "Popular Science",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 54.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 54.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -1723,6 +2705,20 @@
      "verdict": "A very good OLED, but only a small step up from the C5.",
      "url": "https://www.tomsguide.com/tvs/oled-tvs/lg-c6-oled-review"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 1399.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 1399.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1399.99
+    }
    ]
   },
   {
@@ -1751,6 +2747,20 @@
      "url": "https://www.rtings.com/tv/reviews/lg/b6-oled-2026",
      "verdict": "Excellent image processing; uses a standard WOLED panel."
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 699.0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 599.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 699.99
+    }
    ]
   },
   {
@@ -1762,7 +2772,21 @@
    "was": 2099.99,
    "pct": 0,
    "note": "Best Buy Cyber Week through Dec 6",
-   "source": "Popular Science"
+   "source": "Popular Science",
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 999.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 999.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 999.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1786,6 +2810,20 @@
      "award": "Recommended",
      "verdict": "Very bright with great gaming, though older or cheaper Samsung OLEDs come close for less.",
      "url": "https://www.tomsguide.com/tvs/oled-tvs/samsung-s90h-oled-tv-review"
+    }
+   ],
+   "history": [
+    {
+     "d": "2026-12-02",
+     "p": 1197.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 1197.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1197.99
     }
    ]
   },
@@ -1811,6 +2849,16 @@
      "award": "Recommended",
      "verdict": "Flagship-level picture and standout audio for movie fans in dim rooms; gaming features and price lag rivals.",
      "url": "https://www.techradar.com/televisions/sony-bravia-8-ii-review"
+    }
+   ],
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 1798.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1798.0
     }
    ]
   },
@@ -1838,6 +2886,16 @@
      "verdict": "After firmware fixes, a feature-rich premium OLED that excels for home cinema; dated remote and weak speakers.",
      "url": "https://www.whathifi.com/tv-home-cinema/televisions/lg-g6-oled65g6"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 1899.0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1899.0
+    }
    ]
   },
   {
@@ -1861,6 +2919,16 @@
      "verdict": "Affordable route to OLED with deep blacks and 120Hz, trading away brightness and color punch versus pricier rivals.",
      "url": "https://techradar.com/televisions/rokus-pro-series-oled-review"
     }
+   ],
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 699.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 699.99
+    }
    ]
   },
   {
@@ -1872,7 +2940,17 @@
    "was": 300,
    "pct": 0,
    "note": "66% off; Best Buy Top 100 Cyber Week ends Dec 6",
-   "source": "dealnews"
+   "source": "dealnews",
+   "history": [
+    {
+     "d": "2026-12-03",
+     "p": 99.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 99.99
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -1883,7 +2961,13 @@
    "was": 700,
    "pct": 0,
    "note": "Best Buy 24 Days of Deals",
-   "source": "9to5Toys"
+   "source": "9to5Toys",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 330.0
+    }
+   ]
   },
   {
    "store": "bestbuy",
@@ -1894,7 +2978,13 @@
    "was": 1399.99,
    "pct": 0,
    "note": "Best Buy Cyber Week through Dec 6",
-   "source": "Mashable"
+   "source": "Mashable",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 799.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1905,7 +2995,13 @@
    "was": 1499.99,
    "pct": 0,
    "note": "",
-   "source": "The Shortcut"
+   "source": "The Shortcut",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 847.99
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1916,7 +3012,13 @@
    "was": 479,
    "pct": 0,
    "note": "",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 370.0
+    }
+   ]
   },
   {
    "store": "amazon",
@@ -1927,7 +3029,13 @@
    "was": 679.97,
    "pct": 0,
    "note": "44% off",
-   "source": "Tom's Hardware"
+   "source": "Tom's Hardware",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 379.99
+    }
+   ]
   }
  ],
  "sales": [
